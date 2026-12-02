@@ -38,9 +38,69 @@ body.panel-open nav[aria-label="Main navigation"] a[aria-expanded=true]{backgrou
 #allworks-cv-dialog .cv-paper{display:block;width:100%;height:auto;padding:0 16px 16px}
 @media(max-width:700px){nav[aria-label="Main navigation"]{top:auto;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:5px;background:#f9f7ed;padding:6px;border-radius:14px}nav[aria-label="Main navigation"] a{width:39px;height:39px}#nav-panel{width:100%;padding:100px 24px 110px}#nav-outside{display:none!important}}
 @media(prefers-reduced-motion:reduce){#nav-panel{transition:none}}
+
+/* Shared fixed homepage header and safe page spacing */
+header{position:fixed;inset:0 0 auto;display:flex;align-items:flex-start;justify-content:space-between;padding:28px;z-index:34;pointer-events:none}
+header>*{pointer-events:auto}
+header .logo{font-weight:900;line-height:.95;letter-spacing:-1px;font-size:23px;color:#151513}
+header #dashboard{border:0;background:#151513;color:white;border-radius:7px;padding:12px 18px;font-size:13px;font-weight:bold}
+body.panel-open header .logo{color:#fff}
+body.panel-open header #dashboard{background:#fff;color:#151513}
+#nav-panel{z-index:32}
+#nav-outside{z-index:31}
+nav[aria-label="Main navigation"]{z-index:33}
+.shell{max-width:1600px;margin:auto;padding-left:max(165px,12.7vw);padding-right:max(5.5vw,24px)}
+.featured-rail{padding-left:max(165px,12.7vw);padding-right:max(5.5vw,24px);scroll-padding-left:max(165px,12.7vw)}
+.intro{padding-top:190px;padding-bottom:55px}
+.intro h1{font-size:clamp(66px,8.4vw,136px);line-height:.98;letter-spacing:-.075em;margin:18px 0 30px}
+.intro-desc{max-width:740px}
+.filters{position:relative;z-index:1;flex-wrap:wrap;overflow:visible}
+@media(min-width:761px) and (max-width:1050px){.shell{padding-left:155px}.featured-rail{padding-left:155px;scroll-padding-left:155px}}
+@media(max-width:760px){
+  header{padding:16px;background:#f9f7ed;align-items:center}
+  header .logo{font-size:17px}
+  header #dashboard{font-size:11px;padding:9px}
+  .shell{padding-left:6%;padding-right:6%}
+  .featured-rail{padding-left:6%;padding-right:6%;scroll-padding-left:6%}
+  .intro{padding-top:128px;padding-bottom:28px}
+  .intro h1{font-size:clamp(60px,13vw,90px);line-height:1.01}
+  .filters{gap:8px}
+  .filter{font-size:12px;padding:10px 15px}
+  #signature-footer{padding-bottom:115px}
+}
+
+/* Portfolio footer — independent scoped styles, 2026 */
+#signature-footer{--sf-ink:#f6f5f2;position:relative;isolation:isolate;overflow:hidden;background:#090a0c;color:var(--sf-ink);min-height:690px;padding:90px clamp(24px,5.4vw,100px) 26px;font-family:Arial,Helvetica,sans-serif}
+#signature-footer *{box-sizing:border-box}
+#signature-footer .sf-effects{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse 65% 55% at 50% 45%,#16191e 0%,transparent 73%)}
+#signature-footer .sf-effects:before{content:"";position:absolute;inset:-90%;background-image:linear-gradient(to right,rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.035) 1px,transparent 1px);background-size:90px 90px;transform:rotate(-12deg);mask-image:radial-gradient(circle at center,#000,transparent 53%);animation:sfDrift 28s linear infinite}
+#signature-footer .sf-aura{position:absolute;left:var(--sf-x,50%);top:var(--sf-y,40%);width:min(600px,75vw);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(105,116,145,.20),rgba(68,79,101,.07) 35%,transparent 70%);filter:blur(12px);transition:left .25s ease-out,top .25s ease-out}
+#signature-footer .sf-wrap{width:min(1320px,100%);margin:auto;position:relative}
+#signature-footer .sf-top{display:flex;justify-content:space-between;align-items:center;gap:20px}
+#signature-footer .sf-signature{font-size:clamp(17px,1.7vw,23px);font-weight:900;line-height:.94;letter-spacing:-.07em}
+#signature-footer .sf-contact{background:#f6f5f2;color:#090a0c;text-decoration:none;border-radius:100px;padding:13px 20px;font-size:12px;font-weight:800;letter-spacing:.015em;transition:transform .25s,background .25s}
+#signature-footer .sf-contact:hover,#signature-footer .sf-contact:focus-visible{background:#dcdcdc;transform:translateY(-3px)}
+#signature-footer .sf-hero{text-align:center;padding:75px 0 94px}
+#signature-footer .sf-eyebrow{font-size:12px;letter-spacing:.23em;font-weight:700;color:#a6a8ac;text-transform:uppercase;margin:0 0 20px}
+#signature-footer .sf-title{font-size:clamp(54px,8.6vw,150px);line-height:.86;letter-spacing:-.087em;font-weight:900;margin:0 auto;max-width:1290px;text-wrap:balance}
+#signature-footer .sf-title .sf-muted{color:#777980}
+#signature-footer .sf-hero-link{display:inline-flex;align-items:center;gap:18px;margin-top:46px;font-size:12px;font-weight:800;color:#f5f5f5;letter-spacing:.08em;text-decoration:none}
+#signature-footer .sf-orb{display:inline-grid;place-items:center;width:43px;height:43px;border:1px solid #ffffff65;border-radius:50%;font-size:22px;transition:transform .25s,background .25s,color .25s}
+#signature-footer .sf-hero-link:hover .sf-orb{transform:translate(5px,-5px);background:#fff;color:#111}
+#signature-footer .sf-links{display:grid;grid-template-columns:1.1fr 1.25fr 1.3fr 1fr;gap:clamp(16px,4vw,65px);border-top:1px solid #ffffff26;padding:29px 0 55px}
+#signature-footer .sf-col{min-width:0}
+#signature-footer .sf-col-title{font-size:13px;font-weight:400;color:#94969c;margin:0 0 21px;letter-spacing:.015em}
+#signature-footer .sf-col a,#signature-footer .sf-col button{display:block;width:fit-content;background:none;border:0;padding:0;margin:0 0 11px;color:#f5f5f5;text-decoration:none;font:800 13px/1.45 Arial,Helvetica,sans-serif;text-transform:uppercase;text-align:left;cursor:pointer;transition:color .2s,transform .2s}
+#signature-footer .sf-col a:hover,#signature-footer .sf-col button:hover{color:#b7c6e6;transform:translateX(5px)}
+#signature-footer .sf-bottom{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;border-top:1px solid #ffffff24;padding-top:20px;color:#989ba0;font-size:12px}
+#signature-footer :focus-visible{outline:2px solid white;outline-offset:4px}
+@keyframes sfDrift{to{transform:rotate(-12deg) translate3d(90px,60px,0)}}
+@media(max-width:760px){#signature-footer{padding:56px 24px 95px;min-height:0}#signature-footer .sf-hero{padding:75px 0 85px}#signature-footer .sf-title{font-size:clamp(48px,11vw,85px);line-height:.96;letter-spacing:-.076em}#signature-footer .sf-links{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}#signature-footer .sf-col a,#signature-footer .sf-col button{font-size:11px}#signature-footer .sf-bottom{line-height:1.6}#signature-footer .sf-contact{padding:11px 13px;font-size:10px}}
+@media(max-width:380px){#signature-footer .sf-links{grid-template-columns:1fr 1fr;gap:18px}#signature-footer .sf-title{font-size:43px}}
+@media(prefers-reduced-motion:reduce){#signature-footer .sf-effects:before{animation:none}#signature-footer .sf-aura{transition:none}#signature-footer .sf-contact,#signature-footer .sf-orb,#signature-footer .sf-col a,#signature-footer .sf-col button{transition:none}}
 </style></head>
 <body>
-<header class="topbar"><a class="wordmark" href="index.html#home" aria-label="R. Sakthi Saravanan, home">R. SAKTHI<br>SARAVANAN<span>.</span></a><nav class="top-links" aria-label="Page navigation"><a href="index.html#work">Work</a><a href="index.html#creative">Disciplines</a><a href="index.html#signature-footer">Contact</a><a class="home-pill" href="index.html#home">Back to Home ↗</a></nav></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<header><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard">Dashboard View</button></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M46 42.3333V33.3559C46 32.6325 45.8528 31.9167 45.5675 31.252C45.2821 30.5872 44.8645 29.9875 44.34 29.4893L35.8373 21.4133C35.3417 20.9424 34.6843 20.6799 34.0007 20.6799C33.3171 20.6799 32.6596 20.9424 32.164 21.4133L23.66 29.4893C23.1355 29.9875 22.7179 30.5872 22.4325 31.252C22.1472 31.9167 22 32.6325 22 33.3559V42.3333C22 43.0405 22.281 43.7188 22.781 44.2189C23.2811 44.719 23.9594 44.9999 24.6667 44.9999H43.3333C44.0406 44.9999 44.7189 44.719 45.219 44.2189C45.719 43.7188 46 43.0405 46 42.3333Z" fill="#8E827C" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
 <path d="M30 37C30 36.2044 30.281 35.4413 30.781 34.8787C31.2811 34.3161 31.9594 34 32.6667 34H35.3333C36.0406 34 36.7189 34.3161 37.219 34.8787C37.719 35.4413 38 36.2044 38 37V46H30V37Z" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
@@ -87,7 +147,26 @@ body.panel-open nav[aria-label="Main navigation"] a[aria-expanded=true]{backgrou
 <article class="work-card " data-category="product" tabindex="0" aria-label="Interface Explorations project"><div class="wc-copy"><span class="wc-kicker">UI Design</span><h3>Interface Explorations</h3><p>Purposeful screens, layouts and interactions.</p></div><div class="wc-media"><img src="assets/Login.webp" alt="Interface Explorations project visual" loading="lazy"></div><span class="wc-arrow" aria-hidden="true">↗</span></article></div></section>
 <div class="shell"><section class="spotlight" aria-labelledby="spotlight-title"><div class="spotlight-copy"><span class="eyebrow">A closer look</span><h2 id="spotlight-title">Designing for<br>real-world complexity.</h2><p>Enterprise systems. Emerging technology. Everyday interactions. Built with clarity, craft and purpose.</p><a class="spotlight-link" href="index.html#work">Explore featured work ↗</a></div><div class="spotlight-visual"><img src="assets/Dashbaord.webp" loading="lazy" alt="Dashboard interface design"></div></section><p class="smallnote">Project classification under Professional and Freelance will be added after the final project list is confirmed. Explore the work by discipline for now.</p></div>
 </main>
-<footer class="footer"><div class="footer-inner"><div class="eyebrow">What's next?</div><h2>Good design.<br><span>Greater impact.</span></h2><a href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" target="_blank" rel="noopener noreferrer">LET'S CONNECT ↗</a><div class="footer-bottom"><span>© 2026 R. Sakthi Saravanan</span><a href="index.html#home">Back to home ↑</a></div></div></footer>
+<footer id="signature-footer" aria-label="Portfolio footer">
+  <div class="sf-effects" aria-hidden="true"><div class="sf-aura"></div></div>
+  <div class="sf-wrap">
+    <div class="sf-top"><div class="sf-signature">R. SAKTHI<br>SARAVANAN<span style="color:#85878d">.</span></div><a class="sf-contact" href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" target="_blank" rel="noopener noreferrer">LET'S CONNECT ↗</a></div>
+    <div class="sf-hero">
+      <p class="sf-eyebrow">Design for what matters</p>
+      <h2 class="sf-title"><span class="sf-muted">Make complexity</span><br>feel effortless<span style="color:#aaaeb8">.</span></h2>
+      <a class="sf-hero-link" href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" target="_blank" rel="noopener noreferrer">LET'S BUILD SOMETHING <span class="sf-orb" aria-hidden="true">↗</span></a>
+    </div>
+    <div class="sf-links">
+      <div class="sf-col"><h3 class="sf-col-title">Navigate</h3><a href="#home">Home</a><a href="all-works.html">All Works</a><a href="#work">Professional</a><a href="#more">Freelance</a><a href="#creative">Creative disciplines</a></div>
+      <div class="sf-col"><h3 class="sf-col-title">Expertise</h3><a href="#creative">Product design &amp; UX/UI</a><a href="#creative">Graphic design</a><a href="#creative">Brand identity</a><a href="#creative">Packaging design</a><a href="#creative">AI films &amp; ads</a></div>
+      <div class="sf-col"><h3 class="sf-col-title">Selected work</h3><a href="#work">Pixel to Code</a><a href="#work">Continuity Patrol</a><a href="#work">Replicator</a><a href="#more">Explore more</a></div>
+      <div class="sf-col"><h3 class="sf-col-title">Explore more</h3><a href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><button type="button" id="sf-resume-open">View resume ↗</button><a href="#home">Back to top ↑</a></div>
+    </div>
+    <div class="sf-bottom"><span>© 2026 R. Sakthi Saravanan. Crafted with intent.</span><span>Chennai, India · Independent Product Designer</span></div>
+  </div>
+</footer><script>
+(()=>{const f=document.getElementById('signature-footer');if(!f)return;const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;if(!reduced&&window.matchMedia('(pointer:fine)').matches){let raf=0;f.addEventListener('pointermove',e=>{if(raf)return;raf=requestAnimationFrame(()=>{const r=f.getBoundingClientRect();f.style.setProperty('--sf-x',(e.clientX-r.left)+'px');f.style.setProperty('--sf-y',(e.clientY-r.top)+'px');raf=0})},{passive:true})}document.getElementById('sf-resume-open').addEventListener('click',()=>{const d=document.getElementById('allworks-cv-dialog');if(d&&!d.open)d.showModal()})})();
+</script>
 <script>
 (()=>{const buttons=[...document.querySelectorAll('.filter')],cards=[...document.querySelectorAll('.work-card')];buttons.forEach(b=>b.addEventListener('click',()=>{const tag=b.dataset.filter;buttons.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));cards.forEach(c=>c.classList.toggle('is-hidden',tag!=='all'&&c.dataset.category!==tag));document.getElementById('project-rail').scrollTo({left:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});}));const rail=document.getElementById('project-rail');rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();rail.scrollBy({left:(e.key==='ArrowRight'?1:-1)*380,behavior:'smooth'})}})})();
 </script>
@@ -101,4 +180,4 @@ function open(a){if(active===a){close();return;}close();active=a;heading.textCon
 links.forEach(a=>{if(a.title==='Home'||a.title==='LinkedIn'){a.addEventListener('click',close);return;}if(a.title==='Resume'){a.addEventListener('click',e=>{e.preventDefault();close();document.getElementById('allworks-cv-dialog').showModal()});return;}a.addEventListener('click',e=>{e.preventDefault();open(a)});a.setAttribute('aria-controls','nav-panel');a.setAttribute('aria-expanded','false')});
 document.getElementById('nav-close').addEventListener('click',close);document.getElementById('nav-outside').addEventListener('click',close);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){const selected=active;close();selected.focus()}});
 })();
-</script></body></html>
+</script><script>document.getElementById('dashboard').addEventListener('click',()=>{location.href='index.html#home'});</script></body></html>
