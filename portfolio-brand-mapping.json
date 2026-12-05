@@ -1,0 +1,77 @@
+{
+  "note": "Brand identity and Worked for labels, provided by portfolio owner. Logo files pending upload unless already supplied.",
+  "brands": {
+    "Perpetuuiti": {
+      "nature": "IT Company",
+      "workedFor": "Perpetuuiti"
+    },
+    "Nandan": {
+      "nature": "Divine Products",
+      "workedFor": "Nandan"
+    },
+    "Cast Away": {
+      "nature": "Women's Lifestyle",
+      "workedFor": "Cast Away"
+    },
+    "Resilix": {
+      "nature": "Software",
+      "workedFor": "Perpetuuiti"
+    },
+    "Pixel to Code": {
+      "nature": "Software",
+      "workedFor": "Design Friendly"
+    },
+    "Design Friendly": {
+      "nature": "Design Services Company",
+      "workedFor": "Design Friendly"
+    },
+    "Tila": {
+      "nature": "Tailoring & Fashion",
+      "workedFor": "Tila"
+    },
+    "Continuity Patrol": {
+      "nature": "Software",
+      "workedFor": "Perpetuuiti"
+    },
+    "Cloud Patrol": {
+      "nature": "Software",
+      "workedFor": "Perpetuuiti"
+    },
+    "Migration Tool": {
+      "nature": "Software",
+      "workedFor": "Perpetuuiti"
+    },
+    "EMO Patrol": {
+      "nature": "Software",
+      "workedFor": "Perpetuuiti"
+    },
+    "Pactronics": {
+      "nature": "Services Company",
+      "workedFor": "Independent Work"
+    },
+    "ROOST": {
+      "nature": "Mobile App",
+      "workedFor": "Independent Work"
+    },
+    "Washflinx": {
+      "nature": "Mobile App",
+      "workedFor": "Skyflinx"
+    },
+    "iDAR & eDAR": {
+      "nature": "App",
+      "workedFor": "NIC Chennai"
+    },
+    "Continuity Vault": {
+      "nature": "Software",
+      "workedFor": "Perpetuuiti"
+    },
+    "Squbix Digital": {
+      "nature": "IT Services",
+      "workedFor": "Squbix Digital"
+    },
+    "Hardman Collections": {
+      "nature": "Bespoke Tailoring",
+      "workedFor": "Hardman Collections"
+    }
+  }
+}
