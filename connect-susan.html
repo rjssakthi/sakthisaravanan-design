@@ -236,6 +236,16 @@ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-v
 @media(max-width:800px){#showcase .susan-component-grid{gap:14px}#showcase .susan-component-visual img{width:200%}}
 @media(max-width:620px){#showcase .susan-component-grid{grid-template-columns:1fr}#showcase .susan-component-card{min-height:345px}#showcase .susan-component-copy{padding:24px 23px 12px}#showcase .susan-component-visual{min-height:185px}#showcase .susan-component-files{min-height:315px}}
 
+
+/* Preserve the full newly uploaded artwork within the first two UI-detail cards */
+#showcase .susan-component-prompt .susan-component-visual,
+#showcase .susan-component-agents .susan-component-visual{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border-radius:16px;margin:14px 18px 0;min-height:210px}
+#showcase .susan-component-prompt .susan-component-visual{background:#fff7fd;min-height:205px}
+#showcase .susan-component-agents .susan-component-visual{background:#fff;min-height:270px}
+#showcase .susan-component-prompt .susan-component-visual img,
+#showcase .susan-component-agents .susan-component-visual img{position:static;display:block;width:100%;height:100%;max-width:100%;max-height:330px;object-fit:contain;object-position:center;border:0;border-radius:0;box-shadow:none}
+#showcase .susan-component-prompt .susan-component-visual img{max-height:230px}
+@media(max-width:620px){#showcase .susan-component-prompt .susan-component-visual,#showcase .susan-component-agents .susan-component-visual{margin:10px 14px 0}}
 </style>
 </head>
 <body>
@@ -317,8 +327,8 @@ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-v
   </div>
   <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows simple.</h3><p>A closer look at the input patterns, controls, feedback and UI components that bring Connect SUSAN together.</p></div>
 <div class="susan-component-grid" aria-label="Connect SUSAN interaction and component details">
-  <article class="susan-component-card susan-component-prompt"><div class="susan-component-copy"><span>CONVERSATIONAL INPUT</span><h4>Ask naturally.<br>Find answers faster.</h4><p>A focused entry point supports everyday questions and guided AI assistance.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/02.webp" alt="Original Connect SUSAN AI Chat prompt composer and supporting actions" loading="lazy"></div></article>
-  <article class="susan-component-card susan-component-agents"><div class="susan-component-copy"><span>AGENT TEMPLATES</span><h4>Start with the right agent.</h4><p>Recognisable templates simplify the first step of configuring conversational AI.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/05.webp" alt="Original Connect SUSAN conversational AI template selection cards" loading="lazy"></div></article>
+  <article class="susan-component-card susan-component-prompt"><div class="susan-component-copy"><span>CONVERSATIONAL INPUT</span><h4>Ask naturally.<br>Find answers faster.</h4><p>A focused entry point supports everyday questions and guided AI assistance.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/voice-interaction.webp" alt="Connect SUSAN voice interaction microphone illustration uploaded by the designer" loading="lazy"></div></article>
+  <article class="susan-component-card susan-component-agents"><div class="susan-component-copy"><span>AGENT TEMPLATES</span><h4>Start with the right agent.</h4><p>Recognisable templates simplify the first step of configuring conversational AI.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/agent-template-cards.webp" alt="Connect SUSAN four original agent template cards: Blank Template, Support Agent, Finance Agent and Travel Guide" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-status"><div class="susan-component-copy"><span>STATUS &amp; FEEDBACK</span><h4>See what needs attention.</h4><p>Distinct statuses make ongoing, completed and pending call activities easy to identify.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/03.webp" alt="Original Connect SUSAN call status chips, call list and feedback indicators" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-files"><div class="susan-component-copy"><span>FILE INTERACTIONS</span><h4>Bring knowledge into the flow.</h4><p>A clear upload surface reduces friction when adding supporting documents.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/08.webp" alt="Original Connect SUSAN drag-and-drop file upload dialog" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-knowledge"><div class="susan-component-copy"><span>KNOWLEDGE SOURCES</span><h4>One place for every source.</h4><p>URL, document and text actions give users distinct paths to build an AI knowledge base.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/07.webp" alt="Original Connect SUSAN Add URL, Add Files and Create Text controls" loading="lazy"></div></article>
