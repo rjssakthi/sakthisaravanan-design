@@ -159,6 +159,26 @@ nav[aria-label="Main navigation"]{z-index:33}
 #all-works-gallery .gallery-card .gallery-desc{font-weight:400}
 #all-works-gallery .gallery-card .gallery-meta span{font-weight:400}
 #all-works-gallery .gallery-card .gallery-brand,#all-works-gallery .gallery-card .gallery-brand-employer,#all-works-gallery .gallery-card .gallery-brand-glyph{font-weight:400!important}
+
+/* Showcase before universal footer: dashboard image with animated editorial stack */
+#works-spotlight{width:calc(100% - clamp(48px,7vw,112px));max-width:1520px;margin:70px auto 100px;display:grid;grid-template-columns:1fr 1.05fr;min-height:550px;overflow:hidden;border-radius:27px;background:#161616;isolation:isolate}
+#works-spotlight *{box-sizing:border-box}
+#works-spotlight .ws-copy{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(36px,5vw,84px);color:#fff;z-index:2}
+#works-spotlight .ws-kicker{font:700 13px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.27em;color:#a8a8a8;margin-bottom:28px}
+#works-spotlight .ws-copy h2{font-size:clamp(40px,4.75vw,82px);font-weight:800;letter-spacing:-.07em;line-height:1.03;margin:0 0 27px;color:#fff}
+#works-spotlight .ws-copy p{font-size:clamp(17px,1.55vw,23px);line-height:1.45;color:#b7b7b7;margin:0;max-width:550px;letter-spacing:-.023em}
+#works-spotlight .ws-cta{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#161616;background:#fff;border-radius:90px;font:700 13px/1.3 Arial,Helvetica,sans-serif;padding:16px 23px;margin-top:38px;transition:transform .24s,box-shadow .24s}
+#works-spotlight .ws-cta:hover,#works-spotlight .ws-cta:focus-visible{transform:translateY(-3px);box-shadow:0 9px 25px #ffffff20}
+#works-spotlight .ws-visual{position:relative;background:#ebf2e7;min-height:550px;overflow:hidden}
+#works-spotlight .ws-track{position:absolute;inset:-17% -24% -30% -14%;transform:rotate(-8deg);display:flex;flex-direction:column;gap:24px;will-change:transform;animation:ws-drift 15s ease-in-out infinite alternate}
+#works-spotlight .ws-screen{flex:none;border-radius:18px;overflow:hidden;border:1px solid #ffffffeb;background:#fff;box-shadow:0 15px 52px #20331c25;transform:rotate(1deg);height:58%;width:100%}
+#works-spotlight .ws-screen img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(.95)}
+#works-spotlight .ws-screen.secondary{height:43%;width:85%;margin-left:14%;transform:rotate(-2deg)}
+#works-spotlight .ws-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#ebf2e72c,transparent 20%,transparent 80%,#e2ece02f);z-index:1;pointer-events:none}
+@keyframes ws-drift{from{transform:translate3d(0,5%,0) rotate(-8deg)}to{transform:translate3d(-1%,-18%,0) rotate(-6deg)}}
+@media(max-width:800px){#works-spotlight{grid-template-columns:1fr;min-height:0;margin:60px auto 85px}#works-spotlight .ws-copy{padding:44px 35px 48px}#works-spotlight .ws-copy h2{font-size:clamp(40px,7vw,70px)}#works-spotlight .ws-visual{min-height:330px}#works-spotlight .ws-track{inset:-20% -17% -36% -5%}}
+@media(max-width:500px){#works-spotlight{width:calc(100% - 34px);border-radius:22px}#works-spotlight .ws-copy{padding:35px 27px 42px}#works-spotlight .ws-visual{min-height:280px}}
+@media(prefers-reduced-motion:reduce){#works-spotlight .ws-track{animation:none;transform:rotate(-5deg)}#works-spotlight .ws-cta{transition:none}}
 </style></head>
 <body>
 <header><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard">Dashboard View</button></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -208,6 +228,21 @@ nav[aria-label="Main navigation"]{z-index:33}
 <article class="gallery-card" data-category="product" aria-label="Workflow Explorations project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/orbit-workflow.webp" alt="Workflow Explorations visual" loading="lazy"></div><h3>Workflow Explorations</h3><p class="gallery-desc">Exploring how information and actions connect across complex journeys.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
 <article class="gallery-card" data-category="product" aria-label="Interface Explorations project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/Login.webp" alt="Interface Explorations visual" loading="lazy"></div><h3>Interface Explorations</h3><p class="gallery-desc">Screen-level explorations balancing structure, visuals and usability.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article></div><p class="gallery-empty" hidden>No projects in this category yet.</p></section>
 </main>
+
+<section id="works-spotlight" aria-label="Closer look at enterprise design">
+  <div class="ws-copy">
+    <span class="ws-kicker">A CLOSER LOOK</span>
+    <h2>Designing for<br>real-world<br>complexity.</h2>
+    <p>Enterprise systems. Emerging technology. Everyday interactions. Built with clarity, craft and purpose.</p>
+    <a class="ws-cta" href="index.html#work">Explore featured work <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="ws-visual" aria-label="Animated showcase of enterprise dashboard designs">
+    <div class="ws-track" aria-hidden="true">
+      <div class="ws-screen primary"><img src="assets/Dashbaord.webp" alt="" loading="lazy"></div>
+      <div class="ws-screen secondary"><img src="assets/continuity-vault.webp" alt="" loading="lazy"></div>
+    </div>
+  </div>
+</section>
 <footer id="signature-footer" aria-label="Portfolio footer">
   <div class="sf-effects" aria-hidden="true"><div class="sf-aura"></div></div>
   <div class="sf-wrap">
