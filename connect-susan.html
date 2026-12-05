@@ -64,6 +64,28 @@ body.panel-open .topbar #dashboard{background:#fff;color:#151513}
 #nav-panel h2{color:#999;font-weight:700}
 #nav-options a{line-height:1.08}
 
+
+/* Translucent, colour-blended navigation on the Connect SUSAN gradient hero */
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a svg rect {
+ fill:rgba(255,255,255,.13);
+ transition:fill .25s ease;
+}
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a svg path[fill]:not([fill="none"]) {
+ fill:rgba(255,255,255,.62);
+ transition:fill .25s ease;
+}
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a svg path[stroke] {
+ stroke:rgba(255,255,255,.62);
+ transition:stroke .25s ease;
+}
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:hover svg rect,
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-visible svg rect {
+ fill:rgba(255,255,255,.24);
+}
+@media(max-width:700px){
+ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"]{background:rgba(255,255,255,.11);backdrop-filter:blur(10px)}
+}
+
 </style>
 </head>
 <body>
@@ -131,7 +153,7 @@ body.panel-open .topbar #dashboard{background:#fff;color:#151513}
  const hero=document.querySelector('#hero');
  if(!header||!hero)return;
  let queued=false;
- function update(){queued=false;const r=hero.getBoundingClientRect(),h=header.getBoundingClientRect();header.classList.toggle('on-cream',r.bottom<=h.bottom);}
+ function update(){queued=false;const r=hero.getBoundingClientRect(),h=header.getBoundingClientRect();header.classList.toggle('on-cream',r.bottom<=h.bottom);document.body.classList.toggle('susan-hero-nav',r.bottom>h.bottom);}
  function schedule(){if(!queued){queued=true;requestAnimationFrame(update)}}
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);update();
  document.querySelector('#dashboard')?.addEventListener('click',()=>{
