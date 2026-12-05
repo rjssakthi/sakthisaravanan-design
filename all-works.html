@@ -179,6 +179,29 @@ nav[aria-label="Main navigation"]{z-index:33}
 @media(max-width:800px){#works-spotlight{grid-template-columns:1fr;min-height:0;margin:60px auto 85px}#works-spotlight .ws-copy{padding:44px 35px 48px}#works-spotlight .ws-copy h2{font-size:clamp(40px,7vw,70px)}#works-spotlight .ws-visual{min-height:330px}#works-spotlight .ws-track{inset:-20% -17% -36% -5%}}
 @media(max-width:500px){#works-spotlight{width:calc(100% - 34px);border-radius:22px}#works-spotlight .ws-copy{padding:35px 27px 42px}#works-spotlight .ws-visual{min-height:280px}}
 @media(prefers-reduced-motion:reduce){#works-spotlight .ws-track{animation:none;transform:rotate(-5deg)}#works-spotlight .ws-cta{transition:none}}
+
+/* Spotlight matched to homepage 16:9 video container */
+#works-spotlight{
+  width:min(80.8%,1292.8px);
+  max-width:1292.8px;
+  aspect-ratio:16/9;
+  min-height:0;
+  height:auto;
+  margin:70px auto 100px;
+  grid-template-columns:1fr 1.05fr;
+}
+#works-spotlight .ws-visual{min-height:0;height:100%}
+#works-spotlight .ws-copy{padding:clamp(28px,4vw,68px)}
+#works-spotlight .ws-copy h2{font-size:clamp(33px,4.2vw,70px)}
+#works-spotlight .ws-copy p{font-size:clamp(15px,1.4vw,21px)}
+@media(max-width:800px){
+  #works-spotlight{width:80.8%;aspect-ratio:auto;display:grid;grid-template-columns:1fr;min-height:0}
+  #works-spotlight .ws-visual{min-height:300px;height:300px}
+}
+@media(max-width:500px){
+  #works-spotlight{width:80.8%;margin:50px auto 70px}
+  #works-spotlight .ws-visual{height:240px;min-height:240px}
+}
 </style></head>
 <body>
 <header><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard">Dashboard View</button></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
