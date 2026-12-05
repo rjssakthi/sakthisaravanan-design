@@ -16,20 +16,21 @@
 @media(max-width:850px){.topbar{padding:18px 22px}.nav-actions>a:not(.back){display:none}.note{margin-top:22px}.hero{padding:38px 0 58px}.hero-topline{display:block;margin-bottom:42px}.hero-meta-inline{display:block;margin-top:8px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{font-size:clamp(58px,22vw,110px)}.hero-lede{font-size:22px}.hero-footer{display:block;margin-top:42px}.hero-footer span{display:inline-block;margin-top:18px}.section{padding:65px 0}.two-col{grid-template-columns:1fr;gap:12px}.info-grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr}.sequence{grid-template-columns:repeat(2,1fr)}.swatches{grid-template-columns:repeat(3,1fr)}.icon-grid{grid-template-columns:repeat(2,1fr)}.gallery{gap:34px}.gallery figcaption{flex-wrap:wrap}.deliverables{grid-template-columns:1fr}.next{padding:75px 0}.bottom{flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-/* Connect SUSAN header — preserve existing labels and links, switch palette with scroll */
-.topbar{background:linear-gradient(110deg,#E02E84 0%,#B42B91 45%,#440C94 100%);border-bottom-color:rgba(255,255,255,.16);color:#fff;backdrop-filter:none;transition:background-color .3s ease,border-color .3s ease,color .3s ease,box-shadow .3s ease}
-.topbar .brand,.topbar .nav-actions a{color:inherit}
-.topbar .brand span{color:#fff}
-.topbar .nav-actions .back{border-color:rgba(255,255,255,.65);background:#fff;color:#23172e}
-.topbar.on-cream{background:#f9f7ed;border-bottom-color:#e3dfd6;color:#151513;box-shadow:0 6px 24px rgba(25,20,22,.035)}
-.topbar.on-cream .brand span{color:#ff7622}
-.topbar.on-cream .nav-actions .back{background:#151513;color:#fff;border-color:#151513}
-@media(max-width:850px){.topbar{align-items:center}}
-@media(prefers-reduced-motion:reduce){.topbar{transition:none}}
+/* Homepage header reused: fixed, two-line brand, Dashboard View, automatic contrast */
+.topbar{position:fixed;inset:0 0 auto;z-index:34;display:flex;align-items:flex-start;justify-content:space-between;padding:28px;background:transparent;border:0;box-shadow:none;backdrop-filter:none;color:#fff;pointer-events:none;transition:background-color .3s ease}
+.topbar>*{pointer-events:auto}
+.topbar .logo{font-family:Arial,Helvetica,sans-serif;font-weight:900;line-height:.95;letter-spacing:-1px;font-size:23px;color:#fff;transition:color .3s ease}
+.topbar #dashboard{font-family:Arial,Helvetica,sans-serif;cursor:pointer;border:0;background:#fff;color:#151513;border-radius:7px;padding:12px 18px;font-size:13px;font-weight:bold;transition:color .3s ease,background-color .3s ease}
+.topbar.on-cream{background:#f9f7ed}
+.topbar.on-cream .logo{color:#151513}
+.topbar.on-cream #dashboard{background:#151513;color:#fff}
+.hero{padding-top:160px}
+@media(max-width:700px){.topbar{padding:16px;align-items:center}.topbar .logo{font-size:17px}.topbar #dashboard{padding:9px;font-size:11px}.hero{padding-top:112px}}
+@media(prefers-reduced-motion:reduce){.topbar,.topbar .logo,.topbar #dashboard{transition:none}}
 </style>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="index.html" aria-label="Home">Sakthi<br>Saravanan<span>.</span></a><nav class="nav-actions" aria-label="Project navigation"><a href="index.html">Home</a><a href="all-works.html">All Works</a><a class="back" href="all-works.html#project-connect-susan"><span aria-hidden="true">←</span> Back to Works</a></nav></header>
+<header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <main class="container">
 
 <section class="hero" id="hero" aria-labelledby="project-title"><div class="hero-shell"><div class="hero-topline"><span class="hero-kicker">Product UX/UI · Enterprise AI · Business Continuity</span><span class="hero-meta-inline">Worked for Perpetuuiti</span></div><div class="hero-grid"><div class="hero-copy"><p class="hero-index">01 / Project Hero</p><h1 id="project-title">Connect<br><span>SUSAN.</span></h1><p class="hero-lede">From an AI BCM Consultant to an intelligent, proactive enterprise agent.</p></div><div class="hero-side"><div class="hero-stat"><span>Category</span><strong>Product UX/UI</strong></div><div class="hero-stat"><span>Worked for</span><strong>Perpetuuiti</strong></div><div class="hero-stat"><span>Focus</span><strong>Conversational AI, AI Agents &amp; Knowledge Management</strong></div></div></div><div class="hero-footer"><p>Designing an enterprise AI experience that brings together conversational support, agent workflows, knowledge management and operational continuity.</p><span>Scroll to explore ↓</span></div></div></section>
@@ -58,13 +59,20 @@
 
 <script id="susan-header-state">
 (()=>{
- const header=document.querySelector('.topbar');
- const hero=document.getElementById('hero');
+ const header=document.querySelector('#portfolio-header');
+ const hero=document.querySelector('#hero');
  if(!header||!hero)return;
- let scheduled=false;
- function update(){scheduled=false;const heroBottom=hero.getBoundingClientRect().bottom;header.classList.toggle('on-cream',heroBottom<=header.getBoundingClientRect().bottom+1)}
- function schedule(){if(!scheduled){scheduled=true;requestAnimationFrame(update)}}
+ let queued=false;
+ function update(){queued=false;const r=hero.getBoundingClientRect(),h=header.getBoundingClientRect();header.classList.toggle('on-cream',r.bottom<=h.bottom);}
+ function schedule(){if(!queued){queued=true;requestAnimationFrame(update)}}
  addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);update();
+ document.querySelector('#dashboard')?.addEventListener('click',()=>{
+  let n=document.querySelector('#dashboard-notice');
+  if(!n){n=document.createElement('div');n.id='dashboard-notice';n.setAttribute('role','status');n.style.cssText='position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#151513;color:#fff;padding:14px 20px;border-radius:12px;z-index:50;font:14px Arial,sans-serif';document.body.append(n)}
+  n.textContent='Dashboard View is planned for a later phase.';n.hidden=false;
+  clearTimeout(window.__dashboardNoticeTimeout);
+  window.__dashboardNoticeTimeout=setTimeout(()=>n.hidden=true,3000);
+ });
 })();
 </script>
 </body></html>
