@@ -305,6 +305,67 @@ nav[aria-label="Main navigation"]{z-index:33}
 #all-works-gallery .gallery-filters::-webkit-scrollbar{display:none}
 #all-works-gallery .gallery-filter{flex:0 0 auto}
 @media(max-width:700px){#all-works-gallery .gallery-toolbar{align-items:flex-start}#all-works-gallery .gallery-filters{width:100%}}
+
+/* Refined 475x573 card reference */
+#all-works-gallery .gallery-grid{
+  grid-template-columns:repeat(2,minmax(0,475px));
+  column-gap:clamp(24px,5.4vw,78px);
+  row-gap:48px;
+  justify-content:center;
+}
+#all-works-gallery .gallery-card{
+  width:100%;max-width:475px;height:573px;min-height:573px;
+  padding:20px;border-radius:19px;border:1px solid #eae9e5;
+  background:#fff;display:flex;flex-direction:column;overflow:hidden;
+  box-shadow:0 9px 28px rgba(0,0,0,.055)
+}
+#all-works-gallery .gallery-card-category{
+  font-size:20px;font-weight:400;line-height:1.22;letter-spacing:-.035em;
+  color:#000;margin:0 0 19px;flex:0 0 auto
+}
+#all-works-gallery .gallery-art{
+  width:100%;height:218px;aspect-ratio:auto;border-radius:17px;
+  background:#f2f0ed;flex:0 0 auto;overflow:hidden
+}
+#all-works-gallery .gallery-art img{width:100%;height:100%;object-fit:cover}
+#all-works-gallery .gallery-card h3{
+  font-size:29px;line-height:1.12;font-weight:500;letter-spacing:-.045em;
+  color:#000;margin:20px 0 8px;flex:0 0 auto
+}
+#all-works-gallery .gallery-subtitle{
+  color:#747474;font-size:16px;font-weight:400;line-height:1.35;
+  letter-spacing:-.018em;margin:0;flex:0 0 auto
+}
+#all-works-gallery .gallery-card .gallery-desc{
+  color:#747474;font-size:15px;font-weight:400;line-height:1.5;
+  letter-spacing:-.01em;margin:22px 0 12px;min-height:0;
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden
+}
+#all-works-gallery .gallery-meta{
+  margin-top:auto;border-top:1px solid #d5d5d5;padding:16px 0 0;
+  min-height:58px;display:flex;align-items:center;justify-content:space-between;
+  gap:15px
+}
+#all-works-gallery .gallery-meta span{color:#747474;font-weight:400;font-size:16px}
+#all-works-gallery .gallery-meta .gallery-brand{
+  color:#25212b;font-size:19px;letter-spacing:-.045em;
+  line-height:1.1;font-weight:400!important;text-align:right
+}
+#all-works-gallery .gallery-brand-employer{display:inline-flex;align-items:center;gap:6px}
+#all-works-gallery .gallery-brand-glyph{font-size:22px!important;color:#d73b77!important;font-weight:400!important}
+@media(max-width:700px){
+  #all-works-gallery .gallery-grid{grid-template-columns:minmax(0,475px);gap:28px}
+  #all-works-gallery .gallery-card{height:573px;min-height:573px;padding:18px}
+  #all-works-gallery .gallery-card-category{font-size:19px}
+  #all-works-gallery .gallery-art{height:210px}
+  #all-works-gallery .gallery-card h3{font-size:27px}
+  #all-works-gallery .gallery-subtitle{font-size:15px}
+  #all-works-gallery .gallery-card .gallery-desc{font-size:14px}
+}
+@media(max-width:370px){
+  #all-works-gallery .gallery-card{padding:15px}
+  #all-works-gallery .gallery-art{height:190px}
+}
 </style></head>
 <body>
 <header><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard">Dashboard View</button></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -341,18 +402,18 @@ nav[aria-label="Main navigation"]{z-index:33}
 <main id="all-works-gallery">
 <section class="gallery-hero" aria-labelledby="aw-title"><h1 id="aw-title">All<br><span>Works<b>.</b></span></h1><div class="gallery-down" aria-hidden="true">↓</div><p><strong>Ideas made tangible.</strong> From complex enterprise<br class="desktop-only"> products to memorable visual identities, every project<br class="desktop-only"> starts with a question worth solving.</p></section>
 <section class="gallery-list" aria-label="Projects gallery"><div class="gallery-toolbar"><div class="gallery-filters" role="group" aria-label="Filter works"><button type="button" class="gallery-filter" data-filter="all" aria-pressed="true">All</button><button type="button" class="gallery-filter" data-filter="uxui" aria-pressed="false">Product UX/UI</button><button type="button" class="gallery-filter" data-filter="sass" aria-pressed="false">SASS</button><button type="button" class="gallery-filter" data-filter="mobile" aria-pressed="false">Mobile UI</button><button type="button" class="gallery-filter" data-filter="graphic" aria-pressed="false">Graphic Design</button><button type="button" class="gallery-filter" data-filter="research" aria-pressed="false">Exprementation &amp; Research</button></div><nav class="gallery-pages" aria-label="Project pages"><button type="button" class="page-prev" aria-label="Previous page">‹</button><span class="page-numbers"></span><button type="button" class="page-next" aria-label="Next page">›</button></nav></div>
-<div class="gallery-grid" id="gallery-grid"><article class="gallery-card" data-category="uxui sass" aria-label="Continuity Vault project"><div class="gallery-card-category">Enterprise Product Design</div><div class="gallery-art"><img src="assets/continuity-vault.webp" alt="Continuity Vault visual" loading="eager"></div><h3>Continuity Vault</h3><p class="gallery-desc">Enterprise resilience dashboards that turn complex operations into clear decisions.</p><div class="gallery-meta"><span>Worked for</span><strong class="gallery-brand gallery-brand-employer"><span class="gallery-brand-glyph" aria-hidden="true">◆</span>Perpetuuiti</strong></div></article>
-<article class="gallery-card" data-category="uxui sass" aria-label="Replicator project"><div class="gallery-card-category">Enterprise Product Design</div><div class="gallery-art"><img src="assets/product-replicator.webp" alt="Replicator visual" loading="eager"></div><h3>Replicator</h3><p class="gallery-desc">Replication and disaster recovery workflows designed for clarity and control.</p><div class="gallery-meta"><span>Worked for</span><strong class="gallery-brand gallery-brand-employer"><span class="gallery-brand-glyph" aria-hidden="true">◆</span>Perpetuuiti</strong></div></article>
-<article class="gallery-card" data-category="uxui research" aria-label="Pixel to Code project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/product-pixel-to-code.webp" alt="Pixel to Code visual" loading="lazy"></div><h3>Pixel to Code</h3><p class="gallery-desc">Bringing editable design layers closer to production-ready code.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Design Friendly</strong></div></article>
-<article class="gallery-card" data-category="uxui sass" aria-label="Continuity Patrol project"><div class="gallery-card-category">Enterprise Product Design</div><div class="gallery-art"><img src="assets/product-continuity-patrol.webp" alt="Continuity Patrol visual" loading="lazy"></div><h3>Continuity Patrol</h3><p class="gallery-desc">Business continuity product journeys across planning, recovery and risk.</p><div class="gallery-meta"><span>Worked for</span><strong class="gallery-brand gallery-brand-employer"><span class="gallery-brand-glyph" aria-hidden="true">◆</span>Perpetuuiti</strong></div></article>
-<article class="gallery-card" data-category="graphic" aria-label="Nandan project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/nandan.webp" alt="Nandan visual" loading="lazy"></div><h3>Nandan</h3><p class="gallery-desc">Expressive packaging rooted in culture and thoughtful brand storytelling.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Nandan</strong></div></article>
-<article class="gallery-card" data-category="mobile uxui" aria-label="Roost project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/roost.webp" alt="Roost visual" loading="lazy"></div><h3>Roost</h3><p class="gallery-desc">A distinctive interface direction for a modern mobile experience.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Roost</strong></div></article>
-<article class="gallery-card" data-category="graphic" aria-label="Tila project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/tila.webp" alt="Tila visual" loading="lazy"></div><h3>Tila</h3><p class="gallery-desc">An expressive visual identity with a distinctive aesthetic.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Tila</strong></div></article>
-<article class="gallery-card" data-category="graphic" aria-label="OAKOO project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/logo-oakoo.webp" alt="OAKOO visual" loading="lazy"></div><h3>OAKOO</h3><p class="gallery-desc">A minimal identity exploration built around memorable visual forms.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">OAKOO</strong></div></article>
-<article class="gallery-card" data-category="graphic research" aria-label="Graphic Explorations project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/Villvam@4x 1.webp" alt="Graphic Explorations visual" loading="lazy"></div><h3>Graphic Explorations</h3><p class="gallery-desc">Colour, composition and storytelling through a series of visual explorations.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
-<article class="gallery-card" data-category="graphic" aria-label="Packaging Collection project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/packaging-happy-harmony.webp" alt="Packaging Collection visual" loading="lazy"></div><h3>Packaging Collection</h3><p class="gallery-desc">A vibrant series of packaging visuals designed for shelf presence.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
-<article class="gallery-card" data-category="uxui research" aria-label="Workflow Explorations project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/orbit-workflow.webp" alt="Workflow Explorations visual" loading="lazy"></div><h3>Workflow Explorations</h3><p class="gallery-desc">Exploring how information and actions connect across complex journeys.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
-<article class="gallery-card" data-category="uxui mobile research" aria-label="Interface Explorations project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/Login.webp" alt="Interface Explorations visual" loading="lazy"></div><h3>Interface Explorations</h3><p class="gallery-desc">Screen-level explorations balancing structure, visuals and usability.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article></div><p class="gallery-empty" hidden>No projects in this category yet.</p></section>
+<div class="gallery-grid" id="gallery-grid"><article class="gallery-card" data-category="uxui sass" aria-label="Continuity Vault project"><div class="gallery-card-category">Enterprise Product Design</div><div class="gallery-art"><img src="assets/continuity-vault.webp" alt="Continuity Vault visual" loading="eager"></div><h3>Continuity Vault</h3><p class="gallery-subtitle">Business Continuity Management Software</p><p class="gallery-desc">Enterprise resilience dashboards that turn complex operations into clear decisions.</p><div class="gallery-meta"><span>Worked for</span><strong class="gallery-brand gallery-brand-employer"><span class="gallery-brand-glyph" aria-hidden="true">◆</span>Perpetuuiti</strong></div></article>
+<article class="gallery-card" data-category="uxui sass" aria-label="Replicator project"><div class="gallery-card-category">Enterprise Product Design</div><div class="gallery-art"><img src="assets/product-replicator.webp" alt="Replicator visual" loading="eager"></div><h3>Replicator</h3><p class="gallery-subtitle">Enterprise Cyber Resilience Software</p><p class="gallery-desc">Replication and disaster recovery workflows designed for clarity and control.</p><div class="gallery-meta"><span>Worked for</span><strong class="gallery-brand gallery-brand-employer"><span class="gallery-brand-glyph" aria-hidden="true">◆</span>Perpetuuiti</strong></div></article>
+<article class="gallery-card" data-category="uxui research" aria-label="Pixel to Code project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/product-pixel-to-code.webp" alt="Pixel to Code visual" loading="lazy"></div><h3>Pixel to Code</h3><p class="gallery-subtitle">Design-to-Code Product Platform</p><p class="gallery-desc">Bringing editable design layers closer to production-ready code.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Design Friendly</strong></div></article>
+<article class="gallery-card" data-category="uxui sass" aria-label="Continuity Patrol project"><div class="gallery-card-category">Enterprise Product Design</div><div class="gallery-art"><img src="assets/product-continuity-patrol.webp" alt="Continuity Patrol visual" loading="lazy"></div><h3>Continuity Patrol</h3><p class="gallery-subtitle">Enterprise Business Continuity Software</p><p class="gallery-desc">Business continuity product journeys across planning, recovery and risk.</p><div class="gallery-meta"><span>Worked for</span><strong class="gallery-brand gallery-brand-employer"><span class="gallery-brand-glyph" aria-hidden="true">◆</span>Perpetuuiti</strong></div></article>
+<article class="gallery-card" data-category="graphic" aria-label="Nandan project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/nandan.webp" alt="Nandan visual" loading="lazy"></div><h3>Nandan</h3><p class="gallery-subtitle">Incense Packaging & Brand Design</p><p class="gallery-desc">Expressive packaging rooted in culture and thoughtful brand storytelling.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Nandan</strong></div></article>
+<article class="gallery-card" data-category="mobile uxui" aria-label="Roost project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/roost.webp" alt="Roost visual" loading="lazy"></div><h3>Roost</h3><p class="gallery-subtitle">Mobile Interface Design</p><p class="gallery-desc">A distinctive interface direction for a modern mobile experience.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Roost</strong></div></article>
+<article class="gallery-card" data-category="graphic" aria-label="Tila project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/tila.webp" alt="Tila visual" loading="lazy"></div><h3>Tila</h3><p class="gallery-subtitle">Brand Identity Design</p><p class="gallery-desc">An expressive visual identity with a distinctive aesthetic.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">Tila</strong></div></article>
+<article class="gallery-card" data-category="graphic" aria-label="OAKOO project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/logo-oakoo.webp" alt="OAKOO visual" loading="lazy"></div><h3>OAKOO</h3><p class="gallery-subtitle">Logo & Visual Identity</p><p class="gallery-desc">A minimal identity exploration built around memorable visual forms.</p><div class="gallery-meta"><span>Brand / Project</span><strong class="gallery-brand">OAKOO</strong></div></article>
+<article class="gallery-card" data-category="graphic research" aria-label="Graphic Explorations project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/Villvam@4x 1.webp" alt="Graphic Explorations visual" loading="lazy"></div><h3>Graphic Explorations</h3><p class="gallery-subtitle">Illustration & Visual Explorations</p><p class="gallery-desc">Colour, composition and storytelling through a series of visual explorations.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
+<article class="gallery-card" data-category="graphic" aria-label="Packaging Collection project"><div class="gallery-card-category">Brand &amp; Creative Design</div><div class="gallery-art"><img src="assets/packaging-happy-harmony.webp" alt="Packaging Collection visual" loading="lazy"></div><h3>Packaging Collection</h3><p class="gallery-subtitle">Packaging & Brand Design</p><p class="gallery-desc">A vibrant series of packaging visuals designed for shelf presence.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
+<article class="gallery-card" data-category="uxui research" aria-label="Workflow Explorations project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/orbit-workflow.webp" alt="Workflow Explorations visual" loading="lazy"></div><h3>Workflow Explorations</h3><p class="gallery-subtitle">Interaction Design & UX Research</p><p class="gallery-desc">Exploring how information and actions connect across complex journeys.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article>
+<article class="gallery-card" data-category="uxui mobile research" aria-label="Interface Explorations project"><div class="gallery-card-category">Product &amp; UI Design</div><div class="gallery-art"><img src="assets/Login.webp" alt="Interface Explorations visual" loading="lazy"></div><h3>Interface Explorations</h3><p class="gallery-subtitle">User Interface Design</p><p class="gallery-desc">Screen-level explorations balancing structure, visuals and usability.</p><div class="gallery-meta"><span>Design discipline</span><strong class="gallery-brand">Independent work</strong></div></article></div><p class="gallery-empty" hidden>No projects in this category yet.</p></section>
 </main>
 
 <section id="works-spotlight" aria-label="Closer look at enterprise design">
