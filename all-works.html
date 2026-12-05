@@ -267,6 +267,38 @@ nav[aria-label="Main navigation"]{z-index:33}
   #works-spotlight .ws-orbit-ring{animation:none;transform:rotate(-15deg)}
   #works-spotlight .ws-orbit-tile{transition:none}
 }
+
+/* Reference-video alignment: tightly spaced upright screens along visible half of orbit */
+#works-spotlight .ws-half-orbit{
+  left:91%;top:50%;width:108%;aspect-ratio:1;
+  transform:translate(-50%,-50%);
+}
+#works-spotlight .ws-orbit-ring{
+  animation:ws-half-orbit-sway 18s ease-in-out infinite alternate;
+  transform-origin:50% 50%;
+}
+#works-spotlight .ws-orbit-tile{
+  width:57%;height:29%;
+  border:3px solid #fff;border-radius:13px;
+  transform:translate(-50%,-50%) rotate(var(--a)) translateY(-112%) rotate(var(--counter)) rotate(var(--tilt));
+  box-shadow:0 12px 25px rgba(30,38,30,.20);
+}
+#works-spotlight .ws-orbit-tile:nth-child(odd){z-index:2}
+#works-spotlight .ws-visual:hover .ws-orbit-tile{
+  transform:translate(-50%,-50%) rotate(var(--a)) translateY(-117%) rotate(var(--counter)) rotate(var(--tilt));
+}
+@keyframes ws-half-orbit-sway{
+  from{transform:rotate(-13deg)}
+  to{transform:rotate(13deg)}
+}
+@media(max-width:800px){
+  #works-spotlight .ws-half-orbit{left:90%;width:115%}
+  #works-spotlight .ws-orbit-tile{width:57%;height:29%;border-width:2px;border-radius:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  #works-spotlight .ws-orbit-ring{animation:none;transform:rotate(0deg)}
+  #works-spotlight .ws-orbit-tile{transition:none}
+}
 </style></head>
 <body>
 <header><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard">Dashboard View</button></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -327,12 +359,12 @@ nav[aria-label="Main navigation"]{z-index:33}
   <div class="ws-visual" aria-label="Half-circle animated orbit of six different project screen mockups">
     <div class="ws-half-orbit" aria-hidden="true">
       <div class="ws-orbit-ring">
-        <div class="ws-orbit-tile" style="--a:0deg"><img src="assets/Dashbaord.webp" alt="" loading="lazy"></div>
-        <div class="ws-orbit-tile" style="--a:60deg"><img src="assets/continuity-vault.webp" alt="" loading="lazy"></div>
-        <div class="ws-orbit-tile" style="--a:120deg"><img src="assets/product-continuity-patrol.webp" alt="" loading="lazy"></div>
-        <div class="ws-orbit-tile" style="--a:180deg"><img src="assets/Login.webp" alt="" loading="lazy"></div>
-        <div class="ws-orbit-tile" style="--a:240deg"><img src="assets/image 58.webp" alt="" loading="lazy"></div>
-        <div class="ws-orbit-tile" style="--a:300deg"><img src="assets/image 59.webp" alt="" loading="lazy"></div>
+        <div class="ws-orbit-tile" style="--a:192deg;--counter:-192deg;--tilt:-9deg"><img src="assets/Dashbaord.webp" alt="" loading="lazy"></div>
+        <div class="ws-orbit-tile" style="--a:222deg;--counter:-222deg;--tilt:-13deg"><img src="assets/continuity-vault.webp" alt="" loading="lazy"></div>
+        <div class="ws-orbit-tile" style="--a:252deg;--counter:-252deg;--tilt:-9deg"><img src="assets/product-continuity-patrol.webp" alt="" loading="lazy"></div>
+        <div class="ws-orbit-tile" style="--a:282deg;--counter:-282deg;--tilt:-13deg"><img src="assets/Login.webp" alt="" loading="lazy"></div>
+        <div class="ws-orbit-tile" style="--a:312deg;--counter:-312deg;--tilt:-9deg"><img src="assets/image 58.webp" alt="" loading="lazy"></div>
+        <div class="ws-orbit-tile" style="--a:342deg;--counter:-342deg;--tilt:-13deg"><img src="assets/image 59.webp" alt="" loading="lazy"></div>
       </div>
     </div>
   </div>
