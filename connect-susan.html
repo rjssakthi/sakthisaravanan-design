@@ -103,6 +103,88 @@ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-v
 .susan-icon-art{display:block;width:96px;height:96px;max-width:100%;background-image:url('assets/connect-susan/iconography-assets.webp');background-repeat:no-repeat;background-size:500% 400%;background-position:calc(var(--ix) * 25%) calc(var(--iy) * 33.333333%)}
 @media(max-width:850px){.susan-icon-specs{grid-template-columns:repeat(2,1fr)}.susan-asset-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:520px){.susan-icon-family{padding:18px}.susan-stroke-examples,.susan-icon-specs{grid-template-columns:repeat(2,minmax(0,1fr))}.susan-asset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* === Editorial case-study presentation, drawn from supplied billing redesign walkthrough ===
+   The Hero, header, navigation, section count, copy and image order remain unchanged. */
+#overview,#information,#challenge,#research,#process,#showcase,#deliverables{scroll-margin-top:96px}
+#overview.section,#information.section,#challenge.section,#research.section,#process.section,#showcase.section,#deliverables.section{padding-top:clamp(94px,12vw,172px);padding-bottom:clamp(92px,11vw,162px);border-top:0}
+#overview.section,#challenge.section,#process.section,#deliverables.section{position:relative}
+#overview.section::before,#challenge.section::before,#process.section::before,#deliverables.section::before{content:"";position:absolute;top:0;left:0;width:55px;height:3px;background:#cfc9cc}
+#overview .section-kicker,#information .section-kicker,#challenge .section-kicker,#research .section-kicker,#process .section-kicker,#showcase .section-kicker,#deliverables .section-kicker{font-size:11px;letter-spacing:.12em;color:#858182;font-weight:600;margin-bottom:32px}
+#overview h2,#information h2,#challenge h2,#research h2,#process h2,#showcase h2,#deliverables h2{font-size:clamp(44px,6.6vw,90px);font-weight:700;line-height:1.025;letter-spacing:-.084em;max-width:1030px;margin-bottom:34px}
+#overview .lead,#challenge .lead,#research .lead,#process .lead,#showcase .lead,#deliverables .lead{font-size:clamp(18px,2vw,25px);line-height:1.55;color:#5d5a5d;font-weight:400;max-width:900px;letter-spacing:-.025em}
+#overview .two-col{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(35px,6.4vw,100px);align-items:start}
+#overview .body-copy{background:#f0eeeb;padding:clamp(25px,4.2vw,56px);border-radius:22px}
+#overview .body-copy p{font-size:14px;line-height:1.95;margin-top:0}
+#information .info-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+#information .info-item{border:0;background:#f0eeeb;border-radius:16px;padding:24px 20px;min-height:142px}
+#information .info-item dt{color:#858187;font-size:11px}
+#information .info-item dd{font-size:15px;line-height:1.55}
+#challenge .two-col{gap:22px;margin-top:45px}
+#challenge .two-col p{background:#f0eeeb;border-radius:19px;padding:clamp(23px,3vw,39px);margin:0;font-size:15px;line-height:2}
+#research .feature-grid{gap:13px;margin-top:53px}
+#research .feature{background:#f0eeeb;border:0;min-height:290px;border-radius:20px;padding:clamp(23px,2.5vw,36px)}
+#research .feature-num{font-size:clamp(29px,3.6vw,50px);color:#252326;letter-spacing:-.065em}
+#research .feature h3{margin-top:18px;font-size:19px;font-weight:600}
+#research .feature p{font-size:13px;line-height:1.85}
+#research>.body-copy{background:#f4f2ef;padding:25px 32px;border-radius:18px;max-width:100%;font-size:15px}
+#process .sequence{gap:12px;margin-top:51px}
+#process .sequence-item{background:#f0eeeb;border:0;border-radius:15px;min-height:159px;padding:23px 18px}
+#process .sequence-item b{font-size:15px;letter-spacing:-.02em}
+#process .sequence-item small{font-size:11px;line-height:1.7;margin-top:15px}
+#process .design-system{margin-top:110px;padding-top:36px;border-top:1px solid #dedbd8}
+#process .design-system h3{font-size:clamp(31px,4.4vw,55px);font-weight:700}
+#process .type-card,#process .susan-icon-family{background:#f0eeeb;border:0}
+#process .swatch-color{height:125px}
+#showcase{padding-bottom:120px}
+#showcase>.lead{margin-bottom:64px!important}
+#showcase .gallery{display:grid;gap:clamp(85px,12vw,160px)}
+#showcase .editorial-shot{display:grid;grid-template-columns:minmax(0,.3fr) minmax(0,.7fr);gap:clamp(24px,3vw,54px);align-items:center;min-width:0}
+#showcase .editorial-shot:nth-child(4n + 1){display:flex;flex-direction:column;align-items:stretch}
+#showcase .editorial-shot:nth-child(4n + 1) .editorial-shot-copy{margin-bottom:7px;max-width:800px}
+#showcase .editorial-shot:nth-child(4n + 3){grid-template-columns:minmax(0,.7fr) minmax(0,.3fr)}
+#showcase .editorial-shot:nth-child(4n + 3) .editorial-shot-copy{order:2}
+#showcase .editorial-shot:nth-child(4n + 3) .editorial-screen-stage{order:1}
+#showcase .editorial-shot-copy figcaption{display:flex;flex-direction:column;align-items:start;justify-content:center;gap:15px;padding:0}
+#showcase .editorial-shot-copy figcaption strong{font-size:clamp(25px,3.4vw,48px);letter-spacing:-.065em;line-height:1.14;font-weight:700;color:#232226}
+#showcase .editorial-shot-copy .gallery-num{order:-1;color:#8b858b;font-size:12px;letter-spacing:.12em;font-weight:600}
+#showcase .editorial-screen-stage{position:relative;min-width:0;background:#efedf0;border-radius:24px;padding:clamp(23px,4.1vw,65px) clamp(18px,4.5vw,73px);box-shadow:none}
+#showcase .editorial-shot:nth-child(4n + 2) .editorial-screen-stage{background:#f1eaf2}
+#showcase .editorial-shot:nth-child(4n + 3) .editorial-screen-stage{background:#eeedf6}
+#showcase .editorial-shot:nth-child(4n + 4) .editorial-screen-stage{background:#f3efea}
+#showcase .editorial-screen{overflow:hidden;background:#fff;border:1px solid rgba(45,34,46,.12);border-radius:12px;box-shadow:0 24px 58px rgba(28,21,27,.13)}
+#showcase .editorial-screen img{display:block;width:100%;height:auto;max-width:none;margin:0;box-shadow:none;border:0;border-radius:0}
+#showcase .editorial-browser{display:flex;align-items:center;gap:7px;background:rgba(255,255,255,.84);border:1px solid rgba(45,34,46,.12);border-bottom:0;border-radius:11px 11px 0 0;height:25px;padding-left:13px}
+#showcase .editorial-browser span{width:6px;height:6px;border-radius:50%;background:#d7d3d7}
+#showcase .editorial-shot .editorial-screen{border-radius:0 0 11px 11px}
+#deliverables .deliverables{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:15px;row-gap:12px;margin-top:42px}
+#deliverables .deliverables li{background:#f0eeeb;border:0;border-radius:14px;padding:22px 25px;line-height:1.65;font-size:14px}
+#notes{border:0;border-left:3px solid #ccc5ca;background:#f0eeeb;border-radius:9px;padding:30px 34px;margin-bottom:90px}
+#next-project{padding-top:100px}
+#next-project h2{font-weight:700}
+@media(max-width:960px){
+#overview .two-col,#challenge .two-col{grid-template-columns:1fr}
+#information .info-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#showcase .editorial-shot,#showcase .editorial-shot:nth-child(4n + 3){grid-template-columns:1fr;gap:25px}
+#showcase .editorial-shot:nth-child(4n + 3) .editorial-shot-copy{order:0}
+#showcase .editorial-shot:nth-child(4n + 3) .editorial-screen-stage{order:0}
+#showcase .editorial-shot:nth-child(4n + 1){gap:25px}
+}
+@media(max-width:600px){
+#overview.section,#information.section,#challenge.section,#research.section,#process.section,#showcase.section,#deliverables.section{padding-top:80px;padding-bottom:70px}
+#research .feature-grid,#process .sequence{grid-template-columns:1fr}
+#information .info-grid{grid-template-columns:1fr 1fr}
+#process .design-system{margin-top:68px}
+#showcase .gallery{gap:80px}
+#showcase .editorial-screen-stage{padding:22px 12px}
+#showcase .editorial-shot-copy figcaption strong{font-size:28px}
+#deliverables .deliverables{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:no-preference){
+#showcase .editorial-screen-stage{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s ease}
+#showcase .editorial-shot:hover .editorial-screen-stage{transform:translateY(-4px)}
+}
+
 </style>
 </head>
 <body>
@@ -155,14 +237,14 @@ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-v
 <div class="susan-icon-family"><div class="susan-icon-family-head"><span>03 / Supporting Interface Assets</span><h4>Useful visual cues, without interface clutter.</h4><p>Original uploaded assets illustrate supporting actions and file types alongside the primary stroke system.</p></div><div class="susan-asset-grid"><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:1;--iy:1" role="img" aria-label="Upload icon"></span><span>Upload</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:2;--iy:1" role="img" aria-label="Microphone icon"></span><span>Microphone</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:3;--iy:1" role="img" aria-label="Word Document icon"></span><span>Word Document</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:4;--iy:1" role="img" aria-label="PDF Document icon"></span><span>PDF Document</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:0;--iy:2" role="img" aria-label="Word File icon"></span><span>Word File</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:1;--iy:2" role="img" aria-label="PDF File icon"></span><span>PDF File</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:2;--iy:2" role="img" aria-label="Help icon"></span><span>Help</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:3;--iy:2" role="img" aria-label="Upload Image icon"></span><span>Upload Image</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:4;--iy:2" role="img" aria-label="Voice Input icon"></span><span>Voice Input</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:0;--iy:3" role="img" aria-label="Document icon"></span><span>Document</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:1;--iy:3" role="img" aria-label="Know More icon"></span><span>Know More</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:2;--iy:3" role="img" aria-label="Dislike icon"></span><span>Dislike</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:3;--iy:3" role="img" aria-label="Like icon"></span><span>Like</span></div><div class="susan-icon-item"><span class="susan-icon-art" style="--ix:4;--iy:3" role="img" aria-label="Mail icon"></span><span>Mail</span></div></div></div></div>
 </section>
 <section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead" style="margin-bottom:47px">Eight original screens displayed in filename sequence, following the product from login to AI chat, agent configuration and knowledge management.</p><div class="gallery">
-<figure><img src="assets/connect-susan/01.webp" alt="01. Connect SUSAN login and authentication interface" width="2047" height="1151" loading="lazy"><figcaption><strong>Login &amp; Product Introduction</strong><span class="gallery-num">01 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/02.webp" alt="02. AI Chat interface with BCM Consultant and BCM Assistant tiles and conversation history" width="2047" height="1151" loading="lazy"><figcaption><strong>AI Chat &amp; BCM Consultant / Assistant</strong><span class="gallery-num">02 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/03.webp" alt="03. Call Tracking dashboard with feed, summaries, call statuses and analytics chart" width="2047" height="1151" loading="lazy"><figcaption><strong>Call Tracking &amp; Analytics</strong><span class="gallery-num">03 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/04.webp" alt="04. Company selection interface for Conversational AI" width="2047" height="1151" loading="lazy"><figcaption><strong>Company Selection</strong><span class="gallery-num">04 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/05.webp" alt="05. AI agent creation screen with template options" width="2047" height="1150" loading="lazy"><figcaption><strong>AI Agent Creation &amp; Templates</strong><span class="gallery-num">05 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/06.webp" alt="06. Empty state when no AI agent is selected" width="2047" height="1150" loading="lazy"><figcaption><strong>Agent Selection / Empty State</strong><span class="gallery-num">06 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/07.webp" alt="07. Knowledge Base interface with Add URL Add Files and Create Text actions" width="2047" height="1151" loading="lazy"><figcaption><strong>Knowledge Base Management</strong><span class="gallery-num">07 / 08</span></figcaption></figure>
-<figure><img src="assets/connect-susan/08.webp" alt="08. Add Files modal interaction within Knowledge Base" width="2047" height="1151" loading="lazy"><figcaption><strong>File Upload Interaction</strong><span class="gallery-num">08 / 08</span></figcaption></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>Login &amp; Product Introduction</strong><span class="gallery-num">01 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/01.webp" alt="01. Connect SUSAN login and authentication interface" width="2047" height="1151" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>AI Chat &amp; BCM Consultant / Assistant</strong><span class="gallery-num">02 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/02.webp" alt="02. AI Chat interface with BCM Consultant and BCM Assistant tiles and conversation history" width="2047" height="1151" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>Call Tracking &amp; Analytics</strong><span class="gallery-num">03 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/03.webp" alt="03. Call Tracking dashboard with feed, summaries, call statuses and analytics chart" width="2047" height="1151" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>Company Selection</strong><span class="gallery-num">04 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/04.webp" alt="04. Company selection interface for Conversational AI" width="2047" height="1151" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>AI Agent Creation &amp; Templates</strong><span class="gallery-num">05 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/05.webp" alt="05. AI agent creation screen with template options" width="2047" height="1150" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>Agent Selection / Empty State</strong><span class="gallery-num">06 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/06.webp" alt="06. Empty state when no AI agent is selected" width="2047" height="1150" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>Knowledge Base Management</strong><span class="gallery-num">07 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/07.webp" alt="07. Knowledge Base interface with Add URL Add Files and Create Text actions" width="2047" height="1151" loading="lazy"></div></div></figure>
+<figure class="editorial-shot"><div class="editorial-shot-copy"><figcaption><strong>File Upload Interaction</strong><span class="gallery-num">08 / 08</span></figcaption></div><div class="editorial-screen-stage"><div class="editorial-browser" aria-hidden="true"><span></span><span></span><span></span></div><div class="editorial-screen"><img src="assets/connect-susan/08.webp" alt="08. Add Files modal interaction within Knowledge Base" width="2047" height="1151" loading="lazy"></div></div></figure>
 </div></section>
 <section class="section" id="deliverables"><p class="section-kicker">08 / Deliverables</p><h2>Designed end-to-end.</h2><p class="lead">My contribution covered Connect SUSAN's product design from domain understanding through high-fidelity workflows and design handoff. Dave AI was a separate integrated system and was not designed by me.</p><ul class="deliverables"><li>BCM domain discovery and stakeholder discussions</li><li>Information architecture and navigation</li><li>Conversational AI experience</li><li>AI agent creation and configuration workflows</li><li>Knowledge Base management</li><li>Company selection and administration</li><li>Call Tracking and analytics interfaces</li><li>UI components, colour, typography and iconography</li><li>High-fidelity screen design</li><li>Design handoff and product collaboration</li></ul></section><aside class="note" id="notes" aria-label="Intellectual property and usage notice"><p class="note-label">09 / Notes — Intellectual Property &amp; Usage Notice</p><p>This case study showcases my professional product design contributions to Connect SUSAN. Product ownership, trademarks, and associated intellectual property rights remain with <strong>Perpetuuiti</strong>.</p><p>The UI screens, workflows, design concepts, and visual assets are presented solely for portfolio and professional evaluation purposes. Unauthorized reproduction, redistribution, modification, or commercial use requires prior written permission from the respective rights holders.</p><p>Any third party using these materials without authorization does so at their own risk and may be subject to applicable intellectual property laws and legal action by the respective rights holders.</p></aside>
 <section class="next" id="next-project"><p class="section-kicker">10 / Next Project</p><a href="all-works.html#project-continuity-vault" aria-label="Explore Continuity Vault in All Works"><div><p class="eyebrow">Discover another enterprise experience</p><h2>Continuity Vault.</h2><p style="font-size:12px;color:#817b77;margin:17px 0 0">View project in All Works</p></div><span class="arrow" aria-hidden="true">↗</span></a></section>
