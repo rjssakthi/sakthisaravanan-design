@@ -359,6 +359,35 @@ button,input,textarea,select{font-family:inherit}
   object-fit:contain;object-position:center bottom;
   border:0;border-radius:0;box-shadow:none;
 }
+
+/* File Interactions: align the original Knowledge Base artwork with the card's text inset. */
+#showcase .susan-component-grid > .susan-component-files .susan-component-visual {
+  width:100%;
+  min-width:0;
+  align-items:center;
+  justify-content:center;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+}
+#showcase .susan-component-grid > .susan-component-files .susan-component-visual img {
+  position:static;
+  display:block;
+  flex:none;
+  width:86%;
+  max-width:86%;
+  height:auto;
+  margin:0 auto;
+  transform:none;
+  object-fit:contain;
+  object-position:center;
+}
+@media (max-width:620px){
+  #showcase .susan-component-grid > .susan-component-files .susan-component-visual img {
+    width:91%;
+    max-width:91%;
+  }
+}
 </style>
 </head>
 <body>
