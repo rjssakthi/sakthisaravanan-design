@@ -436,6 +436,55 @@ button,input,textarea,select{font-family:inherit}
     width:min(60%,180px);max-width:180px;max-height:180px;
   }
 }
+
+/* Preserve the uploaded artwork in the three workspace cards.
+   Uncropped 2x lossless screenshot assets; subtle shadow directly behind screens only. */
+#showcase .susan-collage .susan-card-screen{
+  position:relative;
+  overflow:hidden;
+  margin:22px clamp(17px,2.6vw,34px) 26px;
+  width:auto;
+  max-width:calc(100% - 34px);
+  align-self:stretch;
+  background:#fff;
+  border:1px solid rgba(32,28,36,.09);
+  border-radius:11px;
+  box-shadow:0 6px 18px rgba(29,24,35,.075);
+  padding:0;
+  min-height:0;
+}
+#showcase .susan-collage .susan-card-screen img{
+  display:block;
+  position:static;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  min-height:0;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+  box-shadow:none!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent;
+}
+#showcase .susan-collage-dashboard .susan-card-screen{
+  width:auto;
+  height:auto;
+  margin:24px 24px 24px 0;
+  align-self:center;
+}
+#showcase .susan-collage-small .susan-card-screen{
+  margin:14px 19px 22px;
+  align-self:stretch;
+}
+@media(max-width:800px){
+  #showcase .susan-collage-dashboard .susan-card-screen{margin:14px 18px 20px;max-width:calc(100% - 36px)}
+}
+@media(max-width:620px){
+  #showcase .susan-collage .susan-card-screen{margin:14px 14px 20px;max-width:calc(100% - 28px)}
+}
 </style>
 </head>
 <body>
@@ -504,15 +553,15 @@ button,input,textarea,select{font-family:inherit}
   <div class="susan-collage">
     <article class="susan-collage-dashboard">
       <div class="susan-card-copy"><p class="susan-tile-label">Dashboard · Call Tracking</p><h4>Operational visibility,<br>at a glance.</h4><p>The dashboard brings together call activity, current statuses, summaries and analytics in one view, helping users understand what is happening without switching between multiple screens.</p></div>
-      <div class="susan-card-screen susan-screen-dashboard"><img src="assets/connect-susan/03.webp" alt="Connect SUSAN Call Tracking dashboard featuring call feeds, summary cards, status indicators and analytics" width="2047" height="1151" loading="lazy"></div>
+      <div class="susan-card-screen susan-screen-dashboard"><img src="assets/connect-susan/sussan-dashboard-original-2x.png" alt="Original full-resolution Connect SUSAN Call Tracking dashboard" loading="lazy" decoding="async"></div>
     </article>
     <article class="susan-collage-small">
       <div class="susan-card-copy"><p class="susan-tile-label">Conversational AI</p><h4>Build and configure<br>intelligent agents.</h4><p>Agent creation is organized around recognizable templates and clear choices, helping teams set up conversational workflows with less complexity.</p></div>
-      <div class="susan-card-screen"><img src="assets/connect-susan/05.webp" alt="AI agent creation with templates for support, finance and travel use cases" width="2047" height="1150" loading="lazy"></div>
+      <div class="susan-card-screen"><img src="assets/connect-susan/ai-agents-original-2x.png" alt="Original full-resolution Connect SUSAN AI Agents workspace" loading="lazy" decoding="async"></div>
     </article>
     <article class="susan-collage-small">
       <div class="susan-card-copy"><p class="susan-tile-label">Knowledge Base</p><h4>Make enterprise<br>knowledge usable.</h4><p>A dedicated knowledge workspace lets users add files, URLs and text, organizing information that AI assistants can draw upon for more relevant answers.</p></div>
-      <div class="susan-card-screen"><img src="assets/connect-susan/07.webp" alt="Knowledge Base workspace with Add URL, Add Files and Create Text actions" width="2047" height="1151" loading="lazy"></div>
+      <div class="susan-card-screen"><img src="assets/connect-susan/knowledge-base-original-2x.png" alt="Original full-resolution Connect SUSAN Knowledge Base workspace" loading="lazy" decoding="async"></div>
     </article>
   </div>
   <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows simple.</h3><p>A closer look at the input patterns, controls, feedback and UI components that bring Connect SUSAN together.</p></div>
