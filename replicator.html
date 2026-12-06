@@ -505,6 +505,62 @@ button,input,textarea,select{font-family:inherit}
 /* Fit original uploaded system-health screen within the approved showcase frame. */
 #showcase .susan-chat-shot.rep-system-health-shot{overflow:hidden}
 #showcase .rep-system-health-shot img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain;object-position:center;box-shadow:none}
+
+/* Replicator detail collage — match approved Connect SUSAN editorial composition.
+   Full-width feature / paired cards / full-width illustrated finish. */
+#showcase .susan-component-grid[aria-label="Replicator interaction and component details"]{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto;
+  align-items:stretch;gap:13px;
+}
+#showcase .susan-component-grid[aria-label="Replicator interaction and component details"]>.susan-component-card{
+  min-width:0;min-height:0;height:auto;border-radius:12px;box-shadow:0 2px 3px rgba(24,18,27,.025);
+}
+#showcase .susan-component-grid>.rep-detail-feature{
+  grid-column:1/-1;grid-row:1;display:grid;grid-template-columns:44% 56%;
+  min-height:310px;align-items:center;
+}
+#showcase .susan-component-grid>.rep-detail-feature .susan-component-copy{padding:38px clamp(22px,4vw,55px)}
+#showcase .susan-component-grid>.rep-detail-feature .susan-component-visual{
+  display:flex;min-width:0;align-items:center;justify-content:center;
+  height:100%;min-height:310px;margin:0;padding:24px 8%;
+  border:0;border-radius:0;background:#fff;
+}
+#showcase .susan-component-grid>.rep-detail-feature .rep-pills{max-width:430px}
+#showcase .susan-component-grid>.rep-detail-small{
+  grid-row:2;min-height:400px;display:flex;flex-direction:column;
+}
+#showcase .susan-component-grid>.rep-detail-small.susan-component-agents{grid-column:1}
+#showcase .susan-component-grid>.rep-detail-small.susan-component-files{grid-column:2}
+#showcase .susan-component-grid>.rep-detail-small .susan-component-visual{
+  min-height:220px;flex:1;margin:12px 0 0;padding:22px 26px;
+  border:0;border-radius:0;background:#fff;
+}
+#showcase .susan-component-grid>.rep-detail-wide{
+  grid-column:1/-1;grid-row:3;display:grid;grid-template-columns:44% 56%;
+  min-height:390px;align-items:center;gap:0;
+}
+#showcase .susan-component-grid>.rep-detail-wide .susan-component-copy{
+  padding:clamp(28px,4vw,58px);max-width:480px;
+}
+#showcase .susan-component-grid>.rep-detail-wide .susan-component-visual{
+  display:flex;align-items:center;justify-content:center;
+  min-width:0;min-height:350px;height:100%;margin:0;padding:25px;
+  border:0;border-radius:0;background:white;
+}
+#showcase .susan-component-grid>.rep-detail-wide .rep-report{max-width:430px}
+@media(max-width:800px){
+ #showcase .susan-component-grid>.rep-detail-feature,#showcase .susan-component-grid>.rep-detail-wide{grid-template-columns:1fr}
+ #showcase .susan-component-grid>.rep-detail-feature .susan-component-visual{height:auto;min-height:230px}
+ #showcase .susan-component-grid>.rep-detail-wide .susan-component-visual{min-height:250px}
+}
+@media(max-width:620px){
+ #showcase .susan-component-grid[aria-label="Replicator interaction and component details"]{grid-template-columns:1fr;grid-template-rows:auto}
+ #showcase .susan-component-grid>.rep-detail-feature,#showcase .susan-component-grid>.rep-detail-small,#showcase .susan-component-grid>.rep-detail-wide{
+  grid-column:1!important;grid-row:auto!important;min-height:320px
+ }
+ #showcase .susan-component-grid>.rep-detail-feature .susan-component-copy{padding:28px}
+ #showcase .susan-component-grid>.rep-detail-small .susan-component-visual{min-height:190px}
+}
 </style>
 </head>
 <body>
@@ -562,10 +618,10 @@ button,input,textarea,select{font-family:inherit}
   </div>
   <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make critical workflows clear.</h3><p>A closer look at setup steps, technical choices, operational feedback and reporting patterns that bring Replicator together.</p></div>
   <div class="susan-component-grid" aria-label="Replicator interaction and component details">
-    <article class="susan-component-card"><div class="susan-component-copy"><span>REPLICATION MODES</span><h4>Make complex choices understandable.</h4><p>Full Backup, Incremental and Image Backup appear as distinct choices, with compression settings grouped beneath.</p></div><div class="susan-component-visual rep-component"><div class="rep-pills"><span>Full Backup</span><span>Incremental</span><span>Image Backup</span></div></div></article>
-    <article class="susan-component-card"><div class="susan-component-copy"><span>OPERATIONAL FEEDBACK</span><h4>Confirm critical actions.</h4><p>Explicit confirmation patterns add a necessary checkpoint before removing a replication job.</p></div><div class="susan-component-visual rep-component"><div class="rep-alert"><b>Delete replication job?</b><p>Confirmation is required before continuing.</p><span>Cancel &nbsp; / &nbsp; Confirm</span></div></div></article>
-    <article class="susan-component-card"><div class="susan-component-copy"><span>REPORTING</span><h4>Make system activity readable.</h4><p>Report date selection, job filters, executive metrics and detailed replication tables are organized for review and export.</p></div><div class="susan-component-visual rep-component"><div class="rep-report"><span>REPLICATION JOB REPORT</span><strong>From operational data<br>to a clear summary.</strong></div></div></article>
-    <article class="susan-component-card susan-component-combined"><div class="susan-component-copy"><span>SECURE ACCESS</span><h4>A focused start to critical operations.</h4><p>Authentication, organization selection and inline error feedback establish a clear entry into the Replicator experience.</p></div><div class="susan-component-visual rep-component"><div class="rep-report"><span>ACCESS CONTROL</span><strong>Secure access.<br>Clear feedback.</strong></div></div></article>
+    <article class="susan-component-card susan-component-prompt rep-detail-feature"><div class="susan-component-copy"><span>REPLICATION MODES</span><h4>Make complex choices understandable.</h4><p>Full Backup, Incremental and Image Backup appear as distinct choices, with compression settings grouped beneath.</p></div><div class="susan-component-visual rep-component"><div class="rep-pills"><span>Full Backup</span><span>Incremental</span><span>Image Backup</span></div></div></article>
+    <article class="susan-component-card susan-component-agents rep-detail-small"><div class="susan-component-copy"><span>OPERATIONAL FEEDBACK</span><h4>Confirm critical actions.</h4><p>Explicit confirmation patterns add a necessary checkpoint before removing a replication job.</p></div><div class="susan-component-visual rep-component"><div class="rep-alert"><b>Delete replication job?</b><p>Confirmation is required before continuing.</p><span>Cancel &nbsp; / &nbsp; Confirm</span></div></div></article>
+    <article class="susan-component-card susan-component-files rep-detail-small"><div class="susan-component-copy"><span>REPORTING</span><h4>Make system activity readable.</h4><p>Report date selection, job filters, executive metrics and detailed replication tables are organized for review and export.</p></div><div class="susan-component-visual rep-component"><div class="rep-report"><span>REPLICATION JOB REPORT</span><strong>From operational data<br>to a clear summary.</strong></div></div></article>
+    <article class="susan-component-card susan-component-combined susan-component-illustration rep-detail-wide"><div class="susan-component-copy"><span>SECURE ACCESS</span><h4>A focused start to critical operations.</h4><p>Authentication, organization selection and inline error feedback establish a clear entry into the Replicator experience.</p></div><div class="susan-component-visual rep-component"><div class="rep-report"><span>ACCESS CONTROL</span><strong>Secure access.<br>Clear feedback.</strong></div></div></article>
   </div>
 </div></section><section class="section" id="deliverables"><p class="section-kicker">08 / Deliverables</p><h2>Designed end-to-end.</h2><p class="lead">The delivered design work covers the core Replicator experiences visible in the source UI screens.</p><ul class="deliverables"><li>Secure login and authentication interface</li><li>Replication overview dashboard and alerts</li><li>Replication job list and operational actions</li><li>Five-step job configuration workflow</li><li>Source and destination configuration</li><li>Backup modes and optimization options</li><li>Destructive action confirmation experience</li><li>Report generation and report preview</li><li>Visual UI patterns and component consistency</li></ul></section>
 <aside class="note" id="notes" aria-label="Intellectual property and usage notice"><p class="note-label">09 / Notes — Intellectual Property &amp; Usage Notice</p><p>This case study showcases my professional product design contributions to Resilix Replicator. Product ownership, trademarks, and associated intellectual property rights remain with <strong>Perpetuuiti</strong>.</p><p>The UI screens, workflows, design concepts, and visual assets are presented solely for portfolio and professional evaluation purposes. Unauthorized reproduction, redistribution, modification, or commercial use requires prior written permission from the respective rights holders.</p><p>Any third party using these materials without authorization does so at their own risk and may be subject to applicable intellectual property laws and legal action by the respective rights holders.</p></aside>
