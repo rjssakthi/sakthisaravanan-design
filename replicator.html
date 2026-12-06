@@ -7,7 +7,7 @@
 <title>Resilix Replicator — Product Design Case Study | Sakthi Saravanan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f9f7ed;--ink:#151513;--muted:#67645f;--line:#e3dfd6;--pink:#e54953;--violet:#741f2b;--orchid:#ce3e43;--dark:#201315;--card:#fff;--gradient:linear-gradient(110deg,#170f11 0%,#842326 31%,#d93f45 68%,#fa6869 100%)}
 *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit}img{max-width:100%;display:block}::selection{background:#f5c8c5;color:#35191a}p{line-height:1.85}
@@ -247,32 +247,27 @@ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-v
 #showcase .susan-component-prompt .susan-component-visual img{max-height:230px}
 @media(max-width:620px){#showcase .susan-component-prompt .susan-component-visual,#showcase .susan-component-agents .susan-component-visual{margin:10px 14px 0}}
 
-/* Global portfolio typography parity — source of truth: index.html (Arial/Helvetica) */
-:root{--portfolio-font:Arial,Helvetica,sans-serif}
+/* Replicator typography: Space Grotesk foundation; Poppins reserved for the page header and card titles. */
+:root{--portfolio-font:'Space Grotesk',Arial,Helvetica,sans-serif;--portfolio-title-font:Poppins,Arial,Helvetica,sans-serif}
 body{font-family:var(--portfolio-font)}
 button,input,textarea,select{font-family:inherit}
-.hero h1{font-family:var(--portfolio-font);font-weight:900;letter-spacing:-.065em;line-height:1.03}
-.section h2{font-family:var(--portfolio-font);font-weight:900;letter-spacing:-.06em;line-height:1.04}
+.topbar,.topbar .brand,.topbar .nav-actions{font-family:var(--portfolio-title-font)}
+.hero h1{font-family:var(--portfolio-title-font);font-weight:700;letter-spacing:-.065em;line-height:1.03}
+.section h2{font-family:var(--portfolio-font);font-weight:700;letter-spacing:-.06em;line-height:1.04}
 #showcase .susan-chat-copy h3,
 #showcase .susan-collage-intro h3,
-#showcase .susan-detail-intro h3{font-family:var(--portfolio-font);font-weight:900;letter-spacing:-.06em;line-height:1.06}
+#showcase .susan-detail-intro h3{font-family:var(--portfolio-font);font-weight:700;letter-spacing:-.06em;line-height:1.06}
 #showcase .susan-card-copy h4,
 #showcase .susan-component-copy h4,
-#process .sequence-item b,
-#research .feature h3{font-family:var(--portfolio-font);font-weight:800;letter-spacing:-.045em}
+#research .feature h3{font-family:var(--portfolio-title-font);font-weight:600;letter-spacing:-.045em}
+#process .sequence-item b{font-family:var(--portfolio-font);font-weight:700}
 .section .lead,.hero-lede,#showcase .susan-card-copy p,
 #showcase .susan-component-copy p,
 #showcase .susan-chat-copy p:not(.susan-tile-label){font-family:var(--portfolio-font);font-weight:400;letter-spacing:-.025em}
-.section-kicker,.eyebrow,#showcase .susan-tile-label,#showcase .susan-component-copy>span{font-family:var(--portfolio-font);font-weight:800}
-#process .susan-mini-head p{font-family:var(--portfolio-font);font-weight:800}
-#process .susan-mini-tag{font-family:var(--portfolio-font);font-weight:700}
-/* This is a specimen of the product design's Poppins, not the portfolio's site font. */
-#process .susan-mini-type-hero,
-#process .susan-mini-weights>div>span,
-#process .susan-mini-scale>div{font-family:Poppins,Arial,Helvetica,sans-serif}
-#process .susan-mini-type-hero{font-weight:600}
+.section-kicker,.eyebrow,#showcase .susan-tile-label,#showcase .susan-component-copy>span{font-family:var(--portfolio-font);font-weight:700}
+#process .susan-mini-head p,#process .susan-mini-tag{font-family:var(--portfolio-font);font-weight:700}
+#process .susan-mini-type-hero,#process .susan-mini-weights>div>span,#process .susan-mini-scale>div{font-family:var(--portfolio-font)}
 @media(max-width:700px){.hero h1{line-height:1.02}}
-
 
 /* Five-card editorial mosaic; preserves all six existing content blocks, artwork and transitions */
 #showcase .susan-component-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;gap:13px;align-items:stretch}
