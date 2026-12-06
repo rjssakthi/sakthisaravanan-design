@@ -419,6 +419,23 @@ button,input,textarea,select{font-family:inherit}
 @media(max-width:620px){
   #showcase .susan-component-illustration .susan-empty-illustration img{width:78%;max-width:78%;max-height:230px}
 }
+
+/* File Interactions: use the uploaded original EMO MIND asset without redraw or cropping. */
+#showcase .susan-component-grid>.susan-component-files .susan-component-visual{
+  display:flex;align-items:center;justify-content:center;
+  min-height:180px;overflow:hidden;padding:18px 20px 30px;background:#fff;
+}
+#showcase .susan-component-grid>.susan-component-files .susan-component-visual img{
+  display:block;position:static;flex:none;left:auto;top:auto;bottom:auto;
+  transform:none;width:min(64%,220px);max-width:220px;height:auto;max-height:220px;
+  margin:0 auto;object-fit:contain;object-position:center;
+  border:0;border-radius:0;box-shadow:none;background:transparent;
+}
+@media(max-width:620px){
+  #showcase .susan-component-grid>.susan-component-files .susan-component-visual img{
+    width:min(60%,180px);max-width:180px;max-height:180px;
+  }
+}
 </style>
 </head>
 <body>
@@ -502,7 +519,7 @@ button,input,textarea,select{font-family:inherit}
 <div class="susan-component-grid" aria-label="Connect SUSAN interaction and component details">
   <article class="susan-component-card susan-component-prompt"><div class="susan-component-copy"><span>CONVERSATIONAL INPUT</span><h4>Ask naturally.<br>Find answers faster.</h4><p>A focused entry point supports everyday questions and guided AI assistance.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/conversational-input-transparent-original.webp" alt="Original Connect SUSAN voice microphone with circular rainbow wave visual" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-agents"><div class="susan-component-copy"><span>AGENT TEMPLATES</span><h4>Start with the right agent.</h4><p>Recognisable templates simplify the first step of configuring conversational AI.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/agent-template-cards.webp" alt="Connect SUSAN four original agent template cards: Blank Template, Support Agent, Finance Agent and Travel Guide" loading="lazy"></div></article>
-  <article class="susan-component-card susan-component-files"><div class="susan-component-copy"><span>FILE INTERACTIONS</span><h4>Turn knowledge into conversation.</h4><p>Conversational AI helps users explore supporting documents through natural questions, turning complex information into clear, contextual answers.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/kb-interactions-original.webp" alt="Original Connect SUSAN drag-and-drop file upload dialog" loading="lazy"></div></article>
+  <article class="susan-component-card susan-component-files"><div class="susan-component-copy"><span>FILE INTERACTIONS</span><h4>Turn knowledge into conversation.</h4><p>Conversational AI helps users explore supporting documents through natural questions, turning complex information into clear, contextual answers.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/emo-mind-original.webp" alt="Original Connect SUSAN conversational AI mind symbol" loading="lazy" decoding="async"></div></article>
   <article class="susan-component-card susan-component-combined susan-component-illustration">
   <div class="susan-component-copy">
     <span>ILLUSTRATIVE STORYTELLING</span>
