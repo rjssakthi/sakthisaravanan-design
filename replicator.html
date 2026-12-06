@@ -277,6 +277,9 @@ button,input,textarea,select{font-family:inherit}
 /* Product typography specimens only — do not alter portfolio typography. */
 #process .susan-mini-type-hero{font-family:'Space Grotesk',Arial,sans-serif}
 #process .susan-mini-weights>div>span:last-child{font-family:'Space Grotesk',Arial,sans-serif}
+/* Preserve the uploaded original Replicator SVG at an appropriate scale inside its card. */
+#showcase .susan-card-screen.rep-health-art{display:flex;align-items:center;justify-content:center;margin:18px 18px 0;min-height:255px;overflow:hidden;background:transparent}
+#showcase .rep-health-art img{width:min(85%,310px);height:auto;max-height:100%;object-fit:contain;object-position:center;filter:none;box-shadow:none}
 /* Five-card editorial mosaic; preserves all six existing content blocks, artwork and transitions */
 #showcase .susan-component-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;gap:13px;align-items:stretch}
 #showcase .susan-component-grid>.susan-component-card{grid-column:auto;grid-row:auto;min-height:0;height:auto;border-radius:12px}
@@ -545,7 +548,7 @@ button,input,textarea,select{font-family:inherit}
   <div class="susan-collage">
     <article class="susan-collage-dashboard"><div class="susan-card-copy"><p class="susan-tile-label">Replication / Guided setup</p><h4>Configure with confidence,<br>step by step.</h4><p>Five connected steps guide the user from Job Details through Source &amp; Target, Replication Mode and Schedule to a final Review.</p></div><div class="susan-card-screen rep-workflow"><ol><li><b>01</b> Job Details</li><li><b>02</b> Source &amp; Target</li><li><b>03</b> Replication Mode</li><li><b>04</b> Schedule</li><li><b>05</b> Review</li></ol></div></article>
     <article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">Infrastructure / Source &amp; Target</p><h4>Clear source-to-target<br>decisions.</h4><p>Configure database sources, authentication, target storage and mapping previews in a guided workspace.</p></div><div class="susan-card-screen rep-workflow"><p>Source system <span>→</span> Target destination</p><small>Cloud Storage · DR Site SAN · Local Drive</small></div></article>
-    <article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">Operations / Job management</p><h4>Understand the status.<br>Take the right action.</h4><p>Jobs surface trigger types, synchronization details and healthy, warning or failed states, with clear edit and delete confirmations.</p></div><div class="susan-card-screen rep-workflow"><p>Replication Health</p><div class="rep-states"><span>● Healthy</span><span>● Warning</span><span>● Failed</span></div></div></article>
+    <article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">Operations / Job management</p><h4>Understand the status.<br>Take the right action.</h4><p>Jobs surface trigger types, synchronization details and healthy, warning or failed states, with clear edit and delete confirmations.</p></div><div class="susan-card-screen rep-health-art"><img src="assets/replicator/replication-health.svg" alt="Original Replicator replication health status illustration" loading="lazy" decoding="async"></div></article>
   </div>
   <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make critical workflows clear.</h3><p>A closer look at setup steps, technical choices, operational feedback and reporting patterns that bring Replicator together.</p></div>
   <div class="susan-component-grid" aria-label="Replicator interaction and component details">
