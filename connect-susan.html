@@ -313,13 +313,17 @@ button,input,textarea,select{font-family:inherit}
   }
 }
 
-/* Conversational Input microphone scale refinement — image only, no text or card changes */
+/* Seamless microphone artwork placement: moderate scale, feathered edges, no rectangular cutout */
 #showcase .susan-component-grid>.susan-component-prompt .susan-component-visual img{
-  inset:7% auto auto 7%;width:86%;height:86%;object-fit:contain;object-position:center;
+  inset:3% auto auto 3%;width:94%;height:94%;
+  object-fit:contain;object-position:center;
+  mix-blend-mode:multiply;
+  -webkit-mask-image:radial-gradient(ellipse closest-side at center,#000 77%,transparent 100%);
+  mask-image:radial-gradient(ellipse closest-side at center,#000 77%,transparent 100%);
 }
 @media(max-width:800px){
   #showcase .susan-component-grid>.susan-component-prompt .susan-component-visual img{
-    inset:6% auto auto 6%;width:88%;height:88%;
+    inset:3% auto auto 3%;width:94%;height:94%;
   }
 }
 </style>
