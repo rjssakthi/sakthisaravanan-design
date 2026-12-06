@@ -409,6 +409,16 @@ button,input,textarea,select{font-family:inherit}
 #showcase .susan-component-illustration .susan-empty-illustration{display:flex;align-items:center;justify-content:center;align-self:stretch;min-height:350px;padding:14px 20px 14px 0;background:white}
 #showcase .susan-component-illustration .susan-empty-illustration svg{display:block;width:100%;height:auto;max-height:370px}
 @media(max-width:620px){#showcase .susan-component-grid>.susan-component-illustration{display:flex;flex-direction:column;min-height:0}#showcase .susan-component-illustration .susan-empty-illustration{width:100%;min-height:220px;padding:0 18px 16px}#showcase .susan-component-illustration .susan-empty-illustration svg{max-height:280px}}
+
+/* Display the exact user-provided Illustrator SVG, without redraw or cropping. */
+#showcase .susan-component-illustration .susan-empty-illustration img{
+  position:static;display:block;flex:none;width:100%;max-width:100%;height:auto;
+  max-height:380px;object-fit:contain;object-position:center;
+  border:0;border-radius:0;box-shadow:none;background:transparent;transform:none;
+}
+@media(max-width:620px){
+  #showcase .susan-component-illustration .susan-empty-illustration img{max-height:290px}
+}
 </style>
 </head>
 <body>
@@ -499,30 +509,7 @@ button,input,textarea,select{font-family:inherit}
     <h4>Making empty states feel meaningful.</h4>
     <p>In Connect SUSAN, vector illustrations turn a simple “No files found” state into an intuitive visual story. The artwork communicates context, softens an otherwise empty screen, and helps people understand what to do next.</p>
   </div>
-  <div class="susan-empty-illustration" role="img" aria-label="Illustration of a person using a magnifying glass to look into a purple empty folder">
-    <svg viewBox="0 0 1000 690" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-      <g fill="none" stroke="#25301e" stroke-width="5" stroke-linecap="round"><path d="M440 393Q384 263 293 217" /><path d="M450 386Q480 259 544 237"/><path d="M431 387Q357 329 293 345"/></g>
-      <g fill="#93aa82"><path d="M447 322Q372 205 288 187Q300 271 447 322"/><path d="M455 323Q460 220 520 205Q510 283 455 323"/><path d="M448 358Q346 308 280 335Q358 381 448 358"/><path d="M460 365Q481 287 560 259Q546 354 460 365"/></g>
-      <path d="M590 589Q628 480 671 504L672 590Z" fill="#91a982"/><path d="M705 616Q747 547 803 563Q780 613 705 616" fill="#91a982"/>
-      <g transform="translate(645 25)">
-        <path d="M80 76Q65 23 99 7Q136 -5 168 23L203 87L172 133L99 132Z" fill="#171719"/>
-        <ellipse cx="129" cy="92" rx="59" ry="65" fill="#d99d84"/><path d="M105 47Q85 77 87 97M143 63Q145 77 157 82" stroke="#171719" stroke-width="5" fill="none"/>
-        <circle cx="110" cy="89" r="4" fill="#171719"/><circle cx="142" cy="94" r="4" fill="#171719"/><path d="M119 112Q131 103 145 117" stroke="#171719" stroke-width="4" fill="none"/>
-        <path d="M164 129L203 152L176 223L131 198Z" fill="#fff"/>
-        <path d="M91 159Q133 127 195 145Q262 159 292 285L231 327L199 257L189 363L113 370L78 259L-4 316L-24 277Z" fill="#e72f75" stroke="#171719" stroke-width="4"/>
-        <path d="M79 259L8 311L-21 289L-9 273" fill="#d99d84" stroke="#171719" stroke-width="4"/>
-        <path d="M127 365L208 355L226 519L253 660L204 677L154 514L133 447L131 663L82 669L70 493Z" fill="#141414"/>
-        <path d="M82 660L135 650L136 678L58 682Z M207 650L264 667L278 682L198 682Z" fill="#111"/>
-        <g transform="translate(-72 244) rotate(-24)">
-          <ellipse cx="0" cy="0" rx="39" ry="57" stroke="#6678de" stroke-width="13" fill="#fff"/>
-          <ellipse cx="0" cy="0" rx="24" ry="41" stroke="#aeb6f7" stroke-width="4" fill="#eff0ff"/>
-          <path d="M0 56V119" stroke="#394b93" stroke-width="15" stroke-linecap="round"/>
-        </g>
-      </g>
-      <path d="M99 318H262L291 352H604Q645 352 645 398V625H126Z" fill="#532e9c"/>
-      <path d="M0 411H130Q148 411 166 440H501Q528 440 541 464L668 662Q680 687 643 687H160Q128 687 116 660L0 435Z" fill="#39068b"/>
-      <path d="M519 457L650 662" stroke="#170c30" stroke-width="6" stroke-linecap="round"/><circle cx="287" cy="567" r="63" fill="none" stroke="#6843aa" stroke-width="9"/><path d="M254 536L321 595M320 536L254 595" stroke="#6843aa" stroke-width="11" stroke-linecap="round"/>
-    </svg>
+  <div class="susan-empty-illustration"><img src="assets/connect-susan/empty-state-original.svg" alt="Original Connect SUSAN no-files illustration showing a person inspecting an empty purple folder with a magnifying glass" loading="lazy" decoding="async">
   </div>
 </article>
 </div>
