@@ -388,6 +388,18 @@ button,input,textarea,select{font-family:inherit}
     max-width:91%;
   }
 }
+
+/* Four-card layout: remove Status & Feedback and place File Interactions in its position. */
+@media(min-width:621px){
+  #showcase .susan-component-grid{grid-template-rows:auto auto auto}
+  #showcase .susan-component-grid>.susan-component-agents{grid-column:1;grid-row:2;min-height:400px}
+  #showcase .susan-component-grid>.susan-component-files{grid-column:2;grid-row:2;min-height:400px}
+  #showcase .susan-component-grid>.susan-component-combined{grid-column:1/-1;grid-row:3}
+}
+@media(max-width:620px){
+  #showcase .susan-component-grid>.susan-component-files{grid-column:1;grid-row:auto;min-height:320px}
+  #showcase .susan-component-grid>.susan-component-combined{grid-column:1;grid-row:auto}
+}
 </style>
 </head>
 <body>
@@ -471,7 +483,6 @@ button,input,textarea,select{font-family:inherit}
 <div class="susan-component-grid" aria-label="Connect SUSAN interaction and component details">
   <article class="susan-component-card susan-component-prompt"><div class="susan-component-copy"><span>CONVERSATIONAL INPUT</span><h4>Ask naturally.<br>Find answers faster.</h4><p>A focused entry point supports everyday questions and guided AI assistance.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/conversational-input-transparent-original.webp" alt="Original Connect SUSAN voice microphone with circular rainbow wave visual" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-agents"><div class="susan-component-copy"><span>AGENT TEMPLATES</span><h4>Start with the right agent.</h4><p>Recognisable templates simplify the first step of configuring conversational AI.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/agent-template-cards.webp" alt="Connect SUSAN four original agent template cards: Blank Template, Support Agent, Finance Agent and Travel Guide" loading="lazy"></div></article>
-  <article class="susan-component-card susan-component-status"><div class="susan-component-copy"><span>STATUS &amp; FEEDBACK</span><h4>See what needs attention.</h4><p>Distinct statuses make ongoing, completed and pending call activities easy to identify.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/call-analytics-card-original.webp" alt="Original Connect SUSAN Call Analytics graph with total, answered and missed trends" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-files"><div class="susan-component-copy"><span>FILE INTERACTIONS</span><h4>Bring knowledge into the flow.</h4><p>A clear upload surface reduces friction when adding supporting documents.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/kb-interactions-original.webp" alt="Original Connect SUSAN drag-and-drop file upload dialog" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-combined"><div class="susan-component-combined-half susan-component-knowledge"><div class="susan-component-copy"><span>KNOWLEDGE SOURCES</span><h4>One place for every source.</h4><p>URL, document and text actions give users distinct paths to build an AI knowledge base.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/07.webp" alt="Original Connect SUSAN Add URL, Add Files and Create Text controls" loading="lazy"></div></div><div class="susan-component-combined-half susan-component-selection"><div class="susan-component-copy"><span>COMPANY SELECTION</span><h4>Choose a workspace confidently.</h4><p>Scannable company cards and visible selection states clarify where agents belong.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/04.webp" alt="Original Connect SUSAN company cards showing selected workspace" loading="lazy"></div></div></article>
 </div>
