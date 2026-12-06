@@ -273,6 +273,30 @@ button,input,textarea,select{font-family:inherit}
 #process .susan-mini-type-hero{font-weight:600}
 @media(max-width:700px){.hero h1{line-height:1.02}}
 
+
+/* Five-card editorial mosaic; preserves all six existing content blocks, artwork and transitions */
+#showcase .susan-component-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;gap:13px;align-items:stretch}
+#showcase .susan-component-grid>.susan-component-card{grid-column:auto;grid-row:auto;min-height:0;height:auto;border-radius:12px}
+#showcase .susan-component-grid>.susan-component-prompt{grid-column:1/-1;grid-row:1;min-height:310px;display:grid;grid-template-columns:44% 56%;align-items:center}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-copy{padding:38px clamp(22px,4vw,55px)}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{height:100%;min-height:310px;margin:0 12px 0 0;align-self:stretch}
+#showcase .susan-component-grid>.susan-component-agents{grid-column:1;grid-row:2;min-height:370px}
+#showcase .susan-component-grid>.susan-component-status{grid-column:2;grid-row:2 / span 2;min-height:760px}
+#showcase .susan-component-grid>.susan-component-files{grid-column:1;grid-row:3;min-height:370px}
+#showcase .susan-component-grid>.susan-component-combined{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:380px}
+#showcase .susan-component-combined-half{min-width:0;display:flex;flex-direction:column;overflow:hidden}
+#showcase .susan-component-combined-half+.susan-component-combined-half{border-left:1px solid #ebe9ea}
+#showcase .susan-component-combined-half .susan-component-visual{min-height:190px;margin-top:auto}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual img{max-height:none;height:100%;object-fit:contain}
+@media(max-width:800px){#showcase .susan-component-grid>.susan-component-prompt{grid-template-columns:1fr;min-height:0}#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{min-height:210px;height:240px;margin:0 15px 0}}
+@media(max-width:620px){
+#showcase .susan-component-grid{grid-template-columns:1fr;grid-template-rows:auto}
+#showcase .susan-component-grid>.susan-component-card{grid-column:1!important;grid-row:auto!important;min-height:320px}
+#showcase .susan-component-grid>.susan-component-status{min-height:390px}
+#showcase .susan-component-grid>.susan-component-combined{display:flex;flex-direction:column}
+#showcase .susan-component-combined-half+.susan-component-combined-half{border-left:0;border-top:1px solid #ebe9ea}
+#showcase .susan-component-combined-half{min-height:340px}
+}
 </style>
 </head>
 <body>
@@ -358,8 +382,7 @@ button,input,textarea,select{font-family:inherit}
   <article class="susan-component-card susan-component-agents"><div class="susan-component-copy"><span>AGENT TEMPLATES</span><h4>Start with the right agent.</h4><p>Recognisable templates simplify the first step of configuring conversational AI.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/agent-template-cards.webp" alt="Connect SUSAN four original agent template cards: Blank Template, Support Agent, Finance Agent and Travel Guide" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-status"><div class="susan-component-copy"><span>STATUS &amp; FEEDBACK</span><h4>See what needs attention.</h4><p>Distinct statuses make ongoing, completed and pending call activities easy to identify.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/03.webp" alt="Original Connect SUSAN call status chips, call list and feedback indicators" loading="lazy"></div></article>
   <article class="susan-component-card susan-component-files"><div class="susan-component-copy"><span>FILE INTERACTIONS</span><h4>Bring knowledge into the flow.</h4><p>A clear upload surface reduces friction when adding supporting documents.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/08.webp" alt="Original Connect SUSAN drag-and-drop file upload dialog" loading="lazy"></div></article>
-  <article class="susan-component-card susan-component-knowledge"><div class="susan-component-copy"><span>KNOWLEDGE SOURCES</span><h4>One place for every source.</h4><p>URL, document and text actions give users distinct paths to build an AI knowledge base.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/07.webp" alt="Original Connect SUSAN Add URL, Add Files and Create Text controls" loading="lazy"></div></article>
-  <article class="susan-component-card susan-component-selection"><div class="susan-component-copy"><span>COMPANY SELECTION</span><h4>Choose a workspace confidently.</h4><p>Scannable company cards and visible selection states clarify where agents belong.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/04.webp" alt="Original Connect SUSAN company cards showing selected workspace" loading="lazy"></div></article>
+  <article class="susan-component-card susan-component-combined"><div class="susan-component-combined-half susan-component-knowledge"><div class="susan-component-copy"><span>KNOWLEDGE SOURCES</span><h4>One place for every source.</h4><p>URL, document and text actions give users distinct paths to build an AI knowledge base.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/07.webp" alt="Original Connect SUSAN Add URL, Add Files and Create Text controls" loading="lazy"></div></div><div class="susan-component-combined-half susan-component-selection"><div class="susan-component-copy"><span>COMPANY SELECTION</span><h4>Choose a workspace confidently.</h4><p>Scannable company cards and visible selection states clarify where agents belong.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/04.webp" alt="Original Connect SUSAN company cards showing selected workspace" loading="lazy"></div></div></article>
 </div>
 </div></section>
 <section class="section" id="deliverables"><p class="section-kicker">08 / Deliverables</p><h2>Designed end-to-end.</h2><p class="lead">My contribution covered Connect SUSAN's product design from domain understanding through high-fidelity workflows and design handoff. Dave AI was a separate integrated system and was not designed by me.</p><ul class="deliverables"><li>BCM domain discovery and stakeholder discussions</li><li>Information architecture and navigation</li><li>Conversational AI experience</li><li>AI agent creation and configuration workflows</li><li>Knowledge Base management</li><li>Company selection and administration</li><li>Call Tracking and analytics interfaces</li><li>UI components, colour, typography and iconography</li><li>High-fidelity screen design</li><li>Design handoff and product collaboration</li></ul></section><aside class="note" id="notes" aria-label="Intellectual property and usage notice"><p class="note-label">09 / Notes — Intellectual Property &amp; Usage Notice</p><p>This case study showcases my professional product design contributions to Connect SUSAN. Product ownership, trademarks, and associated intellectual property rights remain with <strong>Perpetuuiti</strong>.</p><p>The UI screens, workflows, design concepts, and visual assets are presented solely for portfolio and professional evaluation purposes. Unauthorized reproduction, redistribution, modification, or commercial use requires prior written permission from the respective rights holders.</p><p>Any third party using these materials without authorization does so at their own risk and may be subject to applicable intellectual property laws and legal action by the respective rights holders.</p></aside>
