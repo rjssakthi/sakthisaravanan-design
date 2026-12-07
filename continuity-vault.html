@@ -607,13 +607,13 @@ button,input,textarea,select{font-family:inherit}
   #showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen img{width:117%}
 }
 
-/* Direct transparent organization artwork — no enclosing card, background, border, padding or shadow. */
+/* Keep the outer showcase card; remove styling only from the inner image wrapper. */
 #showcase .susan-collage article.susan-collage-dashboard:has(.cv-org-hierarchy-screen){
-  background:transparent!important;
+  background:#fff!important;
   border:0!important;
-  border-radius:0!important;
+  border-radius:24px!important;
   box-shadow:none!important;
-  overflow:visible!important;
+  overflow:hidden!important;
 }
 #showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen{
   position:relative;
