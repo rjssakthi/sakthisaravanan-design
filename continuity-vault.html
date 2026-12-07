@@ -606,6 +606,48 @@ button,input,textarea,select{font-family:inherit}
   #showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen{margin:8px 12px 20px}
   #showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen img{width:117%}
 }
+
+/* Direct transparent organization artwork — no enclosing card, background, border, padding or shadow. */
+#showcase .susan-collage article.susan-collage-dashboard:has(.cv-org-hierarchy-screen){
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+#showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen{
+  position:relative;
+  display:block;
+  align-self:center;
+  width:100%;
+  min-width:0;
+  margin:12px 0 0!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  overflow:visible!important;
+}
+#showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen img{
+  position:relative;
+  display:block;
+  width:112%;
+  max-width:none;
+  height:auto;
+  margin-left:-6%;
+  object-fit:contain;
+  object-position:center;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  filter:none!important;
+  transform:none;
+}
+@media(max-width:700px){
+  #showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen{margin:10px 0 12px!important}
+  #showcase .susan-collage-dashboard .susan-card-screen.cv-org-hierarchy-screen img{width:100%;margin-left:0}
+}
 </style>
 </head>
 <body>
