@@ -580,6 +580,11 @@ button,input,textarea,select{font-family:inherit}
 #process .cv-principles>div p{margin:9px 0 0;font-size:12px;line-height:1.7;color:#777d76}
 @media(max-width:900px){#process .sequence{grid-template-columns:repeat(2,minmax(0,1fr))}#process .cv-principles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){#process .sequence,#process .cv-principles{grid-template-columns:1fr}#process .sequence>.sequence-item,#process .cv-principles>div{min-height:0}}
+
+/* Preserve the exact supplied dashboard screenshot in the featured screen-by-screen section. */
+#showcase .susan-chat-feature .susan-chat-shot{width:min(96%,1080px);max-width:100%;max-height:none;margin:0 auto;border-radius:16px 16px 0 0;overflow:hidden;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.13)}
+#showcase .susan-chat-feature .susan-chat-shot img{position:static;display:block;width:100%;height:auto;max-height:none;object-fit:contain;transform:none;filter:none;border:0;border-radius:0}
+@media(max-width:700px){#showcase .susan-chat-feature .susan-chat-shot{width:100%;margin:0 auto}}
 </style>
 </head>
 <body>
@@ -642,7 +647,7 @@ button,input,textarea,select{font-family:inherit}
 <div class="cv-principles"><div><span>01</span><strong>Hierarchy first</strong><p>Distinct levels for organization, business unit, department and members.</p></div><div><span>02</span><strong>Status at a glance</strong><p>Waiting, Approved and Rejected states are visually separated.</p></div><div><span>03</span><strong>Intentional actions</strong><p>Critical deletion requires explicit Cancel or Confirm choice.</p></div></div></section>
 <section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead">A visual tour of the Continuity Vault dashboard, organizational structure and recovery plan workflows.</p>
 <div class="susan-showcase">
-<article class="susan-chat-feature"><div class="susan-chat-copy"><p class="susan-tile-label">Dashboard / The starting point</p><h3>See the state of continuity.<br><span>Know what needs attention.</span></h3><p>Business Continuity Summary brings BIA, KPI status, organizational context and a BCM calendar together in one operational landing page.</p></div><div class="susan-chat-shot"><img src="assets/continuity-vault.webp" alt="Continuity Vault existing dashboard preview" loading="lazy" decoding="async"></div></article>
+<article class="susan-chat-feature"><div class="susan-chat-copy"><p class="susan-tile-label">Dashboard / The starting point</p><h3>See the state of continuity.<br><span>Know what needs attention.</span></h3><p>Business Continuity Summary brings BIA, KPI status, organizational context and a BCM calendar together in one operational landing page.</p></div><div class="susan-chat-shot"><img src="assets/continuity-vault/dashboard-original.webp" alt="Original Continuity Vault Business Continuity Summary dashboard with BIA, KPI status, organization summaries and BCM calendar" width="2048" height="1161" loading="lazy" decoding="async"></div></article>
 <div class="susan-collage-intro"><p class="susan-tile-label">Inside Continuity Vault</p><h3>Every workflow has a purpose.<br><span>Every operation has a clear home.</span></h3></div>
 <div class="susan-collage">
 <article class="susan-collage-dashboard"><div class="susan-card-copy"><p class="susan-tile-label">01 / Organization hierarchy</p><h4>Understand the entire structure.</h4><p>A connected view makes the relationship between the organization, business units and departments visible.</p></div><div class="susan-card-screen"><div class="cv-screen-placeholder" role="img" aria-label="Manage Organization — hierarchy view screenshot awaiting site asset upload"><div class="cv-shot-label"><span>SCREEN STUDY</span><strong>Manage Organization — hierarchy view</strong><small>Original screen asset being prepared for the live portfolio</small></div><p>Connected nodes show organizational relationships and member totals.</p></div></div></article>
