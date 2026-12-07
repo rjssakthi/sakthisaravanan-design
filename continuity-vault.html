@@ -725,6 +725,37 @@ button,input,textarea,select{font-family:inherit}
 @media(max-width:720px){
   #showcase .cv-detail-feature .cv-detail-visual.cv-organization-summary-visual{padding:0 18px 22px}
 }
+
+/* Transparent user-provided 2×2 organization cards, no added image background or inner frame. */
+#showcase .cv-detail-feature .cv-detail-visual.cv-organization-summary-visual{
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:18px 22px 18px 0;
+  overflow:visible;
+}
+#showcase .cv-detail-feature .cv-detail-visual.cv-organization-summary-visual img{
+  display:block;
+  flex:none;
+  position:static;
+  width:min(100%,540px);
+  max-width:100%;
+  height:auto;
+  max-height:none;
+  margin:0 auto;
+  object-fit:contain;
+  object-position:center;
+  background:transparent;
+  border:0!important;
+  box-shadow:none!important;
+  filter:none!important;
+  transform:none!important;
+}
+@media(max-width:720px){
+  #showcase .cv-detail-feature .cv-detail-visual.cv-organization-summary-visual{padding:0 20px 24px}
+  #showcase .cv-detail-feature .cv-detail-visual.cv-organization-summary-visual img{width:100%}
+}
 </style>
 </head>
 <body>
@@ -796,7 +827,7 @@ button,input,textarea,select{font-family:inherit}
 </div>
 <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows clear.</h3><p>Small UI decisions make navigating large enterprise structures and operational records feel more intentional.</p></div>
 <div class="susan-component-grid cv-detail-grid" aria-label="Continuity Vault interaction and design details">
-<article class="susan-component-card cv-detail-feature"><div class="susan-component-copy"><span>ORGANIZATION OVERVIEW</span><h4>Navigate the organization at different levels.</h4><p>A grouped view introduces organization groups and business units before moving into more specific departments.</p></div><div class="cv-detail-visual cv-organization-summary-visual"><img src="assets/continuity-vault/organization-summary.webp" width="2048" height="767" loading="lazy" decoding="async" alt="Original Continuity Vault Organization Summary with business units, departments, subdepartments and business process cards"></div></article>
+<article class="susan-component-card cv-detail-feature"><div class="susan-component-copy"><span>ORGANIZATION OVERVIEW</span><h4>Navigate the organization at different levels.</h4><p>A grouped view introduces organization groups and business units before moving into more specific departments.</p></div><div class="cv-detail-visual cv-organization-summary-visual"><img src="assets/continuity-vault/organization-level-cards.webp" width="1608" height="1220" loading="lazy" decoding="async" alt="Original Continuity Vault cards for Business Unit, Department, Sub Department and Business Process"></div></article>
 <article class="susan-component-card cv-detail-half"><div class="susan-component-copy"><span>DESTRUCTIVE ACTIONS</span><h4>Confirm before deleting.</h4><p>The recovery plan deletion dialog identifies the affected record and clearly separates Cancel from Confirm.</p></div><div class="cv-detail-visual"><div class="cv-screen-placeholder" role="img" aria-label="Delete recovery plan — confirmation screenshot awaiting site asset upload"><div class="cv-shot-label"><span>SCREEN STUDY</span><strong>Delete recovery plan — confirmation</strong><small>Original screen asset being prepared for the live portfolio</small></div><p>User-supplied deletion modal with contextual plan identifier.</p></div></div></article>
 <article class="susan-component-card cv-detail-half"><div class="susan-component-copy"><span>STATUS COMMUNICATION</span><h4>Make every state understandable.</h4><p>Color-coded Waiting, Approved and Rejected statuses make the recovery plan list easier to scan.</p></div><div class="cv-detail-visual"><div class="cv-screen-placeholder" role="img" aria-label="Recovery plan statuses screenshot awaiting site asset upload"><div class="cv-shot-label"><span>SCREEN STUDY</span><strong>Recovery plan statuses</strong><small>Original screen asset being prepared for the live portfolio</small></div><p>Status colors are paired with readable status labels.</p></div></div></article>
 <article class="susan-component-card cv-detail-wide"><div class="susan-component-copy"><span>BRANDED ENTRY</span><h4>Make the first interaction familiar.</h4><p>The login screen uses the Continuity Vault green palette, concise form inputs and a strong visual identity.</p></div><div class="cv-detail-visual"><div class="cv-screen-placeholder" role="img" aria-label="Continuity Vault — login screen screenshot awaiting site asset upload"><div class="cv-shot-label"><span>SCREEN STUDY</span><strong>Continuity Vault — login screen</strong><small>Original screen asset being prepared for the live portfolio</small></div><p>Email and password input, terms acknowledgment and Login CTA.</p></div></div></article>
