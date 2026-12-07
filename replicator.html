@@ -580,6 +580,37 @@ button,input,textarea,select{font-family:inherit}
 #showcase .susan-component-grid>.susan-component-agents.rep-detail-small .susan-component-visual.rep-performance-visual{display:flex;align-items:center;justify-content:center;min-height:0;margin:8px 0 0;padding:12px 20px 22px;background:#fff;overflow:hidden}
 #showcase .susan-component-grid>.susan-component-agents.rep-detail-small .rep-performance-visual img{display:block;position:static;flex:none;width:min(94%,490px);max-width:100%;height:auto;max-height:295px;object-fit:contain;object-position:center;transform:none;filter:none;box-shadow:none;border:0}
 @media(max-width:620px){#showcase .susan-component-grid>.susan-component-agents.rep-detail-small .rep-performance-visual img{width:96%;max-height:250px}}
+
+/* Shared screenshot hover motion — Replicator & Connect SUSAN only.
+   Keeps card geometry stable, never changes copy, and respects touch/reduced-motion. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  #showcase .susan-chat-shot img,
+  #showcase .susan-collage .susan-card-screen img{
+    transition:transform 460ms cubic-bezier(.22,1,.36,1),filter 460ms cubic-bezier(.22,1,.36,1)!important;
+    transform:translate3d(0,0,0) scale(1)!important;
+    transform-origin:center center;
+    will-change:auto;
+    backface-visibility:hidden;
+  }
+  #showcase .susan-chat-shot,
+  #showcase .susan-collage .susan-card-screen{
+    transition:box-shadow 460ms cubic-bezier(.22,1,.36,1)!important;
+  }
+  #showcase .susan-chat-shot:hover img,
+  #showcase .susan-collage .susan-card-screen:hover img{
+    transform:translate3d(0,-5px,0) scale(1.035)!important;
+    filter:brightness(1.015);
+    will-change:transform;
+  }
+  #showcase .susan-chat-shot:hover,
+  #showcase .susan-collage .susan-card-screen:hover{
+    box-shadow:0 12px 28px rgba(20,18,25,.12)!important;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  #showcase .susan-chat-shot img,
+  #showcase .susan-collage .susan-card-screen img{transition:none!important;transform:none!important;filter:none!important}
+}
 </style>
 </head>
 <body>
