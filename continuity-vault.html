@@ -822,6 +822,33 @@ button,input,textarea,select{font-family:inherit}
   #showcase .cv-detail-half .cv-detail-visual.cv-kpi-visual{padding:4px 16px 20px}
   #showcase .cv-kpi-animation .cv-kpi-svg{height:205px}
 }
+
+/* BCM Calendar — original tall screenshot, contained in the existing full-width detail card. */
+#showcase .cv-detail-grid>.cv-bcm-calendar-card{
+  min-height:340px;
+  height:340px;
+  box-sizing:border-box;
+  overflow:hidden;
+}
+#showcase .cv-bcm-calendar-card .cv-detail-visual.cv-bcm-calendar-visual{
+  display:flex;align-items:center;justify-content:center;
+  min-height:0;min-width:0;overflow:hidden;
+  padding:12px 22px;
+  border:0;background:transparent;box-shadow:none;
+}
+#showcase .cv-bcm-calendar-card .cv-bcm-calendar-visual img{
+  display:block;width:auto;height:auto;
+  max-height:310px;max-width:100%;
+  margin:auto;
+  object-fit:contain;object-position:center;
+  background:transparent;border:0;border-radius:0;
+  box-shadow:none;filter:none;transform:none;
+}
+@media(max-width:720px){
+  #showcase .cv-detail-grid>.cv-bcm-calendar-card{height:auto;min-height:340px}
+  #showcase .cv-bcm-calendar-card .cv-detail-visual.cv-bcm-calendar-visual{padding:0 18px 22px;min-height:230px}
+  #showcase .cv-bcm-calendar-card .cv-bcm-calendar-visual img{max-height:300px}
+}
 </style>
 </head>
 <body>
@@ -894,7 +921,7 @@ button,input,textarea,select{font-family:inherit}
 <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows clear.</h3><p>Small UI decisions make navigating large enterprise structures and operational records feel more intentional.</p></div>
 <div class="susan-component-grid cv-detail-grid" aria-label="Continuity Vault interaction and design details">
 <article class="susan-component-card cv-detail-feature"><div class="susan-component-copy"><span>ORGANIZATION OVERVIEW</span><h4>Navigate the organization at different levels.</h4><p>A grouped view introduces organization groups and business units before moving into more specific departments.</p></div><div class="cv-detail-visual cv-organization-summary-visual"><img src="assets/continuity-vault/organization-level-cards.webp" width="1608" height="1220" loading="lazy" decoding="async" alt="Original Continuity Vault cards for Business Unit, Department, Sub Department and Business Process"></div></article>
-<article class="susan-component-card cv-detail-half"><div class="susan-component-copy"><span>DESTRUCTIVE ACTIONS</span><h4>Confirm before deleting.</h4><p>The recovery plan deletion dialog identifies the affected record and clearly separates Cancel from Confirm.</p></div><div class="cv-detail-visual cv-delete-confirm-visual"><img src="assets/continuity-vault/delete-confirmation.webp" width="1432" height="1420" loading="lazy" decoding="async" alt="Original Continuity Vault delete confirmation dialog for recovery plan CARP-2022-14 with Cancel and Confirm actions"></div></article>
+<article class="susan-component-card cv-detail-half"><div class="susan-component-copy"><span>DESTRUCTIVE ACTIONS</span><h4>Confirm before deleting.</h4><p>The recovery plan deletion dialog identifies the affected record and clearly separates Cancel from Confirm.</p></div><div class="cv-detail-visual cv-delete-confirm-visual"><img src="assets/continuity-vault/delete-confirmation-updated.webp" width="1500" height="1472" loading="lazy" decoding="async" alt="Original Continuity Vault delete confirmation screen for recovery plan CARP-2022-14 with Cancel and Confirm actions"></div></article>
 <article class="susan-component-card cv-detail-half"><div class="susan-component-copy"><span>OVERALL KPI STATUS</span><h4>Overall KPI Status</h4><p>A clear visual summary brings overall business continuity KPI performance into focus at a glance.</p></div><div class="cv-detail-visual cv-kpi-visual"><div class="cv-kpi-animation" tabindex="0" aria-label="Overall KPI Status animation. Hover or focus to replay."><svg class="cv-kpi-svg" role="img" aria-label="Animated Continuity Vault Overall KPI Status metric" width="193" height="214" viewBox="0 0 193 214" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g id="KI STATUS">
 <g id="Group 1321324922">
@@ -1100,7 +1127,7 @@ button,input,textarea,select{font-family:inherit}
         }
         </style></svg>
 </div></div></article>
-<article class="susan-component-card cv-detail-wide"><div class="susan-component-copy"><span>BRANDED ENTRY</span><h4>Make the first interaction familiar.</h4><p>The login screen uses the Continuity Vault green palette, concise form inputs and a strong visual identity.</p></div><div class="cv-detail-visual"><div class="cv-screen-placeholder" role="img" aria-label="Continuity Vault — login screen screenshot awaiting site asset upload"><div class="cv-shot-label"><span>SCREEN STUDY</span><strong>Continuity Vault — login screen</strong><small>Original screen asset being prepared for the live portfolio</small></div><p>Email and password input, terms acknowledgment and Login CTA.</p></div></div></article>
+<article class="susan-component-card cv-detail-wide cv-bcm-calendar-card"><div class="susan-component-copy"><span>BUSINESS CONTINUITY PLANNING</span><h4>BCM Calendar</h4><p>A unified calendar brings response rates, scheduled risk assessments and team participation into one clear view, helping teams stay on top of continuity activities.</p></div><div class="cv-detail-visual cv-bcm-calendar-visual"><img src="assets/continuity-vault/bcm-calendar.webp" width="1240" height="1512" loading="lazy" decoding="async" alt="Original Continuity Vault BCM Calendar showing response rate, scheduled risk assessments and participants"></div></article>
 </div></div></section>
 <section class="section" id="deliverables"><p class="section-kicker">08 / Deliverables</p><h2>An enterprise experience<br>built from connected views.</h2><p class="lead">The supplied UI screens demonstrate a set of consistent product areas and interactions across continuity operations.</p><ul class="deliverables"><li>Continuity Vault login and entry interface</li><li>Business Continuity Summary dashboard</li><li>Organizational hierarchy visualization</li><li>Organization and department management views</li><li>Recovery plan list with owner and status details</li><li>Delete confirmation interaction pattern</li><li>Visual language, component states and navigation system</li></ul></section>
 <aside class="note" id="notes" aria-label="Intellectual property and usage notice"><p class="note-label">09 / Notes — Intellectual Property &amp; Usage Notice</p><p>Continuity Vault is a Perpetuuiti product. This portfolio case study presents product design work for professional evaluation. Product ownership, branding and associated rights remain with their respective owners.</p><p>Project descriptions here are grounded in the supplied interface screens. Additional user-research results and business outcomes are not asserted without evidence.</p></aside>
