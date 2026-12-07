@@ -1,0 +1,645 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Dashboard Builder CP — Product UX/UI case study prototype by R. Sakthi Saravanan.">
+<title>Dashboard Builder CP — Product Design Case Study | Sakthi Saravanan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f9f7ed;--ink:#151513;--muted:#67645f;--line:#e3dfd6;--pink:#e02e84;--violet:#440c94;--orchid:#b42b91;--dark:#1d1d24;--card:#fff;--gradient:linear-gradient(110deg,#e02e84,#b42b91 46%,#440c94)}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit}img{max-width:100%;display:block}::selection{background:#eec9e6;color:#28113c}p{line-height:1.85}
+.topbar{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:18px;background:rgba(249,247,237,.92);backdrop-filter:blur(18px);padding:20px clamp(22px,5.8vw,95px);border-bottom:1px solid var(--line)}.brand{font-family:Arial,sans-serif;font-size:23px;letter-spacing:-.085em;font-weight:900;line-height:.88;text-decoration:none}.brand span{color:#ff7622}.nav-actions{display:flex;align-items:center;gap:22px}.nav-actions a{font-size:12px;font-weight:600;text-decoration:none}.nav-actions .back{display:flex;align-items:center;gap:8px;border:1px solid #d6d0c9;border-radius:999px;padding:11px 17px}.nav-actions a:hover{text-decoration:underline;text-underline-offset:4px}.container{max-width:1270px;margin:auto;padding:0 clamp(22px,5.8vw,95px)}.note{margin:32px 0 52px;padding:23px 27px;background:#fff;border:1px solid #ded8e2;border-left:4px solid var(--orchid);border-radius:13px}.note-label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#7d3373;margin:0 0 11px}.note p{font-size:12px;line-height:1.9;color:#625e65;max-width:1050px;margin:0}.note p+p{margin-top:8px}.note strong{color:#2c2130}
+.eyebrow{color:#776b70;font-size:11px;font-weight:700;letter-spacing:.17em;text-transform:uppercase}.eyebrow .dot{color:var(--pink)}.hero{position:relative;left:50%;right:50%;margin-left:-50vw;margin-right:-50vw;width:100vw;padding:62px 0 88px;background:linear-gradient(110deg,#E02E84 0%,#B42B91 45%,#440C94 100%);color:#fff;overflow:hidden}.hero::before,.hero::after{content:'';position:absolute;border-radius:999px;pointer-events:none}.hero::before{width:48vw;height:48vw;min-width:420px;min-height:420px;right:-10vw;top:-15vw;background:radial-gradient(circle at center,rgba(255,255,255,.24),rgba(255,255,255,0) 68%)}.hero::after{width:36vw;height:36vw;min-width:280px;min-height:280px;left:-8vw;bottom:-14vw;background:radial-gradient(circle at center,rgba(255,255,255,.16),rgba(255,255,255,0) 70%)}.hero-shell{position:relative;z-index:1;max-width:1270px;margin:auto;padding:0 clamp(22px,5.8vw,95px)}.hero-topline{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:72px}.hero-kicker,.hero-meta-inline{font-size:11px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:rgba(255,255,255,.82)}.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:36px;align-items:end}.hero-index{margin:0 0 18px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:rgba(255,255,255,.82)}.hero h1{font-size:clamp(78px,13vw,188px);letter-spacing:-.1em;line-height:.9;font-weight:700;margin:0 0 24px;color:#fff}.hero h1 span{color:#fff}.hero-lede{font-size:clamp(22px,2.6vw,34px);letter-spacing:-.045em;line-height:1.35;max-width:780px;margin:0;font-weight:500;color:#fff}.hero-side{display:grid;gap:18px;padding-bottom:6px}.hero-stat{padding-top:15px;border-top:1px solid rgba(255,255,255,.22)}.hero-stat span{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7);margin-bottom:7px}.hero-stat strong{display:block;font-size:15px;line-height:1.55;font-weight:500;color:#fff}.hero-footer{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-top:72px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}.hero-footer p{max-width:640px;margin:0;font-size:16px;line-height:1.8;color:rgba(255,255,255,.88)}.hero-footer span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.72);white-space:nowrap}.section{padding:85px 0;border-top:1px solid var(--line)}.section-kicker{margin:0 0 24px;color:#a14d88;font-size:11px;letter-spacing:.14em;font-weight:700;text-transform:uppercase}.section h2{font-size:clamp(37px,5.7vw,72px);line-height:1.11;letter-spacing:-.075em;margin:0 0 29px;font-weight:600}.section p,.section li{font-size:clamp(14px,1.4vw,16px);color:#55514e}.section .lead{font-size:clamp(18px,2.1vw,24px);line-height:1.65;color:#24201f;letter-spacing:-.02em;max-width:890px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:55px}.body-copy{max-width:750px}.info-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.info-item{padding:18px 0;border-top:1px solid #cfcac5}.info-item dt{font-size:10px;text-transform:uppercase;letter-spacing:.14em;color:#8b8481;font-weight:700}.info-item dd{font-size:14px;line-height:1.6;font-weight:500;margin:10px 0 0}.highlight{color:#a12679}.feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:35px}.feature{padding:26px;border-radius:18px;background:white;border:1px solid #eee8e8}.feature-num{font-size:11px;color:var(--pink);font-weight:700}.feature h3{font-size:17px;letter-spacing:-.04em;margin:20px 0 8px;font-weight:600}.feature p{font-size:13px;line-height:1.7;margin:0}.sequence{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:40px}.sequence-item{background:#fff;border:1px solid #e9e2e2;border-radius:12px;padding:18px 13px;min-height:113px}.sequence-item b{font-size:12px;display:block}.sequence-item small{font-size:10px;line-height:1.6;display:block;color:#837980;margin-top:9px}.design-system{margin-top:57px}.design-system h3{font-size:clamp(22px,3.5vw,35px);letter-spacing:-.06em;font-weight:600;margin:0 0 13px}.design-system p{font-size:14px;max-width:770px}.swatches{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:24px 0 30px}.swatch{min-width:0}.swatch-color{height:95px;border-radius:9px;border:1px solid #e6e1e0}.swatch b{font-size:11px;display:block;margin-top:10px}.swatch small{font-size:10px;color:#7b7276;display:block;margin-top:5px}.gradient-sample{background:var(--gradient);border-radius:13px;min-height:116px;padding:30px;color:#fff;display:flex;align-items:center;font-size:clamp(16px,2.5vw,27px);font-weight:600}.type-card{background:#fff;border:1px solid #ece5e5;border-radius:16px;padding:33px;margin-top:22px}.type-tag{font-size:11px;color:#8d6885;text-transform:uppercase;letter-spacing:.14em;font-weight:600}.type-hero{font-size:clamp(30px,5vw,64px);line-height:1.13;letter-spacing:-.06em;font-weight:600;margin:20px 0}.type-weights{display:flex;flex-wrap:wrap;gap:10px}.type-weights span{padding:9px 13px;border-radius:100px;background:#f7f3f7;font-size:11px}.icon-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:25px 0}.icon-unit{background:#fff;border:1px solid #e9e4e4;border-radius:14px;padding:25px 12px;display:grid;justify-items:center;gap:13px;font-size:11px;text-align:center;color:#645c63}.icon-unit svg{width:26px;height:26px;stroke:#51415d;stroke-width:1.7;fill:none;stroke-linecap:round;stroke-linejoin:round}.gallery{display:grid;gap:52px}.gallery figure{margin:0}.gallery figure img{width:100%;height:auto;border-radius:12px;border:1px solid #eee8ea;box-shadow:0 10px 45px rgba(42,24,38,.06)}.gallery figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:20px;font-size:12px;padding-top:12px;color:#7b7377}.gallery figcaption strong{font-weight:600;color:#252126;font-size:14px}.gallery-num{font-weight:700;color:#b22e83;font-size:11px}.deliverables{display:grid;grid-template-columns:1fr 1fr;gap:10px 48px;margin:25px 0 0;padding:0;list-style:none}.deliverables li{padding:14px 0;border-bottom:1px solid #e2dcd7;font-size:13px}.next{border-top:1px solid var(--line);padding:92px 0 130px}.next a{display:flex;justify-content:space-between;align-items:end;text-decoration:none;gap:30px}.next h2{font-size:clamp(44px,7.2vw,102px);letter-spacing:-.08em;line-height:1.03;margin:14px 0 0;font-weight:600}.next .arrow{font-size:54px;line-height:1}.next a:hover h2{color:var(--violet)}.bottom{border-top:1px solid var(--line);padding:22px clamp(22px,5.8vw,95px);display:flex;justify-content:space-between;gap:12px;color:#817a77;font-size:11px}
+@media(max-width:850px){.topbar{padding:18px 22px}.nav-actions>a:not(.back){display:none}.note{margin-top:22px}.hero{padding:38px 0 58px}.hero-topline{display:block;margin-bottom:42px}.hero-meta-inline{display:block;margin-top:8px}.hero-grid{grid-template-columns:1fr;gap:28px}.hero h1{font-size:clamp(58px,22vw,110px)}.hero-lede{font-size:22px}.hero-footer{display:block;margin-top:42px}.hero-footer span{display:inline-block;margin-top:18px}.section{padding:65px 0}.two-col{grid-template-columns:1fr;gap:12px}.info-grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr}.sequence{grid-template-columns:repeat(2,1fr)}.swatches{grid-template-columns:repeat(3,1fr)}.icon-grid{grid-template-columns:repeat(2,1fr)}.gallery{gap:34px}.gallery figcaption{flex-wrap:wrap}.deliverables{grid-template-columns:1fr}.next{padding:75px 0}.bottom{flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Homepage header reused: fixed, two-line brand, Dashboard View, automatic contrast */
+.topbar{position:fixed;inset:0 0 auto;z-index:34;display:flex;align-items:flex-start;justify-content:space-between;padding:28px;background:transparent;border:0;box-shadow:none;backdrop-filter:none;color:#fff;pointer-events:none;transition:background-color .3s ease}
+.topbar>*{pointer-events:auto}
+.topbar .logo{font-family:Arial,Helvetica,sans-serif;font-weight:900;line-height:.95;letter-spacing:-1px;font-size:23px;color:#fff;transition:color .3s ease}
+.topbar #dashboard{font-family:Arial,Helvetica,sans-serif;cursor:pointer;border:0;background:#fff;color:#151513;border-radius:7px;padding:12px 18px;font-size:13px;font-weight:bold;transition:color .3s ease,background-color .3s ease}
+.topbar.on-cream{background:#f9f7ed}
+.topbar.on-cream .logo{color:#151513}
+.topbar.on-cream #dashboard{background:#151513;color:#fff}
+.hero{padding-top:160px}
+@media(max-width:700px){.topbar{padding:16px;align-items:center}.topbar .logo{font-size:17px}.topbar #dashboard{padding:9px;font-size:11px}.hero{padding-top:112px}}
+@media(prefers-reduced-motion:reduce){.topbar,.topbar .logo,.topbar #dashboard{transition:none}}
+
+/* Universal navigation shared with the homepage */
+body{overflow-x:hidden}
+nav[aria-label="Main navigation"]{position:fixed;left:3%;top:50%;transform:translateY(-50%);display:grid;gap:10px;z-index:31}
+nav[aria-label="Main navigation"] a{width:56px;height:56px;border-radius:12px;display:grid;place-items:center;text-decoration:none;transition:transform .2s;outline-offset:3px}
+nav[aria-label="Main navigation"] a svg{display:block;width:100%;height:100%}
+nav[aria-label="Main navigation"] a:hover,nav[aria-label="Main navigation"] a:focus-visible{transform:scale(1.08);outline:2px solid #91867e}
+#nav-panel{position:fixed;inset:0 auto 0 0;width:51vw;background:#171614;color:#fff;z-index:30;transform:translateX(-101%);visibility:hidden;transition:transform .48s cubic-bezier(.22,1,.36,1),visibility .48s;padding:7vh 3vw 4vh max(125px,10.4vw);overflow:auto}
+body.panel-open #nav-panel{transform:none;visibility:visible}
+#nav-panel h2{font-size:14px;letter-spacing:0;text-transform:uppercase;color:#999;margin:0 0 12px}
+#nav-options{display:grid;gap:5px}
+#nav-options a,#nav-options button{display:block;text-align:left;background:none;border:0;color:#aaa;text-decoration:none;font-size:clamp(25px,3.65vw,65px);font-weight:900;letter-spacing:-.065em;line-height:1.08;padding:0;transition:color .2s;cursor:pointer}
+#nav-options a:hover,#nav-options button:hover,#nav-options a:focus-visible,#nav-options button:focus-visible{color:white}
+#nav-close{position:absolute;right:20px;top:25px;background:transparent;border:0;color:white;font-size:28px;cursor:pointer}
+#nav-outside{position:fixed;inset:0 0 0 51vw;z-index:29;background:transparent;display:none}
+body.panel-open #nav-outside{display:block}
+body.panel-open nav[aria-label="Main navigation"] a{background:#242321;border-radius:12px}
+body.panel-open nav[aria-label="Main navigation"] a svg{filter:grayscale(1)}
+body.panel-open nav[aria-label="Main navigation"] a[aria-expanded=true]{background:white}
+#allworks-cv-dialog{border:0;border-radius:20px;padding:0;width:min(900px,94vw);max-height:94vh;background:#f9f7ed;color:#171614;box-shadow:0 20px 80px #0005}
+#allworks-cv-dialog::backdrop{background:#0009;backdrop-filter:blur(8px)}
+#allworks-cv-dialog .cv-toolbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;background:#f9f7ed;z-index:1}
+#allworks-cv-dialog .cv-toolbar button,#allworks-cv-dialog .cv-toolbar a{border:0;border-radius:12px;background:#171614;color:white;padding:12px 16px;font:inherit;font-size:14px;text-decoration:none;cursor:pointer}
+#allworks-cv-dialog .cv-paper{display:block;width:100%;height:auto;padding:0 16px 16px}
+@media(max-width:700px){nav[aria-label="Main navigation"]{top:auto;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:5px;background:#f9f7ed;padding:6px;border-radius:14px}nav[aria-label="Main navigation"] a{width:39px;height:39px}#nav-panel{width:100%;padding:100px 24px 110px}#nav-outside{display:none!important}}
+@media(prefers-reduced-motion:reduce){#nav-panel{transition:none}}
+
+
+/* Reused portfolio navigation, project page sizing and panel contrast */
+#nav-panel{z-index:32;font-family:Arial,Helvetica,sans-serif}
+#nav-outside{z-index:31}
+nav[aria-label="Main navigation"]{z-index:33}
+body.panel-open .topbar .logo{color:#fff}
+body.panel-open .topbar #dashboard{background:#fff;color:#151513}
+#nav-panel h2{color:#999;font-weight:700}
+#nav-options a{line-height:1.08}
+
+
+/* Translucent, colour-blended navigation on the Connect SUSAN gradient hero */
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a svg rect {
+ fill:rgba(255,255,255,.13);
+ transition:fill .25s ease;
+}
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a svg path[fill]:not([fill="none"]) {
+ fill:rgba(255,255,255,.62);
+ transition:fill .25s ease;
+}
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a svg path[stroke] {
+ stroke:rgba(255,255,255,.62);
+ transition:stroke .25s ease;
+}
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:hover svg rect,
+body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"] a:focus-visible svg rect {
+ fill:rgba(255,255,255,.24);
+}
+@media(max-width:700px){
+ body.susan-hero-nav:not(.panel-open) nav[aria-label="Main navigation"]{background:rgba(255,255,255,.11);backdrop-filter:blur(10px)}
+}
+
+
+/* Connect SUSAN iconography: original product icon assets */
+.susan-icon-specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px;margin:28px 0 38px}
+.susan-icon-specs>div{background:#fff;border:1px solid #e8e1e5;border-radius:15px;padding:18px 15px;min-width:0}
+.susan-icon-specs span{display:block;color:#847780;text-transform:uppercase;letter-spacing:.1em;font-size:10px;font-weight:600;margin-bottom:10px}
+.susan-icon-specs strong{font-size:14px;line-height:1.4;color:#191618;font-weight:600}
+.susan-icon-family{margin-top:30px;padding:29px;background:linear-gradient(140deg,#fff 5%,#fbf5fa 100%);border:1px solid #eee3eb;border-radius:23px}
+.susan-icon-family-head>span{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:#a13080;font-weight:600}
+.susan-icon-family-head h4{font-size:clamp(20px,2.4vw,29px);letter-spacing:-.04em;margin:12px 0 10px;line-height:1.22}
+.susan-icon-family-head p{font-size:13px;line-height:1.9;color:#73666e;max-width:700px;margin:0 0 24px}
+.susan-stroke-examples{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.susan-stroke-unit,.susan-icon-item{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:13px;min-width:0;min-height:126px;padding:13px 9px;border-radius:15px;background:#fff;border:1px solid #ede8ec;font-size:11px;color:#57505a}
+.susan-stroke-unit svg{width:33px;height:33px;fill:none;stroke:#000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.susan-asset-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.susan-icon-art{display:block;width:96px;height:96px;max-width:100%;background-image:url('assets/connect-susan/iconography-assets.webp');background-repeat:no-repeat;background-size:500% 400%;background-position:calc(var(--ix) * 25%) calc(var(--iy) * 33.333333%)}
+@media(max-width:850px){.susan-icon-specs{grid-template-columns:repeat(2,1fr)}.susan-asset-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.susan-icon-family{padding:18px}.susan-stroke-examples,.susan-icon-specs{grid-template-columns:repeat(2,minmax(0,1fr))}.susan-asset-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Visual Showcase: carefully framed reference-inspired AI Chat + 1/2/2 collage */
+#showcase .susan-showcase{margin-top:50px}
+#showcase .susan-tile-label{font-size:12px;line-height:1.4;letter-spacing:.015em;font-weight:600;color:#2c67ac;margin:0 0 16px}
+#showcase .susan-chat-feature{background:#111114;color:#fff;border-radius:24px;padding:clamp(27px,4.2vw,56px) clamp(24px,4vw,53px) 0;overflow:hidden}
+#showcase .susan-chat-copy{max-width:970px}
+#showcase .susan-chat-copy .susan-tile-label{color:#b6add2}
+#showcase .susan-chat-copy h3{font-size:clamp(38px,5.6vw,78px);font-weight:700;line-height:1.09;letter-spacing:-.074em;margin:0 0 25px}
+#showcase .susan-chat-copy h3 span{color:#909096}
+#showcase .susan-chat-copy p:not(.susan-tile-label){color:#c5c2c8;font-size:clamp(13px,1.35vw,16px);max-width:755px;line-height:1.85;margin:0 0 42px}
+#showcase .susan-chat-shot{width:94%;margin:0 auto;overflow:hidden;border-radius:16px 16px 0 0;border:1px solid #353137;border-bottom:0;box-shadow:0 0 50px #0008;line-height:0}
+#showcase .susan-chat-shot img{display:block;width:100%;height:auto;border:0;border-radius:0;box-shadow:none}
+#showcase .susan-collage-intro{margin:clamp(76px,9vw,125px) 0 38px}
+#showcase .susan-collage-intro .susan-tile-label{color:#77737b}
+#showcase .susan-collage-intro h3{font-size:clamp(40px,6.2vw,84px);font-weight:700;letter-spacing:-.079em;line-height:1.08;margin:0}
+#showcase .susan-collage-intro h3 span{color:#78767b}
+#showcase .susan-collage{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#showcase .susan-collage article{min-width:0;background:#fff;border-radius:24px;overflow:hidden;display:flex;flex-direction:column}
+#showcase .susan-card-copy{padding:clamp(28px,3.5vw,48px) clamp(25px,3.5vw,48px) 0;position:relative;z-index:1}
+#showcase .susan-card-copy h4{font-size:clamp(25px,2.9vw,40px);line-height:1.16;letter-spacing:-.059em;margin:0 0 16px;font-weight:700;color:#202023}
+#showcase .susan-card-copy p:not(.susan-tile-label){color:#75747a;line-height:1.8;font-size:clamp(12px,1.1vw,14px);max-width:495px;margin:0}
+#showcase .susan-card-screen{position:relative;margin:50px 0 0 clamp(25px,3.5vw,48px);overflow:hidden;border-radius:13px 0 0 0;border:1px solid #d7d6da;border-bottom:0;border-right:0;box-shadow:-12px -8px 34px rgba(30,28,40,.10)}
+#showcase .susan-card-screen img{display:block;max-width:none;width:175%;height:auto;border:0;border-radius:0;box-shadow:none}
+#showcase .susan-collage-dashboard{grid-column:1/-1;min-height:480px;display:grid!important;grid-template-columns:39% 61%;align-items:end}
+#showcase .susan-collage-dashboard .susan-card-copy{align-self:center;padding:40px clamp(24px,4vw,56px)}
+#showcase .susan-collage-dashboard .susan-card-copy h4{font-size:clamp(30px,3.4vw,48px)}
+#showcase .susan-collage-dashboard .susan-card-screen{align-self:end;margin:48px 0 0 0;border-radius:14px 0 0 0;overflow:hidden}
+#showcase .susan-collage-dashboard .susan-card-screen img{width:135%;max-width:none}
+#showcase .susan-collage-small{min-height:540px}
+#showcase .susan-collage-small .susan-card-screen{margin-top:auto;padding-top:0}
+#showcase .susan-collage-small .susan-card-copy{padding-bottom:35px}
+#showcase .susan-detail-intro{margin:100px 0 28px;max-width:810px}
+#showcase .susan-detail-intro .susan-tile-label{color:#827c80}
+#showcase .susan-detail-intro h3{font-size:clamp(32px,4vw,52px);line-height:1.16;letter-spacing:-.06em;margin:0 0 16px}
+#showcase .susan-detail-intro p:not(.susan-tile-label){color:#777178;max-width:720px;font-size:14px}
+#showcase .susan-detail-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+#showcase .susan-detail-grid figure{margin:0;min-width:0}
+#showcase .susan-detail-image{background:#efeff1;padding:24px 0 0 24px;border-radius:20px;overflow:hidden;aspect-ratio:1.45}
+#showcase .susan-detail-image img{display:block;width:148%;height:auto;max-width:none;border-radius:10px 0 0 0;border:1px solid #d7d5dc;box-shadow:-10px -4px 24px rgba(28,20,30,.08)}
+#showcase .susan-detail-grid figcaption{padding:14px 3px 8px;font-size:13px;color:#6c676d;font-weight:500}
+@media(max-width:850px){
+ #showcase .susan-collage-dashboard{display:flex!important;flex-direction:column;align-items:stretch}
+ #showcase .susan-collage-dashboard .susan-card-copy{align-self:stretch}
+ #showcase .susan-collage-dashboard .susan-card-screen{margin-left:25px}
+ #showcase .susan-collage-dashboard .susan-card-screen img{width:135%}
+ #showcase .susan-collage-small{min-height:450px}
+}
+@media(max-width:620px){
+ #showcase .susan-collage,#showcase .susan-detail-grid{grid-template-columns:1fr}
+ #showcase .susan-chat-feature{border-radius:18px}
+ #showcase .susan-chat-shot{width:100%}
+ #showcase .susan-collage-small{min-height:430px}
+ #showcase .susan-card-screen{margin-left:24px}
+ #showcase .susan-collage-dashboard .susan-card-copy{padding:28px 24px}
+ #showcase .susan-detail-intro{margin-top:65px}
+}
+
+/* Compact 3×3 Connect SUSAN design-system visual board */
+#process .susan-mini-ds{background:#eae9e8;border-radius:26px;padding:clamp(22px,4.2vw,53px);margin-top:52px;font-family:inherit;color:#1d1d24}
+#process .susan-mini-head{text-align:center;margin-bottom:31px}
+#process .susan-mini-head>span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#77717a;font-weight:600}
+#process .susan-mini-head p{font-size:clamp(16px,2vw,23px);font-weight:600;margin:8px 0 0;letter-spacing:-.04em}
+#process .susan-mini-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(11px,1.5vw,19px)}
+#process .susan-mini-tile{position:relative;min-width:0;aspect-ratio:1.22;padding:clamp(14px,1.9vw,23px);border-radius:clamp(16px,2vw,24px);background:rgba(255,255,255,.94);border:2px solid rgba(255,255,255,.9);box-shadow:0 14px 29px rgba(25,19,30,.075),inset 0 1px 0 #fff;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;font-family:inherit;transform:rotate(var(--tilt,0deg));transition:transform .25s ease}
+#process .susan-mini-tile:nth-child(3n+1){--tilt:-1deg}
+#process .susan-mini-tile:nth-child(3n+2){--tilt:.6deg}
+#process .susan-mini-tile:nth-child(3n){--tilt:1deg}
+#process .susan-mini-tag{font-size:clamp(9px,.95vw,12px);font-weight:600;color:#6d6771;letter-spacing:.012em}
+#process .susan-mini-foot{font-size:clamp(9px,.9vw,12px);color:#746d76;line-height:1.4}
+#process .susan-mini-bars{display:grid;gap:8px;width:85%;margin:auto}
+#process .susan-mini-bars i{display:block;height:16px;border-radius:7px;box-shadow:0 5px 11px #0001}
+#process .susan-mini-hex{font-size:clamp(8px,.85vw,10px);color:#77717a}
+#process .susan-mini-grad-chip{width:85%;height:45%;border-radius:14px;background:linear-gradient(110deg,#E02E84,#B42B91 45%,#440C94);margin:auto;box-shadow:0 11px 24px #440c9438}
+#process .susan-mini-chipline{display:flex;justify-content:space-between;gap:5px;color:#89828b;font-size:clamp(8px,.75vw,10px)}
+#process .susan-mini-neutral-chips{display:flex;justify-content:center;gap:8px;margin:auto;width:100%}
+#process .susan-mini-neutral-chips i{display:block;width:23%;aspect-ratio:1;border-radius:12px;border:1px solid #dad7dd;box-shadow:0 6px 13px #0001}
+#process .susan-mini-type-hero{font-weight:600;font-size:clamp(56px,8vw,113px);line-height:1;letter-spacing:-.11em;white-space:nowrap;text-align:center}
+#process .susan-mini-type-hero span{color:#b42b91}
+#process .susan-mini-weights>div{display:grid;gap:clamp(5px,.7vw,10px);margin:auto 0}
+#process .susan-mini-weights>div>span{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:clamp(15px,1.75vw,26px);line-height:1.1;letter-spacing:-.055em}
+#process .susan-mini-weights small{font-size:11px;color:#8b858b;font-weight:400;letter-spacing:0}
+#process .susan-mini-scale>div{display:grid;gap:8px;margin:auto 0}
+#process .susan-mini-scale strong{font-size:clamp(24px,3vw,43px);line-height:1;letter-spacing:-.06em}
+#process .susan-mini-scale b{font-size:clamp(16px,1.65vw,23px);font-weight:500}
+#process .susan-mini-scale span:not(.susan-mini-tag){font-size:clamp(11px,1vw,14px);font-weight:400;color:#817c80}
+#process .susan-mini-line-icons{display:flex;justify-content:space-around;align-items:center;gap:8px;margin:auto 0}
+#process .susan-mini-line-icons svg{width:clamp(27px,3.8vw,51px);height:clamp(27px,3.8vw,51px);fill:none;stroke:#000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+#process .susan-mini-sprite-row{display:flex;align-items:center;justify-content:space-around;gap:3px;margin:auto 0;min-width:0}
+#process .susan-mini-sprite-row .susan-icon-art{width:clamp(45px,6.7vw,92px);height:clamp(45px,6.7vw,92px);flex:none;background-image:url('assets/connect-susan/iconography-assets.webp');background-repeat:no-repeat;background-size:500% 400%;background-position:calc(var(--ix) * 25%) calc(var(--iy) * 33.333333%)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#process .susan-mini-tile:hover{transform:translateY(-3px) rotate(0deg)}}
+@media(max-width:730px){#process .susan-mini-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#process .susan-mini-tile{aspect-ratio:1.15}#process .susan-mini-type-hero{font-size:clamp(60px,13vw,95px)}#process .susan-mini-sprite-row .susan-icon-art{width:clamp(46px,10vw,78px);height:clamp(46px,10vw,78px)}}
+@media(max-width:430px){#process .susan-mini-ds{padding:15px;border-radius:19px}#process .susan-mini-grid{gap:10px}#process .susan-mini-tile{padding:12px;aspect-ratio:1.02;border-radius:15px}#process .susan-mini-type-hero{font-size:53px}#process .susan-mini-weights>div>span{font-size:16px}#process .susan-mini-sprite-row .susan-icon-art{width:41px;height:41px}#process .susan-mini-tag{font-size:9px}}
+
+/* Original, user-supplied Connect SUSAN black line icons in compact design board */
+#process .susan-mini-line-icons.susan-line-uploaded{gap:clamp(3px,.7vw,9px);justify-content:space-between}
+#process .susan-mini-line-icons.susan-line-uploaded img{display:block;min-width:0;width:19%;height:auto;aspect-ratio:1;object-fit:contain;box-shadow:none;border:0;filter:none}
+@media(max-width:430px){#process .susan-mini-line-icons.susan-line-uploaded{gap:1px}#process .susan-mini-line-icons.susan-line-uploaded img{width:19%}}
+
+/* Focused product UI details — six staggered reference-inspired component tiles */
+#showcase .susan-detail-intro{max-width:880px;margin:clamp(88px,10vw,140px) 0 34px}
+#showcase .susan-detail-intro h3{font-size:clamp(32px,4.7vw,64px);line-height:1.08;letter-spacing:-.07em}
+#showcase .susan-detail-intro p:not(.susan-tile-label){font-size:15px;line-height:1.7}
+#showcase .susan-component-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}
+#showcase .susan-component-card{background:#fff;border:1px solid #ebe9ea;border-radius:23px;box-shadow:0 2px 3px rgba(24,18,27,.025);overflow:hidden;min-width:0;display:flex;flex-direction:column;min-height:360px}
+#showcase .susan-component-copy{padding:clamp(23px,2.9vw,40px) clamp(23px,2.9vw,39px) 18px}
+#showcase .susan-component-copy>span{display:block;color:#88818a;font-size:11px;letter-spacing:.12em;line-height:1.4;font-weight:600;margin-bottom:9px}
+#showcase .susan-component-copy h4{font-size:clamp(22px,2.25vw,32px);letter-spacing:-.058em;line-height:1.18;font-weight:600;margin:0 0 13px;max-width:390px}
+#showcase .susan-component-copy p{font-size:13px;line-height:1.75;color:#777179;max-width:400px;margin:0}
+#showcase .susan-component-visual{position:relative;overflow:hidden;flex:1;min-height:195px;margin:12px 0 0 22px;border-radius:17px 0 0 0;background:#f8f7fa}
+#showcase .susan-component-visual img{display:block;position:absolute;max-width:none;width:185%;height:auto;border:1px solid #e1dce5;border-radius:11px 0 0 0;box-shadow:0 8px 25px rgba(49,31,66,.1)}
+#showcase .susan-component-prompt{min-height:355px}
+#showcase .susan-component-prompt .susan-component-visual{background:linear-gradient(145deg,#fff3fa,#f5edfc);margin:12px 22px 0;border-radius:18px 18px 0 0}
+#showcase .susan-component-prompt img{width:195%;left:-64%;top:-69%;border-radius:12px}
+#showcase .susan-component-agents{min-height:425px}
+#showcase .susan-component-agents img{width:182%;left:-68%;top:-9%}
+#showcase .susan-component-status{min-height:430px}
+#showcase .susan-component-status img{width:171%;left:-43%;top:-11%}
+#showcase .susan-component-files{min-height:340px}
+#showcase .susan-component-files img{width:157%;left:-27%;top:-4%}
+#showcase .susan-component-knowledge{min-height:345px}
+#showcase .susan-component-knowledge img{width:175%;left:-63%;top:-6%}
+#showcase .susan-component-selection{min-height:410px}
+#showcase .susan-component-selection img{width:158%;left:-36%;top:-4%}
+@media(min-width:801px){
+ #showcase .susan-component-agents{grid-column:2;grid-row:1 / span 2}
+ #showcase .susan-component-status{grid-column:1;grid-row:2 / span 2}
+ #showcase .susan-component-files{grid-column:2;grid-row:3}
+ #showcase .susan-component-knowledge{grid-column:1;grid-row:4}
+ #showcase .susan-component-selection{grid-column:2;grid-row:4}
+}
+@media(max-width:800px){#showcase .susan-component-grid{gap:14px}#showcase .susan-component-visual img{width:200%}}
+@media(max-width:620px){#showcase .susan-component-grid{grid-template-columns:1fr}#showcase .susan-component-card{min-height:345px}#showcase .susan-component-copy{padding:24px 23px 12px}#showcase .susan-component-visual{min-height:185px}#showcase .susan-component-files{min-height:315px}}
+
+
+/* Preserve the full newly uploaded artwork within the first two UI-detail cards */
+#showcase .susan-component-prompt .susan-component-visual,
+#showcase .susan-component-agents .susan-component-visual{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#fff;border-radius:16px;margin:14px 18px 0;min-height:210px}
+#showcase .susan-component-prompt .susan-component-visual{background:#fff7fd;min-height:205px}
+#showcase .susan-component-agents .susan-component-visual{background:#fff;min-height:270px}
+#showcase .susan-component-prompt .susan-component-visual img,
+#showcase .susan-component-agents .susan-component-visual img{position:static;display:block;width:100%;height:100%;max-width:100%;max-height:330px;object-fit:contain;object-position:center;border:0;border-radius:0;box-shadow:none}
+#showcase .susan-component-prompt .susan-component-visual img{max-height:230px}
+@media(max-width:620px){#showcase .susan-component-prompt .susan-component-visual,#showcase .susan-component-agents .susan-component-visual{margin:10px 14px 0}}
+
+/* Global portfolio typography parity — source of truth: index.html (Arial/Helvetica) */
+:root{--portfolio-font:Arial,Helvetica,sans-serif}
+body{font-family:var(--portfolio-font)}
+button,input,textarea,select{font-family:inherit}
+.hero h1{font-family:var(--portfolio-font);font-weight:900;letter-spacing:-.065em;line-height:1.03}
+.section h2{font-family:var(--portfolio-font);font-weight:900;letter-spacing:-.06em;line-height:1.04}
+#showcase .susan-chat-copy h3,
+#showcase .susan-collage-intro h3,
+#showcase .susan-detail-intro h3{font-family:var(--portfolio-font);font-weight:900;letter-spacing:-.06em;line-height:1.06}
+#showcase .susan-card-copy h4,
+#showcase .susan-component-copy h4,
+#process .sequence-item b,
+#research .feature h3{font-family:var(--portfolio-font);font-weight:800;letter-spacing:-.045em}
+.section .lead,.hero-lede,#showcase .susan-card-copy p,
+#showcase .susan-component-copy p,
+#showcase .susan-chat-copy p:not(.susan-tile-label){font-family:var(--portfolio-font);font-weight:400;letter-spacing:-.025em}
+.section-kicker,.eyebrow,#showcase .susan-tile-label,#showcase .susan-component-copy>span{font-family:var(--portfolio-font);font-weight:800}
+#process .susan-mini-head p{font-family:var(--portfolio-font);font-weight:800}
+#process .susan-mini-tag{font-family:var(--portfolio-font);font-weight:700}
+/* This is a specimen of the product design's Poppins, not the portfolio's site font. */
+#process .susan-mini-type-hero,
+#process .susan-mini-weights>div>span,
+#process .susan-mini-scale>div{font-family:Poppins,Arial,Helvetica,sans-serif}
+#process .susan-mini-type-hero{font-weight:600}
+@media(max-width:700px){.hero h1{line-height:1.02}}
+
+
+/* Five-card editorial mosaic; preserves all six existing content blocks, artwork and transitions */
+#showcase .susan-component-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto;gap:13px;align-items:stretch}
+#showcase .susan-component-grid>.susan-component-card{grid-column:auto;grid-row:auto;min-height:0;height:auto;border-radius:12px}
+#showcase .susan-component-grid>.susan-component-prompt{grid-column:1/-1;grid-row:1;min-height:310px;display:grid;grid-template-columns:44% 56%;align-items:center}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-copy{padding:38px clamp(22px,4vw,55px)}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{height:100%;min-height:310px;margin:0 12px 0 0;align-self:stretch}
+#showcase .susan-component-grid>.susan-component-agents{grid-column:1;grid-row:2;min-height:370px}
+#showcase .susan-component-grid>.susan-component-status{grid-column:2;grid-row:2 / span 2;min-height:760px}
+#showcase .susan-component-grid>.susan-component-files{grid-column:1;grid-row:3;min-height:370px}
+#showcase .susan-component-grid>.susan-component-combined{grid-column:1/-1;grid-row:4;display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:380px}
+#showcase .susan-component-combined-half{min-width:0;display:flex;flex-direction:column;overflow:hidden}
+#showcase .susan-component-combined-half+.susan-component-combined-half{border-left:1px solid #ebe9ea}
+#showcase .susan-component-combined-half .susan-component-visual{min-height:190px;margin-top:auto}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual img{max-height:none;height:100%;object-fit:contain}
+@media(max-width:800px){#showcase .susan-component-grid>.susan-component-prompt{grid-template-columns:1fr;min-height:0}#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{min-height:210px;height:240px;margin:0 15px 0}}
+@media(max-width:620px){
+#showcase .susan-component-grid{grid-template-columns:1fr;grid-template-rows:auto}
+#showcase .susan-component-grid>.susan-component-card{grid-column:1!important;grid-row:auto!important;min-height:320px}
+#showcase .susan-component-grid>.susan-component-status{min-height:390px}
+#showcase .susan-component-grid>.susan-component-combined{display:flex;flex-direction:column}
+#showcase .susan-component-combined-half+.susan-component-combined-half{border-left:0;border-top:1px solid #ebe9ea}
+#showcase .susan-component-combined-half{min-height:340px}
+}
+
+/* Original conversational input visual: reference placement only; card typography and all other cards are untouched. */
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{
+  position:relative;display:block;align-self:stretch;height:100%;min-height:310px;
+  margin:0;border-radius:0;background:#fff;overflow:hidden;
+}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual img{
+  display:block;position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;
+  object-fit:cover;object-position:center center;border:0;border-radius:0;box-shadow:none;
+}
+@media(max-width:800px){
+  #showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{
+    width:100%;height:250px;min-height:250px;margin:0;align-self:stretch;
+  }
+}
+
+/* Reference-matched microphone: size from panel width, not panel height, with centered vertical crop. */
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{
+  position:relative;width:100%;height:100%;min-height:310px;margin:0;
+  overflow:hidden;background:#fff;
+}
+#showcase .susan-component-grid>.susan-component-prompt .susan-component-visual img{
+  position:absolute;left:auto;right:-10%;top:50%;bottom:auto;
+  transform:translateY(-50%);width:100%;height:auto;
+  max-width:none;max-height:none;display:block;
+  object-fit:initial;object-position:center;background:transparent;
+  mix-blend-mode:normal;-webkit-mask-image:none;mask-image:none;
+}
+@media(max-width:800px){
+  #showcase .susan-component-grid>.susan-component-prompt .susan-component-visual{
+    width:100%;height:250px;min-height:250px;margin:0;
+  }
+}
+
+/* Status & Feedback: show the uploaded original analytics visual as in the supplied reference. */
+#showcase .susan-component-grid>.susan-component-status .susan-component-visual{
+  position:relative;overflow:hidden;background:#fff;
+  margin:0;min-height:380px;border-radius:0;flex:1;
+}
+#showcase .susan-component-grid>.susan-component-status .susan-component-visual img{
+  position:absolute;left:50%;top:auto;bottom:-3%;transform:translateX(-50%);
+  width:108%;height:108%;max-width:none;max-height:none;
+  object-fit:contain;object-position:center bottom;
+  border:0;border-radius:0;box-shadow:none;
+}
+@media(max-width:620px){
+ #showcase .susan-component-grid>.susan-component-status .susan-component-visual{min-height:285px}
+ #showcase .susan-component-grid>.susan-component-status .susan-component-visual img{width:100%;height:100%;bottom:0}
+}
+
+/* File Interactions only: retain original artwork, its three controls and transparent shadow. */
+#showcase .susan-component-grid>.susan-component-files .susan-component-visual{
+  display:flex;align-items:flex-end;justify-content:center;
+  min-height:190px;overflow:hidden;background:#fff;
+  margin:0;border-radius:0;
+}
+#showcase .susan-component-grid>.susan-component-files .susan-component-visual img{
+  display:block;position:static;left:auto;top:auto;transform:none;
+  width:100%;height:auto;max-width:100%;max-height:none;
+  object-fit:contain;object-position:center bottom;
+  border:0;border-radius:0;box-shadow:none;
+}
+
+/* File Interactions: align the original Knowledge Base artwork with the card's text inset. */
+#showcase .susan-component-grid > .susan-component-files .susan-component-visual {
+  width:100%;
+  min-width:0;
+  align-items:center;
+  justify-content:center;
+  margin:0;
+  padding:0;
+  overflow:hidden;
+}
+#showcase .susan-component-grid > .susan-component-files .susan-component-visual img {
+  position:static;
+  display:block;
+  flex:none;
+  width:86%;
+  max-width:86%;
+  height:auto;
+  margin:0 auto;
+  transform:none;
+  object-fit:contain;
+  object-position:center;
+}
+@media (max-width:620px){
+  #showcase .susan-component-grid > .susan-component-files .susan-component-visual img {
+    width:91%;
+    max-width:91%;
+  }
+}
+
+/* Four-card layout: remove Status & Feedback and place File Interactions in its position. */
+@media(min-width:621px){
+  #showcase .susan-component-grid{grid-template-rows:auto auto auto}
+  #showcase .susan-component-grid>.susan-component-agents{grid-column:1;grid-row:2;min-height:400px}
+  #showcase .susan-component-grid>.susan-component-files{grid-column:2;grid-row:2;min-height:400px}
+  #showcase .susan-component-grid>.susan-component-combined{grid-column:1/-1;grid-row:3}
+}
+@media(max-width:620px){
+  #showcase .susan-component-grid>.susan-component-files{grid-column:1;grid-row:auto;min-height:320px}
+  #showcase .susan-component-grid>.susan-component-combined{grid-column:1;grid-row:auto}
+}
+
+/* Editorial illustration card: one heading, copy on the left, original concept on right */
+#showcase .susan-component-grid>.susan-component-illustration{display:grid;grid-template-columns:44% 56%;align-items:center;min-height:390px;overflow:hidden}
+#showcase .susan-component-grid>.susan-component-illustration .susan-component-copy{padding:clamp(28px,4vw,58px);max-width:480px}
+#showcase .susan-component-grid>.susan-component-illustration .susan-component-copy h4{max-width:390px;font-size:clamp(22px,2.25vw,32px);line-height:1.18}
+#showcase .susan-component-grid>.susan-component-illustration .susan-component-copy p{max-width:400px;font-size:13px;line-height:1.75}
+#showcase .susan-component-illustration .susan-empty-illustration{display:flex;align-items:center;justify-content:center;align-self:stretch;min-height:350px;padding:14px 20px 14px 0;background:white}
+#showcase .susan-component-illustration .susan-empty-illustration svg{display:block;width:100%;height:auto;max-height:370px}
+@media(max-width:620px){#showcase .susan-component-grid>.susan-component-illustration{display:flex;flex-direction:column;min-height:0}#showcase .susan-component-illustration .susan-empty-illustration{width:100%;min-height:220px;padding:0 18px 16px}#showcase .susan-component-illustration .susan-empty-illustration svg{max-height:280px}}
+
+/* Display the exact user-provided Illustrator SVG, without redraw or cropping. */
+#showcase .susan-component-illustration .susan-empty-illustration img{
+  position:static;display:block;flex:none;width:75%;max-width:75%;height:auto;
+  max-height:290px;object-fit:contain;object-position:center;
+  border:0;border-radius:0;box-shadow:none;background:transparent;transform:none;
+}
+@media(max-width:620px){
+  #showcase .susan-component-illustration .susan-empty-illustration img{width:78%;max-width:78%;max-height:230px}
+}
+
+/* File Interactions: use the uploaded original EMO MIND asset without redraw or cropping. */
+#showcase .susan-component-grid>.susan-component-files .susan-component-visual{
+  display:flex;align-items:center;justify-content:center;
+  min-height:180px;overflow:hidden;padding:18px 20px 30px;background:#fff;
+}
+#showcase .susan-component-grid>.susan-component-files .susan-component-visual img{
+  display:block;position:static;flex:none;left:auto;top:auto;bottom:auto;
+  transform:none;width:min(64%,220px);max-width:220px;height:auto;max-height:220px;
+  margin:0 auto;object-fit:contain;object-position:center;
+  border:0;border-radius:0;box-shadow:none;background:transparent;
+}
+@media(max-width:620px){
+  #showcase .susan-component-grid>.susan-component-files .susan-component-visual img{
+    width:min(60%,180px);max-width:180px;max-height:180px;
+  }
+}
+
+/* Preserve the uploaded artwork in the three workspace cards.
+   Uncropped 2x lossless screenshot assets; subtle shadow directly behind screens only. */
+#showcase .susan-collage .susan-card-screen{
+  position:relative;
+  overflow:hidden;
+  margin:22px clamp(17px,2.6vw,34px) 26px;
+  width:auto;
+  max-width:calc(100% - 34px);
+  align-self:stretch;
+  background:#fff;
+  border:1px solid rgba(32,28,36,.09);
+  border-radius:11px;
+  box-shadow:0 6px 18px rgba(29,24,35,.075);
+  padding:0;
+  min-height:0;
+}
+#showcase .susan-collage .susan-card-screen img{
+  display:block;
+  position:static;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  max-height:none!important;
+  min-height:0;
+  object-fit:contain!important;
+  object-position:center!important;
+  transform:none!important;
+  box-shadow:none!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent;
+}
+#showcase .susan-collage-dashboard .susan-card-screen{
+  width:auto;
+  height:auto;
+  margin:24px 24px 24px 0;
+  align-self:center;
+}
+#showcase .susan-collage-small .susan-card-screen{
+  margin:14px 19px 22px;
+  align-self:stretch;
+}
+@media(max-width:800px){
+  #showcase .susan-collage-dashboard .susan-card-screen{margin:14px 18px 20px;max-width:calc(100% - 36px)}
+}
+@media(max-width:620px){
+  #showcase .susan-collage .susan-card-screen{margin:14px 14px 20px;max-width:calc(100% - 28px)}
+}
+
+/* Shared screenshot hover motion — Replicator & Connect SUSAN only.
+   Keeps card geometry stable, never changes copy, and respects touch/reduced-motion. */
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  #showcase .susan-chat-shot img,
+  #showcase .susan-collage .susan-card-screen img{
+    transition:transform 460ms cubic-bezier(.22,1,.36,1),filter 460ms cubic-bezier(.22,1,.36,1)!important;
+    transform:translate3d(0,0,0) scale(1)!important;
+    transform-origin:center center;
+    will-change:auto;
+    backface-visibility:hidden;
+  }
+  #showcase .susan-chat-shot,
+  #showcase .susan-collage .susan-card-screen{
+    transition:box-shadow 460ms cubic-bezier(.22,1,.36,1)!important;
+  }
+  #showcase .susan-chat-shot:hover img,
+  #showcase .susan-collage .susan-card-screen:hover img{
+    transform:translate3d(0,-5px,0) scale(1.035)!important;
+    filter:brightness(1.015);
+    will-change:transform;
+  }
+  #showcase .susan-chat-shot:hover,
+  #showcase .susan-collage .susan-card-screen:hover{
+    box-shadow:0 12px 28px rgba(20,18,25,.12)!important;
+  }
+}
+@media (prefers-reduced-motion:reduce){
+  #showcase .susan-chat-shot img,
+  #showcase .susan-collage .susan-card-screen img{transition:none!important;transform:none!important;filter:none!important}
+}
+
+/* Case-study prototype: same editorial system, honest placeholders, approved section hierarchy. */
+#hero{background:linear-gradient(112deg,#151b21,#334550 57%,#637786)}
+#showcase .susan-chat-feature{background:#1a242c}
+#showcase .susan-chat-shot{background:#edf0f0;border-color:rgba(255,255,255,.16);max-height:490px}
+#showcase .susan-chat-shot img{width:100%;height:100%;max-height:485px;object-fit:contain}
+.prototype-back{position:relative;z-index:8;display:inline-flex;align-items:center;gap:10px;margin:23px 0 6px;padding:11px 15px;border:1px solid #d8d7d0;border-radius:999px;color:#2d2d2b;text-decoration:none;font-size:12px;font-weight:700;background:#fff;transition:background .2s ease,border-color .2s ease}
+.prototype-back:hover{background:#eeece5;border-color:#aca89e}
+.prototype-status{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#6e777b;font-weight:700}
+.prototype-placeholder{display:flex;align-items:center;justify-content:center;min-height:230px;padding:38px;text-align:center;background:linear-gradient(135deg,#f5f6f6,#e9ecef);border:1px dashed #cbd1d4;border-radius:12px;color:#6a747b;font-size:14px;line-height:1.7}
+#showcase .prototype-visual{min-height:260px;flex:1;margin:0;padding:18px;display:flex;align-items:center;justify-content:center;background:#fff}
+#showcase .prototype-visual img{width:100%;height:auto;max-height:290px;object-fit:contain;box-shadow:none}
+#showcase .susan-component-grid>.susan-component-card{min-width:0}
+#showcase .susan-component-grid>.susan-component-card .susan-component-copy{padding:clamp(23px,3vw,36px)}
+#showcase .prototype-featured{grid-column:1/-1;display:grid;grid-template-columns:44% 56%;min-height:300px}
+#showcase .prototype-featured .prototype-visual{min-height:300px}
+#showcase .prototype-half{min-height:325px;display:flex;flex-direction:column}
+#showcase .prototype-full{grid-column:1/-1;min-height:300px;display:grid;grid-template-columns:44% 56%}
+#showcase .prototype-half .prototype-visual{min-height:180px}
+@media(max-width:650px){
+ #showcase .prototype-featured,#showcase .prototype-full{grid-template-columns:1fr}
+ #showcase .prototype-featured .prototype-visual,#showcase .prototype-full .prototype-visual{min-height:200px}
+}
+</style>
+</head>
+<body>
+<header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
+<nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M46 42.3333V33.3559C46 32.6325 45.8528 31.9167 45.5675 31.252C45.2821 30.5872 44.8645 29.9875 44.34 29.4893L35.8373 21.4133C35.3417 20.9424 34.6843 20.6799 34.0007 20.6799C33.3171 20.6799 32.6596 20.9424 32.164 21.4133L23.66 29.4893C23.1355 29.9875 22.7179 30.5872 22.4325 31.252C22.1472 31.9167 22 32.6325 22 33.3559V42.3333C22 43.0405 22.281 43.7188 22.781 44.2189C23.2811 44.719 23.9594 44.9999 24.6667 44.9999H43.3333C44.0406 44.9999 44.7189 44.719 45.219 44.2189C45.719 43.7188 46 43.0405 46 42.3333Z" fill="#8E827C" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
+<path d="M30 37C30 36.2044 30.281 35.4413 30.781 34.8787C31.2811 34.3161 31.9594 34 32.6667 34H35.3333C36.0406 34 36.7189 34.3161 37.219 34.8787C37.719 35.4413 38 36.2044 38 37V46H30V37Z" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a><a href="all-works.html" aria-label="Works" title="Works"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M34 19.6667C26.636 19.6667 20.6667 25.6361 20.6667 33.0001C20.6667 40.3641 26.636 46.3334 34 46.3334C41.364 46.3334 47.3334 40.3641 47.3334 33.0001C47.3334 25.6361 41.364 19.6667 34 19.6667Z" fill="#8E827C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
+<path d="M28 48V36.8696L34 26L40 36.8696V48" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M28.6666 35.6667C28.6666 35.6667 30.1693 37.0001 31.3333 37.0001C32.4973 37.0001 34 35.6667 34 35.6667C34 35.6667 35.5026 37.0001 36.6666 37.0001C37.8306 37.0001 39.3333 35.6667 39.3333 35.6667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a><a href="#" data-pending="Domains" aria-label="Domains" title="Domains"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M27.1553 29.98C27.2367 30.76 27.7353 31.4073 28.4467 31.7347C29.9247 32.414 32.52 33.5 34 33.5C35.48 33.5 38.0753 32.4133 39.5533 31.7347C40.2647 31.408 40.7633 30.7593 40.8447 29.98C40.924 29.2153 41 28.072 41 26.5C41 24.928 40.924 23.7847 40.8447 23.02C40.7633 22.24 40.2647 21.5927 39.5527 21.2653C38.0753 20.586 35.4807 19.5 34 19.5C32.52 19.5 29.9247 20.5867 28.4467 21.2653C27.7353 21.592 27.2367 22.2407 27.1553 23.02C27.076 23.7847 27 24.928 27 26.5C27 28.072 27.076 29.2153 27.1553 29.98Z" fill="#8E827C"/>
+<path d="M27 22.3C27 22.3 32.5867 25.1 34 25.1C35.4133 25.1 41 22.3 41 22.3" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M34 25.1001V33.5001" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M20.1553 42.1467C20.2367 42.9267 20.7353 43.5741 21.4473 43.9014C22.9247 44.5807 25.52 45.6667 27 45.6667C28.48 45.6667 31.0753 44.5801 32.5533 43.9014C33.2647 43.5747 33.7633 42.9261 33.8447 42.1467C33.924 41.3821 34 40.2387 34 38.6667C34 37.0947 33.924 35.9514 33.8447 35.1867C33.7633 34.4067 33.2647 33.7594 32.5533 33.4321C31.0753 32.7527 28.48 31.6667 27 31.6667C25.52 31.6667 22.9247 32.7534 21.4467 33.4321C20.7353 33.7587 20.2367 34.4074 20.1553 35.1867C20.076 35.9514 20 37.0947 20 38.6667C20 40.2387 20.076 41.3821 20.1553 42.1467Z" fill="#8E827C"/>
+<path d="M20 34.4666C20 34.4666 25.5867 37.2666 27 37.2666C28.4133 37.2666 34 34.4666 34 34.4666" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M27 37.2666V45.6666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M34.1553 42.1467C34.2367 42.9267 34.7353 43.5741 35.4467 43.9014C36.9253 44.5807 39.52 45.6667 41 45.6667C42.48 45.6667 45.0753 44.5801 46.5533 43.9014C47.2647 43.5747 47.7633 42.9261 47.8447 42.1467C47.924 41.3821 48 40.2387 48 38.6667C48 37.0947 47.924 35.9514 47.8447 35.1867C47.7633 34.4067 47.2647 33.7594 46.5527 33.4321C45.0753 32.7527 42.4813 31.6667 41 31.6667C39.52 31.6667 36.9247 32.7534 35.4467 33.4321C34.7353 33.7587 34.2367 34.4074 34.1553 35.1867C34.076 35.9514 34 37.0947 34 38.6667C34 40.2387 34.076 41.3821 34.1553 42.1467Z" fill="#8E827C"/>
+<path d="M34 34.4666C34 34.4666 39.5867 37.2666 41 37.2666C42.4133 37.2666 48 34.4666 48 34.4666" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M41 37.2666V45.6666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a><a href="#creative" aria-label="Services" title="Services"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M33.1704 18.2328C33.5667 17.6439 34.4333 17.6439 34.8296 18.2328L37.732 22.5456C37.9564 22.8792 38.3589 23.0459 38.7535 22.9687L43.8553 21.9714C44.552 21.8352 45.1648 22.448 45.0286 23.1447L44.0313 28.2465C43.9541 28.6411 44.1208 29.0436 44.4544 29.268L48.7672 32.1704C49.3561 32.5667 49.3561 33.4333 48.7672 33.8296L44.4544 36.732C44.1208 36.9564 43.9541 37.3589 44.0313 37.7535L45.0286 42.8553C45.1648 43.552 44.552 44.1648 43.8553 44.0286L38.7535 43.0313C38.3589 42.9541 37.9564 43.1208 37.732 43.4544L34.8296 47.7672C34.4333 48.3561 33.5667 48.3561 33.1704 47.7672L30.268 43.4544C30.0436 43.1208 29.6411 42.9541 29.2465 43.0313L24.1447 44.0286C23.448 44.1648 22.8352 43.552 22.9714 42.8553L23.9687 37.7535C24.0459 37.3589 23.8792 36.9564 23.5456 36.732L19.2328 33.8296C18.6439 33.4333 18.6439 32.5667 19.2328 32.1704L23.5456 29.268C23.8792 29.0436 24.0459 28.6411 23.9687 28.2465L22.9714 23.1447C22.8352 22.448 23.448 21.8352 24.1447 21.9714L29.2465 22.9687C29.6411 23.0459 30.0436 22.8792 30.268 22.5456L33.1704 18.2328Z" fill="#8E827C"/>
+<path d="M39.6367 31C39.3033 33.662 36.97 35.6667 34.3033 35.6667C31.6367 35.6667 29.3033 33.6667 29 31" stroke-width="2.66667" stroke-miterlimit="10" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a><a href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" aria-label="LinkedIn" title="LinkedIn"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M44.0617 43.0612H39.8246V36.4298C39.8246 34.8492 39.7972 32.8149 37.6229 32.8149C35.4172 32.8149 35.0806 34.5378 35.0806 36.3172V43.0612H30.848V29.4258H34.9097V31.2904H34.9686C35.5343 30.2178 36.9166 29.0875 38.9777 29.0875C43.2692 29.0875 44.0617 31.9104 44.0617 35.5829V43.0612ZM26.0703 27.5629C25.7474 27.5632 25.4277 27.4997 25.1293 27.3763C24.831 27.2529 24.5599 27.0719 24.3315 26.8437C24.1032 26.6154 23.922 26.3444 23.7985 26.0461C23.6749 25.7478 23.6114 25.4281 23.6114 25.1052C23.6114 24.4535 23.8703 23.8286 24.3311 23.3678C24.7919 22.9069 25.4169 22.6481 26.0686 22.6481C26.7203 22.6481 27.3452 22.9069 27.806 23.3678C28.2668 23.8286 28.5257 24.4535 28.5257 25.1052C28.5259 25.7567 28.2673 26.3816 27.8069 26.8424C27.3464 27.3033 26.7218 27.5625 26.0703 27.5629ZM23.948 43.0612H28.1897V29.4258H23.9486L23.948 43.0612ZM46.1714 18.7144H21.8217C20.6589 18.7144 19.7143 19.6366 19.7143 20.7749V45.2246C19.7143 46.3629 20.6589 47.2864 21.8217 47.2864H46.1714C47.3372 47.2864 48.2852 46.3629 48.2852 45.2246V20.7749C48.2857 19.6366 47.3366 18.7144 46.1714 18.7144Z" fill-rule="evenodd" clip-rule="evenodd" fill="#8E827C"/>
+</svg></a><a href="#" data-pending="Resume" aria-label="Resume" title="Resume"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M21.4286 17C19.5357 17 18 18.5357 18 20.4286V45.5714C18 47.4643 19.5357 49 21.4286 49H46.5714C48.4643 49 50 47.4643 50 45.5714V20.4286C50 18.5357 48.4643 17 46.5714 17H21.4286ZM28.4914 26.5167C29.894 26.5167 31.1401 27.0016 32.0578 27.7289C32.9064 28.4041 33.3038 29.0794 33.6505 29.6856L31.2274 30.8962C31.0541 30.4987 30.8455 30.0829 30.3099 29.6332C29.7207 29.1652 29.1329 29.0272 28.6296 29.0272C26.6563 29.0272 25.6174 30.8624 25.6174 32.9049C25.6174 35.5886 26.9861 36.9206 28.6296 36.9206C30.2224 36.9206 30.8637 35.8127 31.2781 35.1038L33.6857 36.3329C33.2346 37.0419 32.8019 37.7354 31.8321 38.4092C31.3134 38.7728 30.1195 39.4833 28.4224 39.4833C25.1847 39.4833 22.5714 37.1293 22.5714 32.9907C22.5714 29.3739 25.0296 26.5167 28.4914 26.5167ZM33.8831 26.8972H37.1377L39.665 35.5886L42.1739 26.8973H45.4286L41.1872 39.1196H38.0721L33.8831 26.8972Z" fill="#8E827C"/>
+</svg></a></nav><aside id="nav-panel" aria-label="Navigation options" inert><button id="nav-close" aria-label="Close menu">×</button><h2 id="nav-heading"></h2><div id="nav-options"></div></aside><div id="nav-outside" aria-hidden="true"></div>
+<main class="container">
+<a href="all-works.html?category=uxui" class="prototype-back" data-project-back aria-label="Back to Product UX/UI projects">← Back to Product UX/UI</a>
+<section class="hero" id="hero" aria-labelledby="project-title"><div class="hero-shell">
+ <div class="hero-topline"><span class="hero-kicker">Product UX/UI · Enterprise Dashboard Configuration</span><span class="hero-meta-inline">Worked for Perpetuuiti</span></div>
+ <div class="hero-grid"><div class="hero-copy"><p class="hero-index">01 / Project Hero</p><h1 id="project-title">Dashboard Builder CP<span>.</span></h1><p class="hero-lede">A dashboard configuration tool for Continuity Patrol, enabling users to arrange information, monitor key indicators, and tailor enterprise views.</p></div>
+ <div class="hero-side"><div class="hero-stat"><span>Category</span><strong>Product UX/UI</strong></div><div class="hero-stat"><span>Project</span><strong>Dashboard Builder CP</strong></div><div class="hero-stat"><span>Case study</span><strong>Structure ready · Content in progress</strong></div></div></div>
+ <div class="hero-footer"><p>Case-study prototype. The project-specific screens, research and process details will be incorporated as they are reviewed.</p><span>Scroll to explore ↓</span></div></div></section>
+<section class="section" id="overview"><p class="section-kicker">02 / Project Overview</p><h2>Introducing Dashboard Builder CP.</h2><div class="two-col"><p class="lead">A dashboard configuration tool for Continuity Patrol, enabling users to arrange information, monitor key indicators, and tailor enterprise views.</p><div class="body-copy"><p>This page establishes the approved case-study structure. Detailed context, screenshots and substantiated project outcomes will be added separately.</p><p class="prototype-status">Case-study content in progress</p></div></div></section>
+<section class="section" id="information"><p class="section-kicker">03 / Project Information</p><h2>The essentials.</h2><dl class="info-grid">
+<div class="info-item"><dt>Product</dt><dd>Dashboard Builder CP</dd></div><div class="info-item"><dt>Project type</dt><dd>Enterprise Dashboard Configuration</dd></div>
+<div class="info-item"><dt>Worked for / Owner</dt><dd>Perpetuuiti</dd></div><div class="info-item"><dt>Discipline</dt><dd>Product UX/UI</dd></div>
+<div class="info-item"><dt>Role &amp; responsibilities</dt><dd>To be documented</dd></div><div class="info-item"><dt>Timeline &amp; team</dt><dd>To be documented</dd></div>
+</dl></section>
+<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>The problem behind<br>the experience.</h2><p class="lead">Challenge statement and constraints will be added when the project case study is developed.</p><div class="two-col"><p>Here we will document the actual user problems, business requirements, domain constraints and design priorities for Dashboard Builder CP.</p><p>No challenges or outcomes are assumed before project details are confirmed.</p></div></section>
+<section class="section" id="research"><p class="section-kicker">05 / Research &amp; Strategy</p><h2>From understanding<br>to direction.</h2><p class="lead">A dedicated space for verified research and product decisions.</p><div class="feature-grid">
+<article class="feature"><span class="feature-num">01 / Discover</span><h3>Context &amp; users</h3><p>Research findings to be added.</p></article>
+<article class="feature"><span class="feature-num">02 / Define</span><h3>Problem framing</h3><p>Priorities and constraints to be added.</p></article>
+<article class="feature"><span class="feature-num">03 / Design</span><h3>UX strategy</h3><p>Design decisions to be added.</p></article></div></section>
+<section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Making the process<br>visible.</h2><p class="lead">Space reserved for the product's actual design process, UI principles, design system, typography and components.</p>
+<div class="sequence"><div class="sequence-item"><b>01 · Discovery</b><small>Content to be added</small></div><div class="sequence-item"><b>02 · UX Architecture</b><small>Content to be added</small></div><div class="sequence-item"><b>03 · Interface Design</b><small>Content to be added</small></div><div class="sequence-item"><b>04 · Validation</b><small>Content to be added</small></div></div></section>
+<section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead">The visual showcase follows the approved Connect SUSAN and Replicator composition. Project-specific screenshots will be inserted here.</p>
+<div class="susan-showcase"><article class="susan-chat-feature"><div class="susan-chat-copy"><p class="susan-tile-label">Product / First look</p><h3>Dashboard Builder CP.<br><span>An overview of the experience.</span></h3><p>A dashboard configuration tool for Continuity Patrol, enabling users to arrange information, monitor key indicators, and tailor enterprise views.</p></div><div class="susan-chat-shot"><div class="prototype-placeholder">Screens and visual assets will be added during the case-study review.</div></div></article>
+<div class="susan-collage-intro"><p class="susan-tile-label">Inside Dashboard Builder CP</p><h3>Every workflow has a purpose.<br><span>Every action has a clear home.</span></h3></div>
+<div class="susan-collage">
+<article class="susan-collage-dashboard"><div class="susan-card-copy"><p class="susan-tile-label">01 / Core experience</p><h4>Core workflow.</h4><p>UI screenshots and exact workflow explanation will be added.</p></div><div class="susan-card-screen"><div class="prototype-placeholder">Screens and visual assets will be added during the case-study review.</div></div></article>
+<article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">02 / Navigation</p><h4>Move through the experience.</h4><p>Navigation and supporting flows will be documented.</p></div><div class="susan-card-screen"><div class="prototype-placeholder">Navigation screen to be added</div></div></article>
+<article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">03 / Feedback</p><h4>Clear decisions and feedback.</h4><p>Actual states and confirmations will be documented.</p></div><div class="susan-card-screen"><div class="prototype-placeholder">Interaction detail to be added</div></div></article>
+</div><div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows clear.</h3><p>A closer look at reusable components, visual principles and interaction patterns, once documented.</p></div>
+<div class="susan-component-grid" aria-label="Dashboard Builder CP design details">
+<article class="susan-component-card prototype-featured"><div class="susan-component-copy"><span>CORE COMPONENTS</span><h4>Design with clarity.</h4><p>Product-specific component details to be added.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Component artwork pending</div></div></article>
+<article class="susan-component-card prototype-half"><div class="susan-component-copy"><span>INTERACTION STATES</span><h4>Meaningful feedback.</h4><p>Actual examples to be added.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Interaction states pending</div></div></article>
+<article class="susan-component-card prototype-half"><div class="susan-component-copy"><span>VISUAL DESIGN</span><h4>Consistent design language.</h4><p>Styles and component examples to be added.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Product UI details pending</div></div></article>
+<article class="susan-component-card prototype-full"><div class="susan-component-copy"><span>CRAFT &amp; DETAIL</span><h4>Bring the experience together.</h4><p>Full-size product visuals will be added here.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Illustration or screen detail pending</div></div></article>
+</div></div></section>
+<section class="section" id="deliverables"><p class="section-kicker">08 / Deliverables</p><h2>What was designed.</h2><p class="lead">The verified scope and deliverables for Dashboard Builder CP will be documented here.</p><ul class="deliverables"><li>Deliverables to be confirmed from project material</li><li>Final screens and interaction flows to be added</li><li>Outcomes and results to be included only when supported</li></ul></section>
+<aside class="note" id="notes" aria-label="Intellectual property and usage notice"><p class="note-label">09 / Notes — Intellectual Property &amp; Usage Notice</p><p>This is a portfolio case-study prototype. Images and work shown remain subject to applicable ownership and usage rights. Details will be updated before publication as a completed case study.</p></aside>
+<section class="next" id="next-project"><p class="section-kicker">10 / Next Project</p><a href="pixel-to-code.html" aria-label="Explore Pixel to Code next"><div><p class="eyebrow">Discover another product experience</p><h2>Pixel to Code.</h2><p style="font-size:12px;color:#817b77;margin:17px 0 0">View project case study</p></div><span class="arrow" aria-hidden="true">↗</span></a></section>
+</main><footer class="bottom"><span>© R. Sakthi Saravanan — Product Design Portfolio</span><span>Dashboard Builder CP — project case-study prototype for professional evaluation.</span></footer>
+
+<script id="susan-header-state">
+(()=>{
+ const header=document.querySelector('#portfolio-header');
+ const hero=document.querySelector('#hero');
+ if(!header||!hero)return;
+ let queued=false;
+ function update(){queued=false;const r=hero.getBoundingClientRect(),h=header.getBoundingClientRect();header.classList.toggle('on-cream',r.bottom<=h.bottom);document.body.classList.toggle('susan-hero-nav',r.bottom>h.bottom);}
+ function schedule(){if(!queued){queued=true;requestAnimationFrame(update)}}
+ addEventListener('scroll',schedule,{passive:true});addEventListener('resize',schedule);update();
+ document.querySelector('#dashboard')?.addEventListener('click',()=>{
+  let n=document.querySelector('#dashboard-notice');
+  if(!n){n=document.createElement('div');n.id='dashboard-notice';n.setAttribute('role','status');n.style.cssText='position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:#151513;color:#fff;padding:14px 20px;border-radius:12px;z-index:50;font:14px Arial,sans-serif';document.body.append(n)}
+  n.textContent='Dashboard View is planned for a later phase.';n.hidden=false;
+  clearTimeout(window.__dashboardNoticeTimeout);
+  window.__dashboardNoticeTimeout=setTimeout(()=>n.hidden=true,3000);
+ });
+})();
+</script>
+<dialog id="allworks-cv-dialog" aria-label="Resume preview"><div class="cv-toolbar"><button type="button" onclick="document.getElementById('allworks-cv-dialog').close();location.href='index.html#home'">Back to Home</button><a href="assets/resume.pdf" download="R.Sakthi Saravanan - Resume.pdf">Download Resume</a></div><img class="cv-paper" src="assets/resume.png" alt="Product Designer resume"></dialog>
+<script>
+(()=>{const panel=document.querySelector('#nav-panel'),opts=document.querySelector('#nav-options'),heading=document.querySelector('#nav-heading'),links=[...document.querySelectorAll('nav[aria-label="Main navigation"] a')];
+const menus={Works:[['All Works','all-works.html'],['Professional','index.html#work'],['Freelance','index.html#more']],Domains:[['Enterprise SaaS','index.html#work'],['Business Continuity','index.html#work'],['Cyber Resilience','index.html#work'],['AI & Automation','index.html#work'],['Mobile Apps','index.html#more'],['B2C','index.html#more'],['Ecommerce','index.html#more']],Services:[['Product Design & UX/UI','index.html#creative'],['Graphic Design & Illustrations','index.html#creative'],['Logo Design','index.html#creative'],['Packaging Design','index.html#creative'],['AI Ads & Short Movies','index.html#creative']]};
+let active=null;
+function close(){document.body.classList.remove('panel-open');panel.inert=true;links.forEach(a=>a.setAttribute('aria-expanded','false'));active=null}
+function open(a){if(active===a){close();return;}close();active=a;heading.textContent=a.title;opts.replaceChildren();for(const [label,url] of menus[a.title]){const el=document.createElement('a');el.textContent=label;el.href=url;el.addEventListener('click',close);opts.append(el)}panel.inert=false;document.body.classList.add('panel-open');a.setAttribute('aria-expanded','true')}
+links.forEach(a=>{if(a.title==='Home'||a.title==='LinkedIn'){a.addEventListener('click',close);return;}if(a.title==='Resume'){a.addEventListener('click',e=>{e.preventDefault();close();document.getElementById('allworks-cv-dialog').showModal()});return;}a.addEventListener('click',e=>{e.preventDefault();open(a)});a.setAttribute('aria-controls','nav-panel');a.setAttribute('aria-expanded','false')});
+document.getElementById('nav-close').addEventListener('click',close);document.getElementById('nav-outside').addEventListener('click',close);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){const selected=active;close();selected.focus()}});
+})();
+</script>
+<script id="case-study-return-nav">(()=>{const link=document.querySelector('[data-project-back]');if(!link)return;const p=new URLSearchParams(location.search),sub=p.get('subfilter'),page=p.get('page');if(sub||page){const q=new URLSearchParams({category:'uxui'});if(sub)q.set('subfilter',sub);if(page)q.set('page',page);link.href='all-works.html?'+q.toString()}else{link.href='all-works.html?category=uxui'}})();</script></body></html>
