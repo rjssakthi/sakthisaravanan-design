@@ -115,15 +115,27 @@ if(Number.isInteger(returnPage)&&returnPage>0)returnQuery.set('page',String(retu
 document.querySelector('.brand-back').href='all-works.html?'+returnQuery+'#branding-projects';const key=Object.hasOwn(brands,requested)?requested:keys[0];const b=brands[key];
 if(key==='design-friendly-logo'){
   const ideation=document.querySelector('main>section:nth-of-type(3) .split');
-  const concepts=[
-    ['Three basic shapes','The circle, hexagon and triangle represent the simple forms designers use to begin a composition.'],
-    ['D for Design Friendly','The D joins the three shapes to bring the company’s initial into the symbol.'],
-    ['The cursive D','The wordmark opens with a cursive D inspired by the flowing strokes designers make while sketching.'],
-    ['The four-point star','The star inside the geometric D comes from Pixel to Code, Design Friendly’s first product idea and flagship product.']
+  const boards=[
+    ['three-basic-shapes','Circle, hexagon and triangle as the starting forms for a design composition'],
+    ['brand-initial','The initial D joins the three geometric shapes in the Design Friendly symbol'],
+    ['cursive-d','The wordmark opens with a cursive D inspired by flowing sketch strokes'],
+    ['four-point-star','The four-point star inside the D references Pixel to Code, the studio’s first idea and flagship product']
   ];
-  ideation.outerHTML='<div class="tila-concepts">'+concepts.map(([title,description])=>
-    '<article class="tila-concept"><h3>'+title+'</h3><p>'+description+'</p></article>'
-  ).join('')+'</div>';
+  const mockups=[
+    ['outdoor-poster','Design Friendly outdoor poster illuminated at dusk'],
+    ['studio-id','Design Friendly studio pass and lanyard'],
+    ['website','Design Friendly website concept on a laptop and tablet'],
+    ['stationery','Design Friendly presentation box and stationery']
+  ];
+  const renderArtwork=([file,alt],width,height)=>
+    '<img src="assets/design-friendly/'+file+'.webp" alt="'+alt+'" width="'+width+'" height="'+height+'" loading="lazy" decoding="async">';
+  ideation.outerHTML='<p>The identity starts with a circle, a hexagon and a triangle. A cursive D brings the feel of a sketch into the wordmark, and the star inside the geometric D connects the studio to Pixel to Code.</p>'+
+    '<div class="tila-concepts">'+boards.map(board=>
+      '<article class="tila-concept tila-concept-artwork">'+renderArtwork(board,7680,7680)+'</article>'
+    ).join('')+'</div>';
+  const collage=document.querySelector('.collage');
+  collage.className='p2c-art-grid';
+  collage.innerHTML=mockups.map(mockup=>renderArtwork(mockup,1448,1086)).join('');
 }
 if(key==='pixel-to-code-logo'){
   const ideation=document.querySelector('main>section:nth-of-type(3) .split');
