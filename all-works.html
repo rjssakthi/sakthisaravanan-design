@@ -409,6 +409,13 @@ nav[aria-label="Main navigation"]{z-index:33}
 
 /* Connect SUSAN detail navigation */
 .gallery-card:has(> .susan-project-card-link){position:relative;cursor:pointer}.susan-project-card-link{position:absolute;inset:0;z-index:3;border-radius:inherit}.susan-project-card-link:focus-visible{outline:3px solid #b42b91;outline-offset:-4px}
+</style><style>
+#all-works-gallery .gallery-card[data-branding~="logos"]{border-radius:22px;overflow:hidden}
+#all-works-gallery .gallery-card[data-branding~="logos"] .gallery-art{border-radius:16px;overflow:hidden}
+@media(max-width:650px){
+  #all-works-gallery .gallery-card[data-branding~="logos"]{border-radius:16px}
+  #all-works-gallery .gallery-card[data-branding~="logos"] .gallery-art{border-radius:10px}
+}
 </style></head>
 <body>
 <header><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard">Dashboard View</button></header><nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
