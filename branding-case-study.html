@@ -67,7 +67,6 @@ main .collage .placeholder, main .oakoo-mockup{border-radius:18px;overflow:hidde
   main .collage .placeholder,main .oakoo-mockup{border-radius:10px}
   .oakoo-mockups{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 }
-.p2c-logo-artwork{width:min(100%,560px)}
 </style></head><body><header class="topbar on-cream" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
@@ -160,12 +159,11 @@ if(key==='tila'){const intro=document.getElementById('desc');const meta=document
 }
 const clients={"tila":"Tila","migration-tool-logo":"Perpetuuiti","nandans-logo":"Nandan","pixel-to-code-logo":"Design Friendly","washflinx-logo":"Skyflinx","cloud-patrol-logo":"Perpetuuiti","resilix-logo":"Perpetuuiti","perpetuuiti-logo":"Perpetuuiti","continuity-vault-logo":"Perpetuuiti","design-friendly-logo":"Design Friendly","squbix-digital-logo":"Squbix Digital","edar-logo":"NIC Chennai","emo-patrol-logo":"Perpetuuiti","cast-away-logo":"Cast Away","hardman-collections-logo":"Hardman Collections"};const client=clients[key];document.getElementById('ip-notice').textContent=key==='pixel-to-code-logo'?'Pixel to Code is my own product, developed under Design Friendly. This case study documents the logo and visual identity I designed for it.':client?'This logo and visual identity design is presented as design work undertaken for '+client+'. The case study documents my design contribution and does not imply ownership of the underlying brand or business.':'This case study presents my logo and visual identity design work. It does not imply ownership of any third-party brand or business.';document.title=b.name+' — R. Sakthi Saravanan';document.getElementById('name').textContent=b.name;document.getElementById('desc').textContent=b.desc;for(const id of ['hero','logo']){const img=document.getElementById(id);img.src=b.img;img.alt=b.name+' existing portfolio artwork'}
 if(key==='pixel-to-code-logo'){
-  const logo=document.getElementById('logo');
-  logo.src='assets/pixel-to-code-logo-artwork.webp';
-  logo.alt='Pixel to Code logo with white code brackets around a green four-point star';
-  logo.width=1638;
-  logo.height=2048;
-  logo.parentElement.classList.add('p2c-logo-artwork');
+  document.getElementById('logo').closest('section').remove();
+  const remainingLabels=document.querySelectorAll('main>section>.label, main>aside>.brand-ip-label');
+  for(const label of remainingLabels){
+    label.textContent=label.textContent.replace(/^(0[5-7]) /, (_, number)=>'0'+(Number(number)-1)+' ');
+  }
 }
 const next=keys[(keys.indexOf(key)+1)%keys.length];document.getElementById('next').href='branding-case-study.html?brand='+next;document.getElementById('nextname').textContent=brands[next].name;if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){e.target.classList.remove('pending');observer.unobserve(e.target)}},{threshold:.08});document.querySelectorAll('.reveal').forEach(el=>{el.classList.add('pending');observer.observe(el)})}</script><dialog id="allworks-cv-dialog" aria-label="Resume preview"><div class="cv-toolbar"><button type="button" onclick="document.getElementById('allworks-cv-dialog').close();location.href='index.html#home'">Back to Home</button><a href="assets/resume.pdf" download="R.Sakthi Saravanan - Resume.pdf">Download Resume</a></div><img class="cv-paper" src="assets/resume.png" alt="Product Designer resume"></dialog><script>
 (()=>{const panel=document.querySelector('#nav-panel'),opts=document.querySelector('#nav-options'),heading=document.querySelector('#nav-heading'),links=[...document.querySelectorAll('nav[aria-label="Main navigation"] a')];
