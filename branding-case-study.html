@@ -123,8 +123,10 @@ if(key==='pixel-to-code-logo'){
   ];
   const renderArtwork=([file,alt],width,height)=>
     '<img src="assets/pixel-to-code-logo/'+file+'.webp" alt="'+alt+'" width="'+width+'" height="'+height+'" loading="lazy" decoding="async">';
-  ideation.className='p2c-art-grid';
-  ideation.innerHTML=boards.map(board=>renderArtwork(board,7680,7680)).join('');
+  ideation.outerHTML='<p>Mirrored code brackets frame a four-point star. The brackets reference code syntax, and the star represents the AI that turns designs into deployable code.</p>'+
+    '<div class="tila-concepts">'+boards.map(board=>
+      '<article class="tila-concept tila-concept-artwork">'+renderArtwork(board,7680,7680)+'</article>'
+    ).join('')+'</div>';
   const collage=document.querySelector('.collage');
   collage.className='p2c-art-grid p2c-art-grid--mockups';
   collage.innerHTML=mockups.map(mockup=>renderArtwork(mockup,1638,2048)).join('');
