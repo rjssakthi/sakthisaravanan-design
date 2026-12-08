@@ -538,7 +538,17 @@ const brandingButtons=[...root.querySelectorAll('.gallery-branding-subfilter')];
 const nums=root.querySelector('.page-numbers'),prev=root.querySelector('.page-prev'),next=root.querySelector('.page-next');
 const perPage=6;
 const query=new URLSearchParams(location.search);
-let filter=query.get('category')==='uxui'?'uxui':'all',subfilter='all',brandingFilter='all',page=1;
+const category=query.get('category');
+let filter=['uxui','branding'].includes(category)?category:'all',subfilter='all',brandingFilter='all',page=1;
+if(filter==='branding'){
+  const incoming=query.get('branding');
+  if(brandingButtons.some(button=>button.dataset.branding===incoming))brandingFilter=incoming;
+  const incomingPage=Number(query.get('page'));
+  if(Number.isInteger(incomingPage)&&incomingPage>0)page=incomingPage;
+  brandingArea.hidden=false;
+  filters.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.filter==='branding')));
+  brandingButtons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.branding===brandingFilter)));
+}
 if(filter==='uxui'){
  const incoming=query.get('subfilter');
  if(incoming&&subButtons.some(b=>b.dataset.subfilter===incoming))subfilter=incoming;
@@ -573,7 +583,17 @@ function render(){
   cards.forEach(card=>{
     const link=card.querySelector('.susan-project-card-link');
     if(!link)return;
-    if(card.dataset.branding==='logos')return;
+    if(card.dataset.branding==='logos'){
+      const destination=new URL(link.href);
+      destination.searchParams.delete('branding');
+      destination.searchParams.delete('page');
+      if(filter==='branding'){
+        destination.searchParams.set('branding',brandingFilter);
+        destination.searchParams.set('page',String(page));
+      }
+      link.href=destination.pathname+destination.search;
+      return;
+    }
     const target=link.getAttribute('href').split('?')[0];
     const q=new URLSearchParams({category:'uxui',subfilter:filter==='uxui'?subfilter:'all',page:String(page)});
     link.href=target+'?'+q.toString();
