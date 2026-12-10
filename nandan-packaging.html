@@ -82,7 +82,59 @@ main .collage .placeholder, main .oakoo-mockup{border-radius:18px;overflow:hidde
 .packaging-grid img{display:block;width:100%;height:auto;border-radius:14px}
 .packaging-grid figcaption{margin-top:10px;font-weight:700}
 @media(max-width:650px){.packaging-grid{grid-template-columns:1fr;gap:26px}}
-</style></head><body><header class="topbar on-cream" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
+</style><style>
+body.packaging-editorial{background:#171715;color:#f6f3ec}
+.packaging-editorial .topbar.on-cream{background:#171715}
+.packaging-editorial .topbar.on-cream .logo{color:#f6f3ec}
+.packaging-editorial .topbar.on-cream #dashboard{background:#f6f3ec;color:#171715}
+.packaging-editorial footer,.packaging-editorial .next{border-color:#ffffff35}
+.packaging-page .label{color:#c6b493;line-height:1.45}
+.packaging-page p,.packaging-page li{color:#d8d4cb}
+.packaging-page .brand-back{color:#f6f3ec}
+.packaging-page .brand-back:hover,.pkg-open:hover{text-decoration:underline;text-underline-offset:4px}
+.packaging-page .pkg-intro{margin-bottom:clamp(50px,7vw,110px)}
+.packaging-page h1{font-size:clamp(48px,8.4vw,125px);max-width:11ch;margin-bottom:.18em}
+.packaging-page h2{font-size:clamp(31px,5vw,67px)}
+.packaging-page section[id],#brand-concept{scroll-margin-top:94px}
+.pkg-text-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:clamp(22px,6vw,100px);align-items:start;margin-bottom:clamp(25px,4.7vw,65px)}
+.pkg-text-grid p,.pkg-text-grid li{font-size:clamp(16px,1.48vw,20px);line-height:1.65}
+.pkg-text-grid p:first-child{margin-top:0}
+.pkg-text-grid .pkg-summary{color:#f6f3ec;max-width:31ch}
+.pkg-text-grid ul{margin:0;padding-left:1.25em}
+.packaging-page figure{margin:0}
+.pkg-lineup img,.pkg-detail-pair img{display:block;width:100%;height:auto;border-radius:clamp(11px,2.3vw,27px)}
+.pkg-lineup figcaption,.pkg-detail-pair figcaption,.pkg-design-grid figcaption{font-size:14px;margin-top:10px;color:#d8d4cb}
+.pkg-detail-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:clamp(23px,4vw,48px)}
+.pkg-concept{margin-top:clamp(45px,7vw,92px);margin-bottom:0}
+.pkg-breakdown{border-radius:clamp(14px,2.4vw,28px);background:#f1e6cc;color:#211e16;overflow:hidden}
+.pkg-board{position:relative;aspect-ratio:1000/595;background:radial-gradient(ellipse at center,#faf0d9,#eee0c2)}
+.pkg-board-label{position:absolute;left:5%;top:5%;font-size:clamp(9px,1.05vw,13px);font-weight:700;letter-spacing:.1em;color:#584735}
+.pkg-board-art{position:absolute;left:25%;width:50%;top:0;aspect-ratio:1722/2048}
+.pkg-board-art img{display:block;width:100%;height:auto}
+.pkg-board-art a{display:block}
+.pkg-leaders,.pkg-callouts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.pkg-leaders path{fill:none;stroke:#694d35;stroke-width:1.25;stroke-dasharray:2.8 4;vector-effect:non-scaling-stroke}
+.pkg-callout{position:absolute;top:var(--row);transform:translateY(-50%);width:17.5%;font-size:clamp(12px,1.55vw,20px);font-weight:700;line-height:1.18}
+.pkg-callout.left{left:2.7%;text-align:right}
+.pkg-callout.right{right:2.7%;text-align:left}
+.pkg-callout b{font-size:.72em;color:#764b34;margin-right:3px}
+.pkg-pin{z-index:2;position:absolute;transform:translate(-50%,-50%);left:var(--x);top:var(--y);width:clamp(16px,1.65vw,25px);aspect-ratio:1;display:grid;place-items:center;border-radius:50%;background:#371e10;color:#fff7df;font-size:clamp(9px,.9vw,12px);font-weight:700;outline:1px solid #fff5e4;pointer-events:none}
+.pkg-breakdown figcaption{padding:clamp(18px,4vw,42px);border-top:1px solid #51382430}
+.pkg-key{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px 25px;margin:0;padding:0}
+.pkg-key li{display:flex;gap:10px;color:#211e16}
+.pkg-key li>span{flex:none;border-radius:50%;height:22px;width:22px;display:grid;place-items:center;background:#331f12;color:#fff5da;font-size:11px;font-weight:700}
+.pkg-key strong{display:block;margin:2px 0 3px}
+.pkg-key p{margin:0;color:#554637;font-size:14px;line-height:1.45}
+.pkg-open{display:inline-block;color:#342316;margin-top:25px;font-weight:700;font-size:14px;text-underline-offset:3px}
+.pkg-design-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(13px,2vw,23px);margin-top:34px}
+.pkg-design-grid a{display:block;background:#26251f;border:1px solid #ffffff22;border-radius:clamp(12px,1.6vw,21px)}
+.pkg-design-grid img{width:100%;height:auto;display:block}
+.packaging-page .brand-ip-note{border:1px solid #ffffff2a;background:#22211d;padding:25px;border-radius:15px;margin-bottom:clamp(52px,7vw,100px)}
+.packaging-page .brand-ip-label{color:#c6b493}
+.packaging-page .brand-ip-note p{margin:8px 0 0;font-size:15px}
+@media(max-width:800px){.pkg-board{aspect-ratio:680/660}.pkg-board-art{width:min(85%,490px);left:50%;top:50%;transform:translate(-50%,-45%)}.pkg-leaders,.pkg-callouts{display:none}.pkg-board-label{top:4%}.pkg-design-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.pkg-text-grid{grid-template-columns:1fr;gap:12px}.pkg-detail-pair{grid-template-columns:1fr}.pkg-key{grid-template-columns:1fr}.pkg-board{aspect-ratio:1/1.06}.pkg-breakdown figcaption{padding:20px}.pkg-board-art{width:84%;max-width:390px}}
+</style></head><body class="packaging-editorial"><header class="topbar on-cream" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M46 42.3333V33.3559C46 32.6325 45.8528 31.9167 45.5675 31.252C45.2821 30.5872 44.8645 29.9875 44.34 29.4893L35.8373 21.4133C35.3417 20.9424 34.6843 20.6799 34.0007 20.6799C33.3171 20.6799 32.6596 20.9424 32.164 21.4133L23.66 29.4893C23.1355 29.9875 22.7179 30.5872 22.4325 31.252C22.1472 31.9167 22 32.6325 22 33.3559V42.3333C22 43.0405 22.281 43.7188 22.781 44.2189C23.2811 44.719 23.9594 44.9999 24.6667 44.9999H43.3333C44.0406 44.9999 44.7189 44.719 45.219 44.2189C45.719 43.7188 46 43.0405 46 42.3333Z" fill="#8E827C" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
@@ -112,26 +164,53 @@ main .collage .placeholder, main .oakoo-mockup{border-radius:18px;overflow:hidde
 </svg></a></nav><aside id="nav-panel" aria-label="Navigation options" inert><button id="nav-close" aria-label="Close menu">×</button><h2 id="nav-heading"></h2><div id="nav-options"></div></aside><div id="nav-outside" aria-hidden="true"></div>
 <main class="packaging-page">
 <a class="brand-back" href="all-works.html?category=branding&amp;branding=packaging#branding-projects">← Back to Packaging</a>
-<section>
+<section class="pkg-intro">
 <div class="label">01 / Packaging Design · Case Study</div>
 <h1>Nandan’s Incense Packaging.</h1>
-<div class="visual"><img src="assets/nandan.webp" alt="Nandan’s illustrated incense cartons displayed together"></div>
+<p>Eight illustrated incense cartons, built around one packaging system.</p>
 </section>
-<section class="split">
-<div><div class="label">02 / Design Approach</div><h2>One family, distinct variants.</h2></div>
-<div><p>Nandan’s turns repurposed temple flowers into incense and other devotional products. The packaging gives the range a shared identity while helping each scent stand apart.</p><p>The cartons keep the brand and product details in consistent positions. Each variant changes the accent colour and front illustration, while the kraft base ties the family together.</p></div>
-</section>
-<section>
-<div class="label">03 / Packaging in Context</div>
-<h2>Three variants, side by side.</h2>
-<div class="packaging-grid">
-<figure><img src="assets/packaging-happy-harmony.webp" alt="Happy Harmony incense packaging with a turquoise accent" loading="lazy"><figcaption>Happy Harmony</figcaption></figure>
-<figure><img src="assets/packaging-blissful-bloom.webp" alt="Blissful Bloom incense packaging with a green accent" loading="lazy"><figcaption>Blissful Bloom</figcaption></figure>
-<figure><img src="assets/packaging-deep-love.webp" alt="Deep Love incense packaging with a red accent" loading="lazy"><figcaption>Deep Love</figcaption></figure>
+<section class="pkg-feature" id="strategy">
+<div class="pkg-text-grid">
+  <div><div class="label">02 / Design Approach</div><h2>The Strategy.</h2><p class="pkg-summary">Make every variant easy to tell apart and easy to recognize as Nandan’s.</p><ul><li>One kraft carton layout</li><li>A distinct accent for each variant</li><li>Illustration across the fold</li></ul></div>
+  <div><p>Nandan’s repurposes temple flowers for incense and other devotional products. The cartons pair a shared kraft texture with bold colours and illustrations, so the range reads as one family without making the packs look identical.</p><p>The front keeps the wordmark and variant name in consistent positions. The reverse separates the brand story, badges, contents and maker details, leaving the front to identify the product.</p></div>
+</div>
+<figure class="pkg-lineup"><img src="assets/nandan.webp" alt="Nandan’s illustrated incense cartons displayed together" fetchpriority="high" decoding="async"><figcaption>Nandan’s incense range · folded carton lineup</figcaption></figure>
+<div class="pkg-detail-pair">
+<figure><img src="assets/packaging-happy-harmony.webp" alt="Happy Harmony incense packaging with a turquoise accent and character artwork" loading="lazy" decoding="async"><figcaption>Happy Harmony</figcaption></figure>
+<figure><img src="assets/packaging-blissful-bloom.webp" alt="Blisful Bloom incense packaging with a lime accent and temple illustration" loading="lazy" decoding="async"><figcaption>Blisful Bloom</figcaption></figure>
+</div>
+<div class="pkg-text-grid pkg-concept" id="brand-concept">
+<div><div class="label">03 / Brand Concept</div><h2>Rooted in ritual.</h2><p class="pkg-summary">The same brand, a different scene on every carton.</p></div>
+<div><p>The illustrations draw on devotional imagery, nature and familiar objects. Happy Harmony centres on a flute-playing figure; Blisful Bloom uses temple architecture. The illustrations change across the range while the wordmark, name placement and information panels stay consistent.</p></div>
 </div>
 </section>
-<aside class="brand-ip-note" aria-label="Design credit"><div class="brand-ip-label">04 / Design Credit</div><p>Packaging design by R. Sakthi Saravanan for Nandan’s. The artwork is shown for portfolio review.</p></aside>
-<section><div class="label">05 / Related Work</div><a class="next" href="branding-case-study.html?brand=nandans-logo"><h2>Nandan’s Brand Identity.</h2>Explore the logo case study ↗</a></section>
+<section id="packaging-breakdown" aria-labelledby="breakdown-title">
+<div class="pkg-text-grid"><div><div class="label">04 / Packaging Breakdown</div><h2 id="breakdown-title">Anatomy of the carton.</h2></div><div><p>The original Happy Harmony dieline shows what belongs on each panel, from the front illustration to the product and maker information on the back.</p></div></div>
+<figure class="pkg-breakdown">
+<div class="pkg-board">
+<div class="pkg-board-label">HAPPY HARMONY / CARTON DIELINE</div>
+<div class="pkg-board-art">
+<a href="assets/nandan-packaging/happy-harmony.webp" target="_blank" rel="noopener" aria-label="Open original Happy Harmony dieline at full size"><img src="assets/nandan-packaging/happy-harmony.webp" width="1722" height="2048" alt="Unfolded Happy Harmony carton showing the front, side and back panels with cut and fold outlines" loading="lazy" decoding="async"></a>
+<span class="pkg-pin" style="--x:43.148%;--y:27.832%" aria-hidden="true">1</span><span class="pkg-pin" style="--x:24.623%;--y:34.180%" aria-hidden="true">2</span><span class="pkg-pin" style="--x:34.379%;--y:40.967%" aria-hidden="true">3</span><span class="pkg-pin" style="--x:29.443%;--y:71.289%" aria-hidden="true">4</span><span class="pkg-pin" style="--x:71.719%;--y:30.273%" aria-hidden="true">5</span><span class="pkg-pin" style="--x:67.364%;--y:53.906%" aria-hidden="true">6</span><span class="pkg-pin" style="--x:71.487%;--y:66.406%" aria-hidden="true">7</span><span class="pkg-pin" style="--x:71.429%;--y:76.221%" aria-hidden="true">8</span>
+</div>
+<svg class="pkg-leaders" viewBox="0 0 1000 595" preserveAspectRatio="none" aria-hidden="true"><path d="M208 100H230V165.6H465.7"/><path d="M208 185H241V203.4H373.1"/><path d="M208 270H252V243.8H421.9"/><path d="M208 420H263V424.2H397.2"/><path d="M791 100H768V180.1H608.6"/><path d="M791 250H757V320.7H586.8"/><path d="M791 360H746V395.1H607.4"/><path d="M791 460H735V453.5H607.1"/></svg>
+<div class="pkg-callouts" aria-hidden="true"><span class="pkg-callout left" style="--row:16.807%"><b>1</b> Brand mark</span><span class="pkg-callout left" style="--row:31.092%"><b>2</b> Variant colour</span><span class="pkg-callout left" style="--row:45.378%"><b>3</b> Variant name</span><span class="pkg-callout left" style="--row:70.588%"><b>4</b> Wraparound artwork</span><span class="pkg-callout right" style="--row:16.807%"><b>5</b> Brand story</span><span class="pkg-callout right" style="--row:42.017%"><b>6</b> Product badges</span><span class="pkg-callout right" style="--row:60.504%"><b>7</b> Contents</span><span class="pkg-callout right" style="--row:77.311%"><b>8</b> Maker details</span></div>
+</div>
+<figcaption><ol class="pkg-key"><li><span aria-hidden="true">1</span><div><strong>Brand mark</strong><p>The Nandan’s wordmark and petal motif anchor the front panel.</p></div></li><li><span aria-hidden="true">2</span><div><strong>Variant colour</strong><p>A coloured strip helps distinguish this variant within the range.</p></div></li><li><span aria-hidden="true">3</span><div><strong>Variant name</strong><p>A consistent name capsule makes each variant easy to identify.</p></div></li><li><span aria-hidden="true">4</span><div><strong>Wraparound artwork</strong><p>The illustration continues across the fold into the adjacent panel.</p></div></li><li><span aria-hidden="true">5</span><div><strong>Brand story</strong><p>The back panel gives the brand story and website their own space.</p></div></li><li><span aria-hidden="true">6</span><div><strong>Product badges</strong><p>The badges are grouped together below the brand story.</p></div></li><li><span aria-hidden="true">7</span><div><strong>Contents</strong><p>Product contents sit below the badges, separate from the brand copy.</p></div></li><li><span aria-hidden="true">8</span><div><strong>Maker details</strong><p>The maker’s name and address sit near the bottom of the back panel.</p></div></li></ol><a class="pkg-open" href="assets/nandan-packaging/happy-harmony.webp" target="_blank" rel="noopener">Open full-size Happy Harmony dieline ↗</a></figcaption>
+</figure>
+</section>
+<section id="packaging-designs"><div class="label">05 / The Range</div><h2>Eight original carton designs.</h2><p>Open any dieline to see the original layout and artwork at full size.</p><div class="pkg-design-grid">
+<figure><a href="assets/nandan-packaging/happy-harmony.webp" target="_blank" rel="noopener" aria-label="Open full-size Happy Harmony carton dieline"><img src="assets/nandan-packaging/happy-harmony.webp" width="1722" height="2048" alt="Happy Harmony unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Happy Harmony</figcaption></figure>
+<figure><a href="assets/nandan-packaging/blissful-bloom.webp" target="_blank" rel="noopener" aria-label="Open full-size Blisful Bloom carton dieline"><img src="assets/nandan-packaging/blissful-bloom.webp" width="1722" height="2048" alt="Blisful Bloom unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Blisful Bloom</figcaption></figure>
+<figure><a href="assets/nandan-packaging/dew-drops.webp" target="_blank" rel="noopener" aria-label="Open full-size Dew Drops carton dieline"><img src="assets/nandan-packaging/dew-drops.webp" width="1722" height="2048" alt="Dew Drops unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Dew Drops</figcaption></figure>
+<figure><a href="assets/nandan-packaging/ash-vibes.webp" target="_blank" rel="noopener" aria-label="Open full-size Ash Vibes carton dieline"><img src="assets/nandan-packaging/ash-vibes.webp" width="1722" height="2048" alt="Ash Vibes unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Ash Vibes</figcaption></figure>
+<figure><a href="assets/nandan-packaging/fresh-woods.webp" target="_blank" rel="noopener" aria-label="Open full-size Fresh Woods carton dieline"><img src="assets/nandan-packaging/fresh-woods.webp" width="1722" height="2048" alt="Fresh Woods unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Fresh Woods</figcaption></figure>
+<figure><a href="assets/nandan-packaging/villvam.webp" target="_blank" rel="noopener" aria-label="Open full-size Villvam carton dieline"><img src="assets/nandan-packaging/villvam.webp" width="1722" height="2048" alt="Villvam unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Villvam</figcaption></figure>
+<figure><a href="assets/nandan-packaging/soulful-mist.webp" target="_blank" rel="noopener" aria-label="Open full-size Soulful Mist carton dieline"><img src="assets/nandan-packaging/soulful-mist.webp" width="1722" height="2048" alt="Soulful Mist unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Soulful Mist</figcaption></figure>
+<figure><a href="assets/nandan-packaging/joyful-aura.webp" target="_blank" rel="noopener" aria-label="Open full-size Joyful Aura carton dieline"><img src="assets/nandan-packaging/joyful-aura.webp" width="1722" height="2048" alt="Joyful Aura unfolded incense carton packaging design" loading="lazy" decoding="async"></a><figcaption>Joyful Aura</figcaption></figure>
+</div></section>
+<aside class="brand-ip-note" aria-label="Design credit"><div class="brand-ip-label">06 / Design Credit</div><p>Packaging design by R. Sakthi Saravanan for Nandan’s. Shown for portfolio review.</p></aside>
+<section><div class="label">07 / Related Work</div><a class="next" href="branding-case-study.html?brand=nandans-logo"><h2>Nandan’s Brand Identity.</h2>Explore the logo case study ↗</a></section>
 </main><footer><span>© 2026 R. Sakthi Saravanan</span><a href="all-works.html">All Works ↗</a></footer><dialog id="allworks-cv-dialog" aria-label="Resume preview"><div class="cv-toolbar"><button type="button" onclick="document.getElementById('allworks-cv-dialog').close();location.href='index.html#home'">Back to Home</button><a href="assets/resume.pdf" download="R.Sakthi Saravanan - Resume.pdf">Download Resume</a></div><img class="cv-paper" src="assets/resume.png" alt="Product Designer resume"></dialog><script>
 (()=>{const panel=document.querySelector('#nav-panel'),opts=document.querySelector('#nav-options'),heading=document.querySelector('#nav-heading'),links=[...document.querySelectorAll('nav[aria-label="Main navigation"] a')];
 const menus={Works:[['All Works','all-works.html'],['Professional','index.html#work'],['Freelance','index.html#more']],Domains:[['Enterprise SaaS','index.html#work'],['Business Continuity','index.html#work'],['Cyber Resilience','index.html#work'],['AI & Automation','index.html#work'],['Mobile Apps','index.html#more'],['B2C','index.html#more'],['Ecommerce','index.html#more']]};
