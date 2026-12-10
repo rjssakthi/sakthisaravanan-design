@@ -1,0 +1,61 @@
+/* Applied only to the Workflow Configuration CV and Bot Patrol showcase cards. */
+.feature-screen-card {
+  --feature-inset: clamp(14px, 2.35vw, 30px);
+  --feature-copy: clamp(24px, 5.4vw, 76px);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  align-self: stretch;
+  min-width: 0;
+  margin: 0;
+  border: 0;
+  border-radius: clamp(25px, 3.5vw, 42px);
+  background: #fff;
+  overflow: hidden;
+}
+.feature-screen-card.feature-screen-pair {
+  --feature-inset: clamp(12px, 1.7vw, 24px);
+  --feature-copy: clamp(21px, 3.55vw, 49px);
+}
+.feature-screen-card > figcaption {
+  flex: 1 0 auto;
+  display: block;
+  padding: var(--feature-copy) var(--feature-copy) clamp(28px, 4.6vw, 62px);
+}
+.feature-screen-card.feature-screen-pair > figcaption {
+  padding-bottom: clamp(24px, 3.15vw, 43px);
+}
+.feature-screen-card > .feature-screen-media {
+  display: block;
+  flex-shrink: 0;
+  min-width: 0;
+  margin: 0 var(--feature-inset) clamp(12px, 1.6vw, 22px);
+  border: 1px solid #24201b14;
+  border-radius: clamp(11px, 1.55vw, 17px);
+  background: transparent;
+  box-shadow: 0 8px 29px #28201713;
+  outline-offset: 3px;
+  overflow: hidden;
+}
+.feature-screen-card > .feature-screen-media:focus-visible {
+  outline: 2px solid currentColor;
+}
+.feature-screen-card .feature-screen-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  object-fit: contain;
+}
+@media (max-width: 700px) {
+  .feature-screen-card, .feature-screen-card.feature-screen-pair {
+    --feature-inset: 12px;
+    --feature-copy: clamp(20px, 6.2vw, 34px);
+  }
+  .feature-screen-card > figcaption,
+  .feature-screen-card.feature-screen-pair > figcaption {
+    padding-bottom: 25px;
+  }
+}
