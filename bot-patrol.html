@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="BOT Patrol — Product UX/UI case study prototype by R. Sakthi Saravanan.">
-<title>BOT Patrol — Product Design Case Study | Sakthi Saravanan</title>
+<meta name="description" content="Bot Patrol Indonesia: dashboard and vehicle comparison UI designed by R. Sakthi Saravanan through Perpetuuiti.">
+<title>Bot Patrol Indonesia — Feature &amp; Workflow UX/UI Case Study | Sakthi Saravanan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -540,7 +540,37 @@ button,input,textarea,select{font-family:inherit}
  #showcase .prototype-featured .prototype-visual,#showcase .prototype-full .prototype-visual{min-height:200px}
 }
 </style>
-<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"></head>
+<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"><style>
+#hero{background:linear-gradient(117deg,#064e67 0%,#076b80 48%,#0a8295 100%)}
+#hero #project-title{font-size:clamp(3rem,7vw,6.5rem);letter-spacing:-.085em}
+#hero .indonesia{display:block;font-size:.49em;letter-spacing:-.055em;margin-top:.16em}
+#hero .case-hero-description{max-width:36ch}
+#hero .case-hero-shot img{aspect-ratio:2048/1088;object-fit:contain}
+.bp-case .section-kicker,.bp-case .gallery-num{color:#136378}
+.bp-case .lead{max-width:76ch}
+.bp-case .section h2{max-width:20ch}
+.bp-showcase{display:grid;gap:clamp(34px,6vw,76px);margin-top:32px}
+.bp-panel{margin:0;min-width:0;overflow:hidden;background:white;border:1px solid #e5dfd7;border-radius:18px}
+.bp-panel figcaption{padding:clamp(17px,3vw,30px)}
+.bp-panel h3{font-size:clamp(21px,3vw,32px);margin:7px 0 6px;letter-spacing:-.045em;line-height:1.2}
+.bp-panel p{max-width:77ch;margin:0}
+.bp-panel .bp-image{display:block;outline-offset:-4px;border-top:1px solid #e5dfd7}
+.bp-panel .bp-image img{display:block;width:100%;height:auto}
+.bp-panel .bp-expand{display:inline-block;margin-top:10px;text-decoration:underline;text-underline-offset:3px;color:#136378;font-size:.82rem}
+.bp-style-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:28px}
+.bp-type{background:white;border:1px solid #e5dfd7;border-radius:16px;padding:clamp(18px,2.4vw,30px);min-width:0}
+.bp-type strong{display:block;margin-top:6px;font-size:clamp(16px,2vw,20px)}
+.bp-type .bp-sample{display:block;margin-top:20px;color:#151513;line-height:1.2;overflow-wrap:anywhere}
+.bp-sample.sf{font-family:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;font-size:clamp(22px,3.2vw,39px);font-weight:500;letter-spacing:-.035em}
+.bp-sample.poppins{font-family:Poppins,Arial,sans-serif;font-size:clamp(14px,1.6vw,17px);font-weight:400;line-height:1.7}
+.bp-type .bp-gradient{height:47px;border-radius:9px;margin-top:19px;background:linear-gradient(105deg,#10bacc,#006985)}
+.bp-type .bp-swatches{display:flex;gap:7px;margin-top:10px}
+.bp-type .bp-swatches i{width:25px;height:25px;border-radius:7px;background:var(--c);border:1px solid #161c2220}
+.bp-type .bp-type-note{margin:10px 0 0;color:#5c5852;font-size:12px}
+.bp-case .note{border-left-color:#147d92}
+.bp-case .note-label{color:#136378}
+@media(max-width:700px){.bp-style-grid{grid-template-columns:1fr}.bp-case .section{padding-block:58px}#hero .hero-footer>span{display:none}#hero #project-title{font-size:clamp(3rem,12vw,5rem)}}
+</style></head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -570,44 +600,32 @@ button,input,textarea,select{font-family:inherit}
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M21.4286 17C19.5357 17 18 18.5357 18 20.4286V45.5714C18 47.4643 19.5357 49 21.4286 49H46.5714C48.4643 49 50 47.4643 50 45.5714V20.4286C50 18.5357 48.4643 17 46.5714 17H21.4286ZM28.4914 26.5167C29.894 26.5167 31.1401 27.0016 32.0578 27.7289C32.9064 28.4041 33.3038 29.0794 33.6505 29.6856L31.2274 30.8962C31.0541 30.4987 30.8455 30.0829 30.3099 29.6332C29.7207 29.1652 29.1329 29.0272 28.6296 29.0272C26.6563 29.0272 25.6174 30.8624 25.6174 32.9049C25.6174 35.5886 26.9861 36.9206 28.6296 36.9206C30.2224 36.9206 30.8637 35.8127 31.2781 35.1038L33.6857 36.3329C33.2346 37.0419 32.8019 37.7354 31.8321 38.4092C31.3134 38.7728 30.1195 39.4833 28.4224 39.4833C25.1847 39.4833 22.5714 37.1293 22.5714 32.9907C22.5714 29.3739 25.0296 26.5167 28.4914 26.5167ZM33.8831 26.8972H37.1377L39.665 35.5886L42.1739 26.8973H45.4286L41.1872 39.1196H38.0721L33.8831 26.8972Z" fill="#8E827C"/>
 </svg></a></nav><aside id="nav-panel" aria-label="Navigation options" inert><button id="nav-close" aria-label="Close menu">×</button><h2 id="nav-heading"></h2><div id="nav-options"></div></aside><div id="nav-outside" aria-hidden="true"></div>
-<main class="container">
-
-<section class="hero case-hero case-hero-no-visual" id="hero" aria-labelledby="project-title" style="--case-hero-accent:#d7e9ff"><div class="hero-shell">
-<a href="all-works.html?category=uxui" class="case-hero-back" data-project-back aria-label="Back to Product UX/UI projects">← Back to Product UX/UI</a>
-<div class="hero-topline"><span class="hero-kicker">Case Study · Product UX/UI · AI Video Monitoring · Enterprise Software</span><span class="hero-meta-inline">Worked for Perpetuuiti</span></div>
-<div class="hero-grid"><div class="hero-copy"><p class="hero-index">01 / Project Hero</p><h1 id="project-title">BOT<br><span>Patrol.</span></h1><p class="hero-lede">An enterprise video monitoring interface using AI-assisted camera analysis, designed to surface relevant activity and support clear review workflows.</p><p class="case-hero-description">Case-study prototype. The project-specific screens, research and process details will be incorporated as they are reviewed.</p></div></div>
-<div class="hero-footer"><dl class="case-hero-summary"><div><dt>Category</dt><dd>Product UX/UI</dd></div><div><dt>Project</dt><dd>BOT Patrol</dd></div><div><dt>Case study</dt><dd>Structure ready · Content in progress</dd></div></dl><span>Scroll to explore ↓</span></div></div></section>
-<section class="section" id="overview"><p class="section-kicker">02 / Project Overview</p><h2>Introducing BOT Patrol.</h2><div class="two-col"><p class="lead">An enterprise video monitoring interface using AI-assisted camera analysis, designed to surface relevant activity and support clear review workflows.</p><div class="body-copy"><p>This page establishes the approved case-study structure. Detailed context, screenshots and substantiated project outcomes will be added separately.</p><p class="prototype-status">Case-study content in progress</p></div></div></section>
-<section class="section" id="information"><p class="section-kicker">03 / Project Information</p><h2>The essentials.</h2><dl class="info-grid">
-<div class="info-item"><dt>Product</dt><dd>BOT Patrol</dd></div><div class="info-item"><dt>Project type</dt><dd>AI Video Monitoring · Enterprise Software</dd></div>
-<div class="info-item"><dt>Worked for / Owner</dt><dd>Perpetuuiti</dd></div><div class="info-item"><dt>Discipline</dt><dd>Product UX/UI</dd></div>
-<div class="info-item"><dt>Role &amp; responsibilities</dt><dd>To be documented</dd></div><div class="info-item"><dt>Timeline &amp; team</dt><dd>To be documented</dd></div>
-</dl></section>
-<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>The problem behind<br>the experience.</h2><p class="lead">Challenge statement and constraints will be added when the project case study is developed.</p><div class="two-col"><p>Here we will document the actual user problems, business requirements, domain constraints and design priorities for BOT Patrol.</p><p>No challenges or outcomes are assumed before project details are confirmed.</p></div></section>
-<section class="section" id="research"><p class="section-kicker">05 / Research &amp; Strategy</p><h2>From understanding<br>to direction.</h2><p class="lead">A dedicated space for verified research and product decisions.</p><div class="feature-grid">
-<article class="feature"><span class="feature-num">01 / Discover</span><h3>Context &amp; users</h3><p>Research findings to be added.</p></article>
-<article class="feature"><span class="feature-num">02 / Define</span><h3>Problem framing</h3><p>Priorities and constraints to be added.</p></article>
-<article class="feature"><span class="feature-num">03 / Design</span><h3>UX strategy</h3><p>Design decisions to be added.</p></article></div></section>
-<section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Making the process<br>visible.</h2><p class="lead">Space reserved for the product's actual design process, UI principles, design system, typography and components.</p>
-<div class="sequence"><div class="sequence-item"><b>01 · Discovery</b><small>Content to be added</small></div><div class="sequence-item"><b>02 · UX Architecture</b><small>Content to be added</small></div><div class="sequence-item"><b>03 · Interface Design</b><small>Content to be added</small></div><div class="sequence-item"><b>04 · Validation</b><small>Content to be added</small></div></div></section>
-<section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead">The visual showcase follows the approved Connect SUSAN and Replicator composition. Project-specific screenshots will be inserted here.</p>
-<div class="susan-showcase"><article class="susan-chat-feature"><div class="susan-chat-copy"><p class="susan-tile-label">Product / First look</p><h3>BOT Patrol.<br><span>An overview of the experience.</span></h3><p>An enterprise video monitoring interface using AI-assisted camera analysis, designed to surface relevant activity and support clear review workflows.</p></div><div class="susan-chat-shot"><div class="prototype-placeholder">Screens and visual assets will be added during the case-study review.</div></div></article>
-<div class="susan-collage-intro"><p class="susan-tile-label">Inside BOT Patrol</p><h3>Every workflow has a purpose.<br><span>Every action has a clear home.</span></h3></div>
-<div class="susan-collage">
-<article class="susan-collage-dashboard"><div class="susan-card-copy"><p class="susan-tile-label">01 / Core experience</p><h4>Core workflow.</h4><p>UI screenshots and exact workflow explanation will be added.</p></div><div class="susan-card-screen"><div class="prototype-placeholder">Project-specific UI screen pending</div></div></article>
-<article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">02 / Navigation</p><h4>Move through the experience.</h4><p>Navigation and supporting flows will be documented.</p></div><div class="susan-card-screen"><div class="prototype-placeholder">Navigation screen to be added</div></div></article>
-<article class="susan-collage-small"><div class="susan-card-copy"><p class="susan-tile-label">03 / Feedback</p><h4>Clear decisions and feedback.</h4><p>Actual states and confirmations will be documented.</p></div><div class="susan-card-screen"><div class="prototype-placeholder">Interaction detail to be added</div></div></article>
-</div><div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows clear.</h3><p>A closer look at reusable components, visual principles and interaction patterns, once documented.</p></div>
-<div class="susan-component-grid" aria-label="BOT Patrol design details">
-<article class="susan-component-card prototype-featured"><div class="susan-component-copy"><span>CORE COMPONENTS</span><h4>Design with clarity.</h4><p>Product-specific component details to be added.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Component artwork pending</div></div></article>
-<article class="susan-component-card prototype-half"><div class="susan-component-copy"><span>INTERACTION STATES</span><h4>Meaningful feedback.</h4><p>Actual examples to be added.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Interaction states pending</div></div></article>
-<article class="susan-component-card prototype-half"><div class="susan-component-copy"><span>VISUAL DESIGN</span><h4>Consistent design language.</h4><p>Styles and component examples to be added.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Product UI details pending</div></div></article>
-<article class="susan-component-card prototype-full"><div class="susan-component-copy"><span>CRAFT &amp; DETAIL</span><h4>Bring the experience together.</h4><p>Full-size product visuals will be added here.</p></div><div class="prototype-visual"><div class="prototype-placeholder">Illustration or screen detail pending</div></div></article>
-</div></div></section>
-<section class="section" id="deliverables"><p class="section-kicker">08 / Deliverables</p><h2>What was designed.</h2><p class="lead">The verified scope and deliverables for BOT Patrol will be documented here.</p><ul class="deliverables"><li>Deliverables to be confirmed from project material</li><li>Final screens and interaction flows to be added</li><li>Outcomes and results to be included only when supported</li></ul></section>
-<aside class="note" id="notes" aria-label="Intellectual property and usage notice"><p class="note-label">09 / Notes — Intellectual Property &amp; Usage Notice</p><p>This is a portfolio case-study prototype. Images and work shown remain subject to applicable ownership and usage rights. Details will be updated before publication as a completed case study.</p></aside>
-<section class="next" id="next-project"><p class="section-kicker">10 / Next Project</p><a href="workflow-configuration-cp.html" aria-label="Explore Workflow Configuration CP next"><div><p class="eyebrow">Discover another product experience</p><h2>Workflow Configuration CP.</h2><p style="font-size:12px;color:#817b77;margin:17px 0 0">View project case study</p></div><span class="arrow" aria-hidden="true">↗</span></a></section>
-</main><footer class="bottom"><span>© R. Sakthi Saravanan — Product Design Portfolio</span><span>BOT Patrol — project case-study prototype for professional evaluation.</span></footer>
+<main class="container bp-case">
+<section class="hero case-hero" id="hero" aria-labelledby="project-title" style="--case-hero-accent:#8ae2ec"><div class="hero-shell">
+<a href="all-works.html?category=uxui&amp;subfilter=feature" class="case-hero-back" data-project-back>← Feature &amp; Workflow UX/UI</a>
+<div class="hero-topline"><span class="hero-kicker">Case Study · Feature &amp; Workflow UX/UI</span><span class="hero-meta-inline">Worked for Perpetuuiti</span></div>
+<div class="hero-grid">
+<div class="hero-copy"><p class="hero-index">01 / Project Hero</p><h1 id="project-title">Bot Patrol<span class="indonesia">Indonesia.</span></h1><p class="hero-lede">From camera activity to vehicle comparison.</p><p class="case-hero-description">Two UI designs for the existing Bot Patrol product: a monitoring dashboard and its vehicle comparison view.</p></div>
+<div class="case-hero-visual"><a class="case-hero-shot" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener" aria-label="Open the dashboard design at full size"><img src="assets/bot-patrol-indonesia/dashboard-1024.webp" width="1024" height="544" alt="Bot Patrol Indonesia dashboard with camera status, vehicle analytics, and alerts" fetchpriority="high" decoding="async"></a></div>
+</div>
+<div class="hero-footer"><dl class="case-hero-summary"><div><dt>Category</dt><dd>Feature &amp; Workflow UX/UI</dd></div><div><dt>Credit</dt><dd>Perpetuuiti</dd></div><div><dt>Scope</dt><dd>Two UI designs</dd></div></dl><span>Scroll to explore ↓</span></div>
+</div></section>
+<section class="section" id="overview"><p class="section-kicker">02 / Overview &amp; Scope</p><h2>An overview first. A comparison when needed.</h2>
+<div class="two-col"><p class="lead">I designed two views for Bot Patrol Indonesia through Perpetuuiti. My contribution was limited to the dashboard and vehicle comparison, not the rest of the product.</p><div class="body-copy"><p>The dashboard puts camera status, crowd and vehicle activity, plate-recognition snapshots, and alerts in one view. The comparison opens on top of it, giving operators room to examine vehicle counts by time and category without leaving the dashboard.</p></div></div>
+</section>
+<section class="section" id="showcase"><p class="section-kicker">03 / Workflow &amp; Screens</p><h2>Scan the dashboard. Look closer at traffic.</h2><div class="bp-showcase">
+<figure class="bp-panel" id="dashboard-design"><figcaption><span class="gallery-num">01 / MONITORING DASHBOARD</span><h3>See what’s happening across cameras.</h3><p>Camera status sits next to a crowd view and time comparison. Vehicle counts, plate-recognition snapshots, and an alert list let operators scan different signals from the same workspace.</p><a class="bp-expand" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener">Open full-size dashboard ↗</a></figcaption><a class="bp-image" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener" aria-label="Open full-size monitoring dashboard"><img src="assets/bot-patrol-indonesia/dashboard.webp" width="2048" height="1088" alt="Dashboard showing camera status, crowd comparison, vehicle counts, plate snapshots, and alerts" loading="lazy" decoding="async"></a></figure>
+<figure class="bp-panel" id="vehicle-comparison"><figcaption><span class="gallery-num">02 / VEHICLE COMPARISON</span><h3>Compare traffic without leaving the dashboard.</h3><p>A stacked chart breaks down vehicle counts by hour and type. The summary calls out peak traffic, quieter periods, and the most and least common vehicle categories. The dimmed dashboard keeps the comparison in context.</p><a class="bp-expand" href="assets/bot-patrol-indonesia/comparison.webp" target="_blank" rel="noopener">Open full-size comparison ↗</a></figcaption><a class="bp-image" href="assets/bot-patrol-indonesia/comparison.webp" target="_blank" rel="noopener" aria-label="Open full-size vehicle comparison"><img src="assets/bot-patrol-indonesia/comparison.webp" width="2048" height="1088" alt="Vehicle comparison overlay with a stacked hourly chart and four traffic summaries" loading="lazy" decoding="async"></a></figure>
+</div></section>
+<section class="section" id="product-typography"><p class="section-kicker">04 / Visual Language</p><h2>Colour &amp; product typography.</h2>
+<div class="bp-style-grid" aria-label="Product colour and typography specimens">
+<article class="bp-type"><div class="type-tag">Colour Theory</div><strong>Teal &amp; chart blues</strong><div class="bp-gradient"></div><div class="bp-swatches" aria-hidden="true"><i style="--c:#f4f4f4"></i><i style="--c:#93d2fa"></i><i style="--c:#0dacf0"></i><i style="--c:#096281"></i><i style="--c:#073b56"></i></div><p class="bp-type-note">Teal highlights controls; shades of blue distinguish chart series.</p></article>
+<article class="bp-type"><div class="type-tag">Headings</div><strong>SF Pro Display Medium</strong><span class="bp-sample sf">Vehicle Comparison</span><p class="bp-type-note">500 · Heading specimen</p></article>
+<article class="bp-type"><div class="type-tag">Content</div><strong>Poppins Regular</strong><span class="bp-sample poppins">Compare vehicle activity across time slots and categories.</span><p class="bp-type-note">400 · Body specimen</p></article>
+</div></section>
+<aside class="note" aria-label="Credits and usage"><p class="note-label">05 / Credits &amp; Usage</p><p>UX/UI design by R. Sakthi Saravanan through Perpetuuiti. This case study documents two design views, not a full product redesign. Identifiers are masked in the portfolio screenshots.</p></aside>
+<section class="next" id="next-project"><p class="section-kicker">06 / Next Project</p><a href="workflow-configuration-cp.html?category=uxui&amp;subfilter=feature" aria-label="Explore Workflow Configuration CP next"><div><p class="eyebrow">Feature &amp; Workflow UX/UI</p><h2>Workflow Configuration CP.</h2><p style="font-size:12px;color:#817b77;margin:17px 0 0">View project case study</p></div><span class="arrow" aria-hidden="true">↗</span></a></section>
+</main><footer class="bottom"><span>© R. Sakthi Saravanan — Product Design Portfolio</span><span>Bot Patrol Indonesia · Feature &amp; Workflow UX/UI</span></footer>
 
 <script id="susan-header-state">
 (()=>{
@@ -638,4 +656,4 @@ links.forEach(a=>{if(a.title==='Home'||a.title==='LinkedIn'){a.addEventListener(
 document.getElementById('nav-close').addEventListener('click',close);document.getElementById('nav-outside').addEventListener('click',close);document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active){const selected=active;close();selected.focus()}});
 })();
 </script>
-<script id="case-study-return-nav">(()=>{const link=document.querySelector('[data-project-back]');if(!link)return;const p=new URLSearchParams(location.search),sub=p.get('subfilter'),page=p.get('page');if(sub||page){const q=new URLSearchParams({category:'uxui'});if(sub)q.set('subfilter',sub);if(page)q.set('page',page);link.href='all-works.html?'+q.toString()}else{link.href='all-works.html?category=uxui'}})();</script></body></html>
+<script id="case-study-return-nav">(()=>{const link=document.querySelector('[data-project-back]');const p=new URLSearchParams(location.search),sub=p.get('subfilter')||'feature',page=p.get('page');const q=new URLSearchParams({category:'uxui',subfilter:sub});if(page)q.set('page',page);link.href='all-works.html?'+q.toString();if(sub!=='feature')link.textContent='← Back to Product UX/UI'})();</script></body></html>
