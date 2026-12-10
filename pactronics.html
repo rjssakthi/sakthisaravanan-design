@@ -7,7 +7,7 @@
 <title>Pactronics — Product Design Case Study | Sakthi Saravanan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f9f7ed;--ink:#151513;--muted:#67645f;--line:#e3dfd6;--pink:#083487;--violet:#474BEB;--orchid:#1555ED;--dark:#1d1d24;--card:#fff;--gradient:linear-gradient(110deg,#083487,#1555ED 56%,#474BEB)}
 *,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit}button{font:inherit}img{max-width:100%;display:block}::selection{background:#eec9e6;color:#28113c}p{line-height:1.85}
@@ -566,6 +566,16 @@ button,input,textarea,select{font-family:inherit}
 #hero #project-title{font-size:clamp(30px,8.7vw,150px);font-size:min(19.2cqi,150px);overflow-wrap:anywhere}
 #process .pactronics-type-specimen{font-family:Poppins,Arial,Helvetica,sans-serif;font-weight:700}
 </style>
+<style>
+#process #colour-theory .susan-mini-type-hero,
+#process #colour-theory .susan-mini-weights>div>span,
+#process #colour-theory .susan-mini-scale>div{font-family:Poppins,Arial,Helvetica,sans-serif}
+#process #colour-theory .susan-mini-weights small{font-family:var(--portfolio-font),Arial,Helvetica,sans-serif}
+#process #colour-theory .susan-mini-scale strong{font-weight:600}
+#process #colour-theory .susan-mini-grad-chip{box-shadow:0 11px 24px rgba(13,65,155,.22)}
+@media(max-width:430px){#process #colour-theory .susan-mini-tile{aspect-ratio:auto;min-height:148px}#process #colour-theory .susan-mini-weights small{font-size:9px}}
+@media(max-width:350px){#process #colour-theory .susan-mini-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
@@ -616,12 +626,17 @@ button,input,textarea,select{font-family:inherit}
 <article class="feature"><span class="feature-num">03 / Compare</span><h3>Read activity over time</h3><p>Keep vehicle entry records and people-flow trends separate from live alerts.</p></article></div></section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Two themes.<br>One information hierarchy.</h2><p class="lead">The light and dark versions keep the same panel order and use blue for selection and primary actions, so the workspace stays familiar when the theme changes.</p>
 <div class="sequence"><div class="sequence-item"><b>01 · Set the hierarchy</b><small>Separate live feeds, events and trends</small></div><div class="sequence-item"><b>02 · Group information</b><small>Give each dashboard panel one job</small></div><div class="sequence-item"><b>03 · Explore themes</b><small>Keep panel positions consistent</small></div></div>
-<div class="susan-mini-ds" id="colour-theory" aria-label="Pactronics visual design system"><div class="susan-mini-head"><span>Pactronics / Visual language</span><p>Colour Theory &amp; Typography</p></div><div class="susan-mini-grid">
-<article class="susan-mini-tile"><h3 class="susan-mini-tag">Colour Theory</h3><div class="susan-mini-bars"><i style="background:#083487"></i><i style="background:#1555ED"></i><i style="background:#474BEB"></i></div><span class="susan-mini-foot">Navy · Action blue · Indigo</span></article>
-<article class="susan-mini-tile"><h3 class="susan-mini-tag">Product Gradient</h3><div class="susan-mini-grad-chip"></div><span class="susan-mini-foot">Blue-to-indigo direction from sign-in</span></article>
-<article class="susan-mini-tile"><h3 class="susan-mini-tag">Light &amp; Dark Surfaces</h3><div class="susan-mini-neutral-chips"><i style="background:#FFFFFF"></i><i style="background:#F3F3F3"></i><i style="background:#272728"></i></div><span class="susan-mini-foot">Reference palette based on the screens</span></article>
-<article class="susan-mini-tile"><h3 class="susan-mini-tag">Typography</h3><div class="susan-mini-type-hero pactronics-type-specimen" aria-hidden="true">Aa</div><span class="susan-mini-foot">Poppins / Sans-serif</span></article>
-</div></div></section>
+<div class="susan-mini-ds" id="colour-theory" aria-label="Pactronics colour and typography design system">
+<div class="susan-mini-head"><span>Pactronics / Visual language</span><p>Colour Theory · Poppins Typography</p></div>
+<div class="susan-mini-grid">
+<article class="susan-mini-tile susan-mini-color"><span class="susan-mini-tag">01 / Colour Theory</span><div class="susan-mini-bars"><i style="background:#0437A2"></i><i style="background:#0B55F4"></i><i style="background:#455FF0"></i></div><div class="susan-mini-hex">#0437A2 · #0B55F4 · #455FF0</div></article>
+<article class="susan-mini-tile susan-mini-gradient"><span class="susan-mini-tag">Brand Accent</span><div class="susan-mini-grad-chip" style="background:linear-gradient(110deg,#0B55F4,#0848CE 48%,#0437A2)"></div><div class="susan-mini-chipline"><span>Bright blue</span><span>Deep blue</span></div></article>
+<article class="susan-mini-tile susan-mini-neutral"><span class="susan-mini-tag">Supporting Colours</span><div class="susan-mini-neutral-chips"><i style="background:#FFFFFF"></i><i style="background:#F5F5F5"></i><i style="background:#292A2C"></i></div><span class="susan-mini-foot">White · Light Grey · Charcoal</span></article>
+<article class="susan-mini-tile susan-mini-type"><span class="susan-mini-tag">02 / Typography</span><div class="susan-mini-type-hero" aria-hidden="true">Aa<span style="color:#0B55F4">g</span></div><span class="susan-mini-foot">Poppins / Sans-serif</span></article>
+<article class="susan-mini-tile susan-mini-weights"><span class="susan-mini-tag">Product Typography</span><div><span style="font-weight:600">Poppins <small>Page header</small></span><span style="font-weight:500">Poppins <small>Card titles</small></span><span style="font-weight:400">Poppins <small>UI text</small></span></div></article>
+<article class="susan-mini-tile susan-mini-scale"><span class="susan-mini-tag">Type Hierarchy</span><div><strong>Page header</strong><b style="font-weight:500">Card title</b><span>Body text · Labels</span></div></article>
+</div></div>
+</section>
 <section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead">See the sign-in screen and compare the same monitoring dashboard in dark and light.</p>
 <div class="susan-showcase"><div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>A clear sign-in.<br>A consistent dashboard.</h3><p>Select any screen to view the original at full size.</p></div>
 <div class="susan-component-grid pactronics-details" aria-label="Pactronics original product screens">

@@ -568,6 +568,17 @@ button,input,textarea,select{font-family:inherit}
 #showcase .wf-highlight .wf-screen a{width:min(100%,242px)}
 @media(max-width:760px){#process .wf-palette-grid,#showcase .wf-screens{grid-template-columns:minmax(0,1fr)}#showcase .wf-screens>.wf-card{grid-column:1!important;grid-row:auto!important}#showcase .wf-screens>.wf-wide{grid-template-columns:minmax(0,1fr)}}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&amp;display=swap" rel="stylesheet">
+<style>
+#process #colour-theory .susan-mini-type-hero,
+#process #colour-theory .susan-mini-weights>div>span,
+#process #colour-theory .susan-mini-scale>div{font-family:Sora,Arial,Helvetica,sans-serif}
+#process #colour-theory .susan-mini-weights small{font-family:var(--portfolio-font),Arial,Helvetica,sans-serif}
+#process #colour-theory .susan-mini-scale strong{font-weight:600}
+#process #colour-theory .susan-mini-grad-chip{box-shadow:0 11px 24px rgba(13,65,155,.22)}
+@media(max-width:430px){#process #colour-theory .susan-mini-tile{aspect-ratio:auto;min-height:148px}#process #colour-theory .susan-mini-weights small{font-size:9px}}
+@media(max-width:350px){#process #colour-theory .susan-mini-grid{grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
@@ -621,7 +632,17 @@ button,input,textarea,select{font-family:inherit}
 </div></section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Let AI suggest.<br>Let the customer decide.</h2><p class="lead">Washflinx puts stain markers on the photo and repeats them in a text list. Customers can compare the two, change details or add care notes before saving the item.</p>
 <div class="sequence"><div class="sequence-item"><b>01 · Book</b><small>Choose a pickup option</small></div><div class="sequence-item"><b>02 · Add</b><small>Upload a photo or add items manually</small></div><div class="sequence-item"><b>03 · Review</b><small>Check and correct detected details</small></div><div class="sequence-item"><b>04 · Confirm</b><small>Review the invoice and place the order</small></div></div>
-<div class="wf-design-system" id="colour-theory"><p class="section-kicker">Washflinx / Visual Language</p><div class="wf-palette-grid"><article><h3>Colour Theory</h3><div class="wf-swatches"><i style="background:#073A91"></i><i style="background:#0963EC"></i><i style="background:#E9F1FC"></i></div><p>Deep blue headers, brighter blue actions and pale surfaces for secondary information.</p></article><article><h3>Product Gradient</h3><div class="wf-grad"></div><p>The blue gradient ties booking and checkout actions back to the product identity.</p></article><article><h3>Typography</h3><p class="wf-type-sample">Pickup details</p><p>Clear section titles, concise field labels and quieter supporting copy. The product font family is not specified here.</p></article></div></div></section>
+<div class="susan-mini-ds" id="colour-theory" aria-label="Washflinx colour and typography design system">
+<div class="susan-mini-head"><span>Washflinx / Visual language</span><p>Colour Theory · Sora Typography</p></div>
+<div class="susan-mini-grid">
+<article class="susan-mini-tile susan-mini-color"><span class="susan-mini-tag">01 / Colour Theory</span><div class="susan-mini-bars"><i style="background:#1F36C7"></i><i style="background:#1097FF"></i><i style="background:#2D7DFF"></i></div><div class="susan-mini-hex">#1F36C7 · #1097FF · #2D7DFF</div></article>
+<article class="susan-mini-tile susan-mini-gradient"><span class="susan-mini-tag">Brand Accent</span><div class="susan-mini-grad-chip" style="background:linear-gradient(0deg,rgba(0,0,0,.09),rgba(0,0,0,.09)),linear-gradient(130.66deg,#1F36C7 -4.51%,#1097FF 79.91%)"></div><div class="susan-mini-chipline"><span>#1F36C7</span><span>#1097FF</span></div></article>
+<article class="susan-mini-tile susan-mini-neutral"><span class="susan-mini-tag">Supporting Colours</span><div class="susan-mini-neutral-chips"><i style="background:#FFFFFF"></i><i style="background:#F8FAFD"></i><i style="background:#141414"></i></div><span class="susan-mini-foot">White · Cool Off-white · Near-black</span></article>
+<article class="susan-mini-tile susan-mini-type"><span class="susan-mini-tag">02 / Typography</span><div class="susan-mini-type-hero" aria-hidden="true">Aa<span style="color:#1F36C7">g</span></div><span class="susan-mini-foot">Sora / Sans-serif</span></article>
+<article class="susan-mini-tile susan-mini-weights"><span class="susan-mini-tag">Product Typography</span><div><span style="font-weight:600">Sora <small>Page header</small></span><span style="font-weight:600">Sora <small>Card titles</small></span><span style="font-weight:400">Sora <small>UI text</small></span></div></article>
+<article class="susan-mini-tile susan-mini-scale"><span class="susan-mini-tag">Type Hierarchy</span><div><strong>Page header</strong><b style="font-weight:600">Card title</b><span>Body text · Labels</span></div></article>
+</div></div>
+</section>
 <section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead">Eight selected screens show the path from first use to pickup, AI stain review and checkout. Select any screen to see it at full size.</p>
 <div class="susan-showcase"><div class="susan-detail-intro"><p class="susan-tile-label">Booking &amp; garment review</p><h3>Start a pickup.<br>See what needs care.</h3></div><div class="susan-component-grid wf-screens" aria-label="Booking and garment review">
 <article class="susan-component-card wf-card wf-wide"><div class="susan-component-copy wf-card-copy"><span>01 / FIRST LOOK</span><h4>Welcome to Washflinx</h4><p>The opening screen introduces doorstep laundry and gives new and returning customers separate entry points.</p></div><div class="wf-screen"><a href="assets/washflinx-product/welcome.jpg" aria-label="Open Welcome to Washflinx at full size"><img src="assets/washflinx-product/welcome.jpg" alt="Washflinx welcome screen with Get Started and returning-customer sign-in." width="944" height="2048" loading="lazy" decoding="async"></a></div></article>
