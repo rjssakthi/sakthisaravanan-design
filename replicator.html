@@ -629,6 +629,50 @@ button,input,textarea,select{font-family:inherit}
 .rep-flow-steps p{margin:0;color:#514a46;font-size:.875rem;line-height:1.5}
 @media(max-width:850px){.rep-flow-steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.rep-flow-steps{grid-template-columns:minmax(0,1fr);gap:8px}.rep-flow-steps>li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:start}.rep-flow-number{grid-row:span 2}.rep-flow-steps h4{margin:0 0 4px}.rep-flow-steps p{grid-column:2}}
+
+/* Replicator persona and cross-product workflow map. */
+.rep-goal-bridge{margin-bottom:18px}
+.rep-persona-grid{margin-top:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rep-persona-tile{padding:clamp(19px,3vw,32px);border:1px solid #e5dfd9;border-radius:24px;background:#fff;min-width:0}
+.rep-persona-tile h4{margin:0 0 10px;font-size:clamp(19px,2.2vw,26px);line-height:1.14;letter-spacing:-.04em}
+.rep-persona-tile p,.rep-persona-tile dd{margin:0;color:#514a46;font-size:.9rem;line-height:1.55}
+.rep-persona-profile{background:linear-gradient(145deg,#f9e4df,#fff9f5);display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.rep-persona-profile svg{display:block;width:min(100%,260px);height:auto;align-self:center;color:#8c3635}
+.rep-persona-tile .section-kicker{margin-bottom:8px;font-size:.68rem;letter-spacing:.14em}
+.rep-persona-context{display:grid;gap:10px;margin:0}
+.rep-persona-context div{padding-left:12px;border-left:3px solid #eeb9b0}
+.rep-persona-context dt{font-size:.86rem;font-weight:700;margin-bottom:3px}
+.rep-persona-needs{list-style:none;display:grid;gap:10px;margin:0;padding:0}
+.rep-persona-needs li{display:grid;grid-template-columns:28px 1fr;align-items:start;gap:10px;font-size:.9rem;line-height:1.5}
+.rep-persona-needs span{display:grid;place-items:center;width:26px;height:26px;border-radius:100%;background:#f8e5e1;color:#841b21;font-size:.68rem;font-weight:700}
+.rep-persona-focus{background:#241b1b;color:#fff}
+.rep-persona-focus p,.rep-persona-focus .section-kicker{color:#f4dcd6}
+.rep-workflow{margin-inline:0;margin-bottom:0}
+.rep-workflow h3{margin:0 0 12px;font-size:clamp(22px,3vw,36px);line-height:1.15;letter-spacing:-.045em}
+.rep-map{--map-col:minmax(150px,210px);list-style:none;margin:18px 0 0;padding:clamp(14px,4vw,34px);display:grid;gap:0;border-radius:24px;border:1px solid #e8d9d4;background:linear-gradient(135deg,#fcf2ed,#fffaf4)}
+.rep-map>li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--map-col) minmax(0,1fr);column-gap:22px;min-width:0;align-items:start}
+.rep-map>li:not(:last-child){padding-bottom:19px}
+.rep-map>li:not(:last-child)::after{content:"";width:1px;position:absolute;left:50%;top:42px;bottom:0;background:#b46f67}
+.rep-map>li:not(:last-child)::before{content:"";position:absolute;left:calc(50% - 3px);bottom:1px;width:6px;height:6px;border:solid #b46f67;border-width:0 1px 1px 0;transform:rotate(45deg)}
+.rep-map-node{grid-column:2;grid-row:1;display:flex;align-items:center;gap:8px;z-index:1;min-height:42px;padding:6px 12px;border:1px solid #ecc4bb;border-radius:999px;background:#f8e1dc;color:#491b1a;line-height:1.2;font-size:.87rem}
+.rep-map-node span{display:grid;place-items:center;flex:0 0 24px;height:24px;border-radius:50%;background:#fff;color:#812c29;font-size:.68rem;font-weight:700}
+.rep-map>li:first-child .rep-map-node{background:#332221;color:#fff;border-color:#332221}
+.rep-map-detail{grid-column:3;grid-row:1;position:relative;max-width:300px;padding:7px 0 5px;color:#514a46;font-size:.83rem;line-height:1.45}
+.rep-map-detail::before{content:"";position:absolute;top:21px;left:-22px;width:16px;border-top:1px dashed #b46f67}
+.rep-map>li:nth-child(even) .rep-map-detail{grid-column:1;justify-self:end;text-align:right}
+.rep-map>li:nth-child(even) .rep-map-detail::before{left:auto;right:-22px}
+.rep-map-detail p{margin:0}
+.rep-map-detail a{display:inline-block;margin-top:3px;color:#831d24;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+@media(max-width:670px){
+ .rep-persona-grid{grid-template-columns:minmax(0,1fr)}
+ .rep-map>li{grid-template-columns:minmax(0,1fr);row-gap:5px;padding-left:18px}
+ .rep-map-node{grid-column:1;width:max-content;max-width:100%}
+ .rep-map>li .rep-map-detail,.rep-map>li:nth-child(even) .rep-map-detail{grid-column:1;grid-row:2;justify-self:start;text-align:left;padding:0 4px 1px;max-width:100%}
+ .rep-map-detail::before,.rep-map>li:nth-child(even) .rep-map-detail::before{display:none}
+ .rep-map>li:not(:last-child)::after{left:5px;top:23px;bottom:-14px}
+ .rep-map>li:not(:last-child)::before{left:2px;bottom:-14px}
+ .rep-map-node::before{content:"";position:absolute;left:2px;top:17px;width:7px;height:7px;border-radius:50%;background:#b46f67}
+}
 </style>
 <link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"></head>
 <body>
@@ -670,9 +714,37 @@ button,input,textarea,select{font-family:inherit}
 <section class="section" id="overview"><p class="section-kicker">02 / Project Overview</p><h2>Making data protection<br>easier to manage.</h2><div class="two-col"><p class="lead">Resilix Replicator helps enterprise teams copy data from a source system to a recovery destination and monitor whether those copies are up to date.</p><div class="body-copy"><p>Two questions drove the design: <strong>Have I set up the right job?</strong> and <strong>Which jobs need my attention?</strong> The first needs a view of source, target, replication mode and schedule. The second needs status, alerts and enough context to investigate exceptions.</p><p>I designed the workflows from sign-in through job setup, monitoring, job management and reporting.</p></div></div></section>
 <section class="section" id="information"><p class="section-kicker">03 / Project Information</p><h2>The essentials.</h2><dl class="info-grid"><div class="info-item"><dt>Product</dt><dd>Resilix Replicator</dd></div><div class="info-item"><dt>Worked for / Owner</dt><dd>Perpetuuiti</dd></div><div class="info-item"><dt>Role</dt><dd>Product Designer — UX/UI</dd></div><div class="info-item"><dt>Industry</dt><dd>Cyber Resilience &amp; Disaster Recovery</dd></div><div class="info-item"><dt>Platform</dt><dd>Enterprise Web Application</dd></div><div class="info-item"><dt>Focus</dt><dd>Replication Jobs, Recovery Visibility, Monitoring &amp; Reporting</dd></div><div class="info-item"><dt>My contribution</dt><dd>Information Architecture, User Flows, Interaction Design, UI &amp; Design Handoff</dd></div><div class="info-item"><dt>Scope</dt><dd>Login, Dashboard, Job Setup, Job List, Confirmation &amp; Reports</dd></div></dl></section>
 <section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>Complex infrastructure.<br>Clearer decisions.</h2><p class="lead">A replication job can be valid on paper and still point to the wrong destination or run on the wrong schedule. The design had to keep those choices easy to review, then make problems visible after the job started.</p><div class="two-col"><p><strong>Set up a job:</strong> Make the source and target mapping explicit, guide the user through mode and timing, and give them a checkpoint to review the configuration.</p><p><strong>Operate day to day:</strong> Surface jobs that need attention without noise from healthy ones. Bring job status, latency, alerts and recovery point objective (RPO) indicators into the same workflow. The RPO defines how much recent data loss is acceptable after an outage.</p></div>
+<div class="rep-review-block" id="user-persona" aria-labelledby="user-persona-title">
+<p class="section-kicker">User Persona</p>
+<h3 id="user-persona-title">The infrastructure administrator.</h3>
+<p class="rep-flow-context">A role-based persona grounded in the responsibilities shown in the Replicator screens.</p>
+<div class="rep-persona-grid">
+  <article class="rep-persona-tile rep-persona-profile">
+    <svg viewBox="0 0 270 132" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><rect x="17" y="25" width="90" height="64" rx="9"/><path d="M18 43h88M29 34h2m6 0h2m6 0h2m-15 42 13-12 15 5 13-15 17 7M170 40h17m0 0v42h16"/><rect x="203" y="65" width="45" height="18" rx="5"/><rect x="203" y="89" width="45" height="18" rx="5"/><path d="M213 74h7m-7 24h7M107 57h15"/><circle cx="145" cy="60" r="31" fill="#f9e3df"/><circle cx="145" cy="53" r="9"/><path d="M128 77c0-15 34-15 34 0z"/></g></svg>
+    <div><p class="section-kicker">Primary User</p><h4>Infrastructure Administrator</h4><p>Sets up and monitors replication jobs for the systems the business relies on.</p></div>
+  </article>
+  <article class="rep-persona-tile">
+    <h4>Working context</h4>
+    <dl class="rep-persona-context"><div><dt>During setup</dt><dd>Checks source, destination and schedule before creating the job.</dd></div><div><dt>During monitoring</dt><dd>Scans job health, then investigates warnings and failures.</dd></div><div><dt>During review</dt><dd>Uses job history and reports to explain what happened.</dd></div></dl>
+  </article>
+  <article class="rep-persona-tile">
+    <h4>User goals</h4>
+    <ol class="rep-persona-needs" role="list">
+      <li><span>01</span> Verify the right data is being replicated to the right place.</li>
+      <li><span>02</span> Tell which jobs need attention and why.</li>
+      <li><span>03</span> Manage jobs without changing or deleting the wrong one.</li>
+    </ol>
+  </article>
+  <article class="rep-persona-tile rep-persona-focus">
+    <p class="section-kicker">Key Friction</p><h4>Confidence at setup. Clarity when things go wrong.</h4>
+    <p>A wrong destination is easy to miss in a long form. After setup, a status alone doesn’t explain why a job fell behind.</p>
+  </article>
+</div>
+</div>
 <div class="rep-review-block" id="product-goals" aria-labelledby="product-goals-title">
 <p class="section-kicker">Product Goals</p>
 <h3 id="product-goals-title">Protect the right data. Know when it’s at risk.</h3>
+<p class="rep-flow-context rep-goal-bridge">Each product goal answers the corresponding user goal above: verify the setup, spot risk, and manage jobs safely.</p>
 <div class="feature-grid">
 <article class="feature"><span class="feature-num">01 / Configuration</span><h4>Prevent setup mistakes</h4><p>Make the source, destination and schedule easy to check together before a job is created.</p></article>
 <article class="feature"><span class="feature-num">02 / Recovery readiness</span><h4>Make risks visible</h4><p>Help operators spot warnings and failed jobs, then use replication lag and recovery targets to decide what to investigate.</p></article>
@@ -694,6 +766,33 @@ button,input,textarea,select{font-family:inherit}
 </ol>
 <p class="rep-flow-context"><strong>After setup:</strong> Check the job’s status in Jobs. If it shows a warning or failure, use the performance trends and alerts to investigate. Use Reports to review or export activity for a job or time period.</p>
 </div>
+<figure class="rep-review-block rep-workflow" id="workflow-diagram" aria-labelledby="workflow-diagram-title">
+<figcaption><p class="section-kicker">Workflow Diagram</p>
+<h3 id="workflow-diagram-title">One path through Replicator.</h3>
+<p class="rep-flow-context">An administrator’s journey across five areas of the product. The links open the original design screens.</p></figcaption>
+<ol class="rep-map" role="list">
+  <li>
+    <div class="rep-map-node"><span aria-hidden="true">01</span><strong>Login</strong></div>
+    <div class="rep-map-detail"><p>Sign in to the enterprise workspace.</p></div>
+  </li>
+  <li>
+    <div class="rep-map-node"><span aria-hidden="true">02</span><strong>Dashboard</strong></div>
+    <div class="rep-map-detail"><p>Check replication health. Review alerts and latency when a job shows a warning or failure.</p><a href="assets/replicator/system-health-overview.svg" target="_blank" rel="noopener">View dashboard<span aria-hidden="true"> ↗&#xfe0e;</span></a></div>
+  </li>
+  <li>
+    <div class="rep-map-node"><span aria-hidden="true">03</span><strong>Job Configuration</strong></div>
+    <div class="rep-map-detail"><p>Set job details, map source to target, choose a replication mode, set the schedule, then review.</p><a href="assets/replicator/configure-with-confidence.svg" target="_blank" rel="noopener">View configuration<span aria-hidden="true"> ↗&#xfe0e;</span></a></div>
+  </li>
+  <li>
+    <div class="rep-map-node"><span aria-hidden="true">04</span><strong>Settings</strong></div>
+    <div class="rep-map-detail"><p>Review settings relevant to the replication setup.</p></div>
+  </li>
+  <li>
+    <div class="rep-map-node"><span aria-hidden="true">05</span><strong>Reports</strong></div>
+    <div class="rep-map-detail"><p>Select a date range or job, preview the activity, and export the report.</p><a href="assets/replicator/replication-health.svg" target="_blank" rel="noopener">View report summary<span aria-hidden="true"> ↗&#xfe0e;</span></a></div>
+  </li>
+</ol>
+</figure>
 </section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Why the interface<br>works this way.</h2><p class="lead">Two design decisions shaped the experience: break setup into a sequence, and keep a job’s status separate from the actions that change it.</p>
 <div class="feature-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))">
