@@ -730,7 +730,12 @@ button,input,textarea,select{font-family:inherit}
   </article>
   <article class="rep-persona-tile">
     <h4>Working context</h4>
-    <dl class="rep-persona-context"><div><dt>During setup</dt><dd>Checks source, destination and schedule before creating the job.</dd></div><div><dt>During monitoring</dt><dd>Scans job health, then investigates warnings and failures.</dd></div><div><dt>During review</dt><dd>Uses job history and reports to explain what happened.</dd></div></dl>
+    <dl class="rep-persona-context">
+      <div><dt>Before creating a job</dt><dd>Check which data needs protection, verify the source and target, then review the replication mode and schedule together before creating the job.</dd></div>
+      <div><dt>During routine monitoring</dt><dd>Start at the system health dashboard. Scan job status and recovery-point indicators to see whether copies are staying current and which jobs need a closer look.</dd></div>
+      <div><dt>When a job falls behind</dt><dd>Use alerts, latency trends and job details together to understand whether the job is running late or has failed, and decide what to investigate first.</dd></div>
+      <div><dt>During an operational review</dt><dd>Filter reports by job or date range, check the summary against the detailed records, and export the relevant activity for the review.</dd></div>
+    </dl>
   </article>
   <article class="rep-persona-tile">
     <h4>User goals</h4>
