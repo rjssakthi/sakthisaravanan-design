@@ -590,7 +590,8 @@ button,input,textarea,select{font-family:inherit}
 #showcase .wf-video-stage video{display:block;width:100%;height:auto;max-height:min(68vh,610px);object-fit:contain;border-radius:12px}
 #showcase .wf-video-stage video:focus-visible{outline:3px solid #0963EC;outline-offset:4px}
 </style>
-<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"></head>
+<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"><link rel="stylesheet" href="assets/product-case-additions.css">
+</head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -631,12 +632,39 @@ button,input,textarea,select{font-family:inherit}
 <section class="section" id="information"><p class="section-kicker">03 / Project Information</p><h2>The essentials.</h2><dl class="info-grid">
 <div class="info-item"><dt>Product</dt><dd>Washflinx</dd></div><div class="info-item"><dt>Project type</dt><dd>B2C Mobile Laundry Service</dd></div><div class="info-item"><dt>Worked for</dt><dd>Skyflinx</dd></div><div class="info-item"><dt>Discipline</dt><dd>Product UX/UI</dd></div><div class="info-item"><dt>Role</dt><dd>Product Designer</dd></div><div class="info-item"><dt>Scope</dt><dd>Booking, AI Garment Review &amp; Checkout</dd></div>
 </dl></section>
-<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>Make pickup easy.<br>Keep garment details accurate.</h2><p class="lead">Someone who needs laundry picked up now has different needs from someone booking ahead. Both still need a clear way to tell the service what they are sending and which items need extra care.</p><div class="two-col"><p>Give instant, scheduled and regular bookings distinct entry points so customers spend less time figuring out which path to use.</p><p>Show the AI’s findings on the garment photo and make it easy to change details when the result does not match.</p></div></section>
+<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>Make pickup easy.<br>Keep garment details accurate.</h2><p class="lead">Someone who needs laundry picked up now has different needs from someone booking ahead. Both still need a clear way to tell the service what they are sending and which items need extra care.</p><div class="two-col"><p>Give instant, scheduled and regular bookings distinct entry points so customers spend less time figuring out which path to use.</p><p>Show the AI’s findings on the garment photo and make it easy to change details when the result does not match.</p></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-persona" aria-labelledby="user-persona-title" style="--ux-accent:#2154bc">
+<p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Laundry pickup customer</h3>
+<p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
+<div class="ux-persona-grid">
+<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">LC</span><h4>Laundry pickup customer</h4></article>
+<article class="ux-panel"><h4>Working context</h4><p>Books pickups and flags clothing that needs special attention.</p></article>
+<article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Book around availability</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Flag stains without losing control</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Confirm the order with confidence</span></li></ol></article>
+<article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Make it clear what is being sent for washing, what needs care and what the order costs.</p></article>
+</div></div>
+<div class="ux-case-addon" id="product-goals" aria-labelledby="product-goals-title" style="--ux-accent:#2154bc">
+<p class="ux-addon-label">Product Goals</p><h3 class="ux-addon-title" id="product-goals-title">How the design responds.</h3>
+<p class="ux-addon-intro">Each goal answers the corresponding user need above.</p>
+<div class="ux-goal-grid"><article class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><h4>Book around availability</h4><p>Keep instant and scheduled pickup paths clear.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><h4>Flag stains without losing control</h4><p>Let customers review and edit AI detections before adding clothes to the Bucket.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><h4>Confirm the order with confidence</h4><p>Keep item details, cost and submission status visible.</p></article></div></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="research"><p class="section-kicker">05 / Research &amp; Strategy</p><h2>Design around three<br>customer decisions.</h2><p class="lead">The workflow is organized around when to book, what needs washing and what to verify before payment.</p><div class="feature-grid">
 <article class="feature"><span class="feature-num">01 / Pickup</span><h3>Choose when</h3><p>Support immediate pickup, planning ahead and regular bookings without forcing them into one form.</p></article>
 <article class="feature"><span class="feature-num">02 / Garment care</span><h3>Describe, then verify</h3><p>Use a photo to suggest garment and stain details. Keep manual entry and editing available.</p></article>
 <article class="feature"><span class="feature-num">03 / Checkout</span><h3>Review before paying</h3><p>Give the customer a clear list of items and quantities, a payment choice, and feedback after submission.</p></article>
-</div></section>
+</div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-flow" aria-labelledby="user-flow-title" style="--ux-accent:#2154bc">
+<p class="ux-addon-label">User Flow</p><h3 class="ux-addon-title" id="user-flow-title">The task, step by step.</h3>
+<p class="ux-addon-intro">Choose a pickup option, add garments, check or correct AI stain details when using a photo, then review the Bucket and confirm the order.</p>
+<ol class="ux-task-steps" role="list"><li class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><span>Upload a garment photo</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><span>Check AI stain markers</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><span>Correct or add details</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">04</span><span>Save the garment to the Bucket</span></li></ol></div>
+<div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#2154bc">
+<p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
+<p class="ux-addon-intro">Photo-based stain detection is optional; customers can enter details by hand.</p>
+<ol class="ux-route" role="list"><li>Pickup Options</li><li>Bucket &amp; Photo Upload</li><li>AI Stain Review</li><li>Invoice &amp; Payment</li><li>Order Confirmation</li></ol></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Let AI suggest.<br>Let the customer decide.</h2><p class="lead">Washflinx puts stain markers on the photo and repeats them in a text list. Customers can compare the two, change details or add care notes before saving the item.</p>
 <div class="sequence"><div class="sequence-item"><b>01 · Book</b><small>Choose a pickup option</small></div><div class="sequence-item"><b>02 · Add</b><small>Upload a photo or add items manually</small></div><div class="sequence-item"><b>03 · Review</b><small>Check and correct detected details</small></div><div class="sequence-item"><b>04 · Confirm</b><small>Review the invoice and place the order</small></div></div>
 <div class="susan-mini-ds" id="colour-theory" aria-label="Washflinx colour and typography design system">

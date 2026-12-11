@@ -540,7 +540,8 @@ button,input,textarea,select{font-family:inherit}
  #showcase .prototype-featured .prototype-visual,#showcase .prototype-full .prototype-visual{min-height:200px}
 }
 </style>
-<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"></head>
+<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"><link rel="stylesheet" href="assets/product-case-additions.css">
+</head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -583,11 +584,38 @@ button,input,textarea,select{font-family:inherit}
 <div class="info-item"><dt>Worked for / Owner</dt><dd>Perpetuuiti</dd></div><div class="info-item"><dt>Discipline</dt><dd>Product UX/UI</dd></div>
 <div class="info-item"><dt>Role &amp; responsibilities</dt><dd>To be documented</dd></div><div class="info-item"><dt>Timeline &amp; team</dt><dd>To be documented</dd></div>
 </dl></section>
-<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>The problem behind<br>the experience.</h2><p class="lead">Challenge statement and constraints will be added when the project case study is developed.</p><div class="two-col"><p>Here we will document the actual user problems, business requirements, domain constraints and design priorities for Workflow Configuration CP.</p><p>No challenges or outcomes are assumed before project details are confirmed.</p></div></section>
+<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>The problem behind<br>the experience.</h2><p class="lead">Challenge statement and constraints will be added when the project case study is developed.</p><div class="two-col"><p>Here we will document the actual user problems, business requirements, domain constraints and design priorities for Workflow Configuration CP.</p><p>No challenges or outcomes are assumed before project details are confirmed.</p></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-persona" aria-labelledby="user-persona-title" style="--ux-accent:#6b488e">
+<p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Recovery workflow owner</h3>
+<p class="ux-addon-intro">Intended role based on the project brief. Screens and usability evidence are pending.</p>
+<div class="ux-persona-grid">
+<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">RW</span><h4>Recovery workflow owner</h4></article>
+<article class="ux-panel"><h4>Working context</h4><p>Defines recovery steps and dependencies in Continuity Patrol.</p></article>
+<article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Define the sequence</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>See what depends on each step</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Maintain the plan</span></li></ol></article>
+<article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Keep recovery steps and their dependencies understandable before they’re needed.</p></article>
+</div></div>
+<div class="ux-case-addon" id="product-goals" aria-labelledby="product-goals-title" style="--ux-accent:#6b488e">
+<p class="ux-addon-label">Product Goals</p><h3 class="ux-addon-title" id="product-goals-title">How the design responds.</h3>
+<p class="ux-addon-intro">Each goal answers the corresponding user need above.</p>
+<div class="ux-goal-grid"><article class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><h4>Define the sequence</h4><p>Organize recovery steps as a workflow.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><h4>See what depends on each step</h4><p>Keep dependencies visible when reviewing the plan.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><h4>Maintain the plan</h4><p>Keep the workflow easy to revisit as recovery requirements change.</p></article></div></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="research"><p class="section-kicker">05 / Research &amp; Strategy</p><h2>From understanding<br>to direction.</h2><p class="lead">A dedicated space for verified research and product decisions.</p><div class="feature-grid">
 <article class="feature"><span class="feature-num">01 / Discover</span><h3>Context &amp; users</h3><p>Research findings to be added.</p></article>
 <article class="feature"><span class="feature-num">02 / Define</span><h3>Problem framing</h3><p>Priorities and constraints to be added.</p></article>
-<article class="feature"><span class="feature-num">03 / Design</span><h3>UX strategy</h3><p>Design decisions to be added.</p></article></div></section>
+<article class="feature"><span class="feature-num">03 / Design</span><h3>UX strategy</h3><p>Design decisions to be added.</p></article></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-flow" aria-labelledby="user-flow-title" style="--ux-accent:#6b488e">
+<p class="ux-addon-label">User Flow</p><h3 class="ux-addon-title" id="user-flow-title">Intended task sequence.</h3>
+<p class="ux-addon-intro">Define recovery steps, review how they depend on each other, then manage the workflow over time.</p>
+<ol class="ux-task-steps" role="list"><li class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><span>Define the recovery steps</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><span>Review dependencies</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><span>Manage the workflow</span></li></ol></div>
+<div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#6b488e">
+<p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">Proposed workflow.</h3>
+<p class="ux-addon-intro">This is a functional outline from the project brief, not a verified screen-by-screen flow.</p>
+<ol class="ux-route" role="list"><li>Define Steps</li><li>Review Dependencies</li><li>Manage Workflow</li></ol></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Making the process<br>visible.</h2><p class="lead">Space reserved for the product's actual design process, UI principles, design system, typography and components.</p>
 <div class="sequence"><div class="sequence-item"><b>01 · Discovery</b><small>Content to be added</small></div><div class="sequence-item"><b>02 · UX Architecture</b><small>Content to be added</small></div><div class="sequence-item"><b>03 · Interface Design</b><small>Content to be added</small></div><div class="sequence-item"><b>04 · Validation</b><small>Content to be added</small></div></div></section>
 <section class="section" id="showcase"><p class="section-kicker">07 / Visual Showcase</p><h2>The experience,<br>screen by screen.</h2><p class="lead">The visual showcase follows the approved Connect SUSAN and Replicator composition. Project-specific screenshots will be inserted here.</p>

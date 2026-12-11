@@ -918,7 +918,8 @@ button,input,textarea,select{font-family:inherit}
   #showcase .cv-detail-wide.cv-delete-wide-card .cv-delete-confirm-visual img{max-height:300px}
 }
 </style>
-<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"><style>#hero #project-title .cv-edition{display:block;color:#fff;font-size:.36em;line-height:1.15;letter-spacing:-.035em;margin-top:.38em}</style></head>
+<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"><style>#hero #project-title .cv-edition{display:block;color:#fff;font-size:.36em;line-height:1.15;letter-spacing:-.035em;margin-top:.38em}</style><link rel="stylesheet" href="assets/product-case-additions.css">
+</head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -966,11 +967,38 @@ button,input,textarea,select{font-family:inherit}
 <div class="info-item"><dt>Product language</dt><dd>Soft green palette, status colors, grouped cards and modular navigation</dd></div>
 <div class="info-item"><dt>Timeline</dt><dd>2025 redesign</dd></div></dl></section>
 <section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>Make complex operations<br>feel manageable.</h2><p class="lead">Business continuity work spans status monitoring, multi-level organizational data and recovery plan decisions. The interface needs to make these different tasks understandable without losing the bigger picture.</p>
-<div class="two-col"><p>The supplied designs show users moving between an overview dashboard, organization configuration and a record-based recovery-plan view. Each requires a different information density while sharing a recognizable product structure.</p><p>Clear hierarchy, readable status indicators and confirmation for destructive actions are visible solutions in this interface. Specific user-research findings or measured outcomes have not been supplied.</p></div></section>
+<div class="two-col"><p>The supplied designs show users moving between an overview dashboard, organization configuration and a record-based recovery-plan view. Each requires a different information density while sharing a recognizable product structure.</p><p>Clear hierarchy, readable status indicators and confirmation for destructive actions are visible solutions in this interface. Specific user-research findings or measured outcomes have not been supplied.</p></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-persona" aria-labelledby="user-persona-title" style="--ux-accent:#6135ac">
+<p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Business continuity coordinator</h3>
+<p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
+<div class="ux-persona-grid">
+<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">BC</span><h4>Business continuity coordinator</h4></article>
+<article class="ux-panel"><h4>Working context</h4><p>Reviews continuity readiness across departments and keeps recovery plans current.</p></article>
+<article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Find the right plan</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Understand department context</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Avoid removing the wrong record</span></li></ol></article>
+<article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Find the right plan and owner without losing the organization-wide picture.</p></article>
+</div></div>
+<div class="ux-case-addon" id="product-goals" aria-labelledby="product-goals-title" style="--ux-accent:#6135ac">
+<p class="ux-addon-label">Product Goals</p><h3 class="ux-addon-title" id="product-goals-title">How the design responds.</h3>
+<p class="ux-addon-intro">Each goal answers the corresponding user need above.</p>
+<div class="ux-goal-grid"><article class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><h4>Find the right plan</h4><p>Make search, status and ownership visible together.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><h4>Understand department context</h4><p>Preserve the link from the organization hierarchy to the plan.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><h4>Avoid removing the wrong record</h4><p>Keep editing and confirmed deletion distinct.</p></article></div></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="research"><p class="section-kicker">05 / Research &amp; Strategy</p><h2>Structure information<br>around decisions.</h2><p class="lead">The interface organizes the domain into distinct views for monitoring, navigation and management. These are design patterns evident in the supplied screens, rather than claims of a documented research study.</p>
 <div class="feature-grid"><article class="feature"><span class="feature-num">01 / Visibility</span><h3>Understand continuity status</h3><p>Business continuity summaries, BIA indicators, KPI progress, organizational counts and calendar information appear together on the dashboard.</p></article>
 <article class="feature"><span class="feature-num">02 / Structure</span><h3>Map the organization</h3><p>Switch between connected organization hierarchy and cards for business units, departments and other organizational levels.</p></article>
-<article class="feature"><span class="feature-num">03 / Action</span><h3>Review and manage records</h3><p>Recovery plans appear with searchable columns, owners, statuses and dedicated edit or delete actions.</p></article></div></section>
+<article class="feature"><span class="feature-num">03 / Action</span><h3>Review and manage records</h3><p>Recovery plans appear with searchable columns, owners, statuses and dedicated edit or delete actions.</p></article></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-flow" aria-labelledby="user-flow-title" style="--ux-accent:#6135ac">
+<p class="ux-addon-label">User Flow</p><h3 class="ux-addon-title" id="user-flow-title">The task, step by step.</h3>
+<p class="ux-addon-intro">Open the continuity summary, choose the relevant department, then find and review a recovery plan by owner or status.</p>
+<ol class="ux-task-steps" role="list"><li class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><span>Open Recovery Plans</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><span>Find the right plan</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><span>Verify owner and status</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">04</span><span>Edit or confirm deletion, as needed</span></li></ol></div>
+<div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#6135ac">
+<p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
+
+<ol class="ux-route" role="list"><li>Continuity Summary</li><li>Organization Hierarchy</li><li>Department View</li><li>Recovery Plans</li><li>Edit or Confirm Delete</li></ol></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>A consistent language<br>across complex workflows.</h2><p class="lead">The screens share rounded containers, pill-based navigation, green action accents and card-based information, adapting the level of detail to each workflow.</p>
 <div class="sequence"><div class="sequence-item"><b>01 · Entry experience</b><small>Branded login and sign-up interface</small></div><div class="sequence-item"><b>02 · Operational overview</b><small>BCM dashboard, key indicators and calendar</small></div><div class="sequence-item"><b>03 · Organization navigation</b><small>Hierarchy view, grouped cards and department grid</small></div><div class="sequence-item"><b>04 · Record actions</b><small>Recovery plans, status states and delete confirmation</small></div></div>
 <div class="cv-principles"><div><span>01</span><strong>Hierarchy first</strong><p>Distinct levels for organization, business unit, department and members.</p></div><div><span>02</span><strong>Status at a glance</strong><p>Waiting, Approved and Rejected states are visually separated.</p></div><div><span>03</span><strong>Intentional actions</strong><p>Critical deletion requires explicit Cancel or Confirm choice.</p></div></div></section>

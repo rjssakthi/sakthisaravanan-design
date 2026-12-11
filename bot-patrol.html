@@ -570,7 +570,8 @@ button,input,textarea,select{font-family:inherit}
 .bp-case .note{border-left-color:#147d92}
 .bp-case .note-label{color:#136378}
 @media(max-width:700px){.bp-style-grid{grid-template-columns:1fr}.bp-case .section{padding-block:58px}#hero .hero-footer>span{display:none}#hero #project-title{font-size:clamp(3rem,12vw,5rem)}}
-</style><link rel="stylesheet" href="assets/feature-screen-cards.css"></head>
+</style><link rel="stylesheet" href="assets/feature-screen-cards.css"><link rel="stylesheet" href="assets/product-case-additions.css">
+</head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -613,6 +614,30 @@ button,input,textarea,select{font-family:inherit}
 <section class="section" id="overview"><p class="section-kicker">02 / Overview &amp; Scope</p><h2>An overview first. A comparison when needed.</h2>
 <div class="two-col"><p class="lead">I designed two views for Bot Patrol Indonesia through Perpetuuiti. My contribution was limited to the dashboard and vehicle comparison, not the rest of the product.</p><div class="body-copy"><p>The dashboard puts camera status, crowd and vehicle activity, plate-recognition snapshots, and alerts in one view. The comparison opens on top of it, giving operators room to examine vehicle counts by time and category without leaving the dashboard.</p></div></div>
 </section>
+
+<!-- Added portfolio structure -->
+<div class="ux-case-addon ux-case-standalone" id="user-persona" aria-labelledby="user-persona-title" style="--ux-accent:#126f63">
+<p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Camera monitoring operator</h3>
+<p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
+<div class="ux-persona-grid">
+<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">CM</span><h4>Camera monitoring operator</h4></article>
+<article class="ux-panel"><h4>Working context</h4><p>Scans the monitoring dashboard and compares vehicle activity in the Indonesia deployment design.</p></article>
+<article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>See activity at a glance</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Compare vehicle activity</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Review details in context</span></li></ol></article>
+<article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Move from a quick scan to a more detailed comparison without losing sight of the dashboard context.</p></article>
+</div></div>
+<div class="ux-case-addon ux-case-standalone" id="product-goals" aria-labelledby="product-goals-title" style="--ux-accent:#126f63">
+<p class="ux-addon-label">Product Goals</p><h3 class="ux-addon-title" id="product-goals-title">How the design responds.</h3>
+<p class="ux-addon-intro">Each goal answers the corresponding user need above.</p>
+<div class="ux-goal-grid"><article class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><h4>See activity at a glance</h4><p>Keep cameras, counts and alerts visible in the monitoring view.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><h4>Compare vehicle activity</h4><p>Group comparisons by time and vehicle category.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><h4>Review details in context</h4><p>Place the comparison in an overlay on the dashboard.</p></article></div></div>
+<div class="ux-case-addon ux-case-standalone" id="user-flow" aria-labelledby="user-flow-title" style="--ux-accent:#126f63">
+<p class="ux-addon-label">User Flow</p><h3 class="ux-addon-title" id="user-flow-title">The task, step by step.</h3>
+<p class="ux-addon-intro">Scan the dashboard, open Vehicle Comparison and compare the displayed activity by time and category. The scope covers these two designed views.</p>
+<ol class="ux-task-steps" role="list"><li class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><span>Scan camera activity</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><span>Open Vehicle Comparison</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><span>Compare by hour and vehicle type</span></li></ol></div>
+<div class="ux-case-addon ux-case-standalone" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#126f63">
+<p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
+<p class="ux-addon-intro">The scope is the monitoring dashboard and its vehicle comparison overlay.</p>
+<ol class="ux-route" role="list"><li>Monitoring Dashboard</li><li>Vehicle Comparison</li><li>Time &amp; Category Review</li></ol></div>
+<!-- End added portfolio structure -->
 <section class="section" id="showcase"><p class="section-kicker">03 / Workflow &amp; Screens</p><h2>Scan the dashboard. Look closer at traffic.</h2><div class="bp-showcase">
 <figure class="bp-panel feature-screen-card" id="dashboard-design"><figcaption><span class="gallery-num">01 / MONITORING DASHBOARD</span><h3>See what’s happening across cameras.</h3><p>Camera status sits next to a crowd view and time comparison. Vehicle counts, plate-recognition snapshots, and an alert list let operators scan different signals from the same workspace.</p><a class="bp-expand" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener">Open full-size dashboard ↗</a></figcaption><a class="bp-image feature-screen-media" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener" aria-label="Open full-size monitoring dashboard"><img src="assets/bot-patrol-indonesia/dashboard.webp" width="2048" height="1088" alt="Dashboard showing camera status, crowd comparison, vehicle counts, plate snapshots, and alerts" loading="lazy" decoding="async"></a></figure>
 <figure class="bp-panel feature-screen-card" id="vehicle-comparison"><figcaption><span class="gallery-num">02 / VEHICLE COMPARISON</span><h3>Compare traffic without leaving the dashboard.</h3><p>A stacked chart breaks down vehicle counts by hour and type. The summary calls out peak traffic, quieter periods, and the most and least common vehicle categories. The dimmed dashboard keeps the comparison in context.</p><a class="bp-expand" href="assets/bot-patrol-indonesia/comparison.webp" target="_blank" rel="noopener">Open full-size comparison ↗</a></figcaption><a class="bp-image feature-screen-media" href="assets/bot-patrol-indonesia/comparison.webp" target="_blank" rel="noopener" aria-label="Open full-size vehicle comparison"><img src="assets/bot-patrol-indonesia/comparison.webp" width="2048" height="1088" alt="Vehicle comparison overlay with a stacked hourly chart and four traffic summaries" loading="lazy" decoding="async"></a></figure>

@@ -576,7 +576,8 @@ button,input,textarea,select{font-family:inherit}
 @media(max-width:430px){#process #colour-theory .susan-mini-tile{aspect-ratio:auto;min-height:148px}#process #colour-theory .susan-mini-weights small{font-size:9px}}
 @media(max-width:350px){#process #colour-theory .susan-mini-grid{grid-template-columns:minmax(0,1fr)}}
 </style>
-<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"></head>
+<link rel="stylesheet" href="assets/case-study-navigation.css"><link rel="stylesheet" href="assets/product-case-heroes.css"><link rel="stylesheet" href="assets/product-case-additions.css">
+</head>
 <body>
 <header class="topbar" id="portfolio-header"><div class="logo">Sakthi<br>Saravanan</div><button id="dashboard" type="button">Dashboard View</button></header>
 <nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -615,11 +616,38 @@ button,input,textarea,select{font-family:inherit}
 <div class="hero-footer"><dl class="case-hero-summary"><div><dt>Category</dt><dd>Product UX/UI</dd></div><div><dt>Project</dt><dd>Dashboard Design Concept</dd></div><div><dt>Focus</dt><dd>Light &amp; Dark Themes</dd></div></dl><span>Scroll to explore ↓</span></div></div></section>
 <section class="section" id="overview"><p class="section-kicker">02 / Project Overview</p><h2>One workspace for<br>camera operations.</h2><div class="two-col"><p class="lead">Pactronics explores how monitoring teams could keep track of cameras and review incidents in the same dashboard.</p><div class="body-copy"><p>The concept brings together a live camera preview, camera counts, recent activity, vehicle entries and people-flow trends. The screens shown here cover sign-in and two dashboard themes.</p></div></div></section>
 <section class="section" id="information"><p class="section-kicker">03 / Project Information</p><h2>The essentials.</h2><dl class="info-grid"><div class="info-item"><dt>Product</dt><dd>Pactronics</dd></div><div class="info-item"><dt>Project type</dt><dd>Product Design Concept</dd></div><div class="info-item"><dt>Market focus</dt><dd>India</dd></div><div class="info-item"><dt>Discipline</dt><dd>Product UX/UI</dd></div><div class="info-item"><dt>Role</dt><dd>Product Designer</dd></div><div class="info-item"><dt>Reference</dt><dd>BOT Patrol</dd></div></dl></section>
-<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>Make incidents easy to spot<br>without losing context.</h2><p class="lead">A monitoring dashboard needs to separate what requires attention now from the counts and trends an operator might check later.</p><div class="two-col"><p>Keep the live camera and alert list together so the operator can see which feed an event came from.</p><p>Keep key panels in the same position across light and dark themes so switching themes does not change where the operator looks.</p></div></section>
+<section class="section" id="challenge"><p class="section-kicker">04 / The Challenge</p><h2>Make incidents easy to spot<br>without losing context.</h2><p class="lead">A monitoring dashboard needs to separate what requires attention now from the counts and trends an operator might check later.</p><div class="two-col"><p>Keep the live camera and alert list together so the operator can see which feed an event came from.</p><p>Keep key panels in the same position across light and dark themes so switching themes does not change where the operator looks.</p></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-persona" aria-labelledby="user-persona-title" style="--ux-accent:#275287">
+<p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Monitoring dashboard operator</h3>
+<p class="ux-addon-intro">Intended role for the dashboard concept. This is a role-based persona, not interview evidence.</p>
+<div class="ux-persona-grid">
+<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">MO</span><h4>Monitoring dashboard operator</h4></article>
+<article class="ux-panel"><h4>Working context</h4><p>Checks camera activity and alerts in a dashboard concept for an India-focused use case.</p></article>
+<article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Enter the workspace clearly</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Find activity that needs attention</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Recognize the same interface in either theme</span></li></ol></article>
+<article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Keep key signals easy to find in both the light and dark dashboard designs.</p></article>
+</div></div>
+<div class="ux-case-addon" id="product-goals" aria-labelledby="product-goals-title" style="--ux-accent:#275287">
+<p class="ux-addon-label">Product Goals</p><h3 class="ux-addon-title" id="product-goals-title">How the design responds.</h3>
+<p class="ux-addon-intro">Each goal answers the corresponding user need above.</p>
+<div class="ux-goal-grid"><article class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><h4>Enter the workspace clearly</h4><p>Keep sign-in separate from dashboard tasks.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><h4>Find activity that needs attention</h4><p>Give alerts and monitoring summaries visible positions.</p></article><article class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><h4>Recognize the same interface in either theme</h4><p>Keep the dashboard hierarchy stable across light and dark designs.</p></article></div></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="research"><p class="section-kicker">05 / Research &amp; Strategy</p><h2>Organize the dashboard<br>around operator decisions.</h2><p class="lead">BOT Patrol was the product reference. The design explored three decisions the dashboard should support.</p><div class="feature-grid">
 <article class="feature"><span class="feature-num">01 / Monitor</span><h3>See what is live</h3><p>Pair the camera preview with feed selection and incident counts.</p></article>
 <article class="feature"><span class="feature-num">02 / Review</span><h3>Find what needs attention</h3><p>Group alerts by type and keep recent event previews close to the review action.</p></article>
-<article class="feature"><span class="feature-num">03 / Compare</span><h3>Read activity over time</h3><p>Keep vehicle entry records and people-flow trends separate from live alerts.</p></article></div></section>
+<article class="feature"><span class="feature-num">03 / Compare</span><h3>Read activity over time</h3><p>Keep vehicle entry records and people-flow trends separate from live alerts.</p></article></div>
+<!-- Added portfolio structure -->
+<div class="ux-case-addon" id="user-flow" aria-labelledby="user-flow-title" style="--ux-accent:#275287">
+<p class="ux-addon-label">User Flow</p><h3 class="ux-addon-title" id="user-flow-title">The task, step by step.</h3>
+<p class="ux-addon-intro">Sign in, scan the monitoring overview, then review alerts and activity trends. The light and dark screens are design variants of the same dashboard.</p>
+<ol class="ux-task-steps" role="list"><li class="ux-panel"><span class="ux-badge" aria-hidden="true">01</span><span>Open the monitoring dashboard</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">02</span><span>Check the camera preview</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">03</span><span>Scan event alerts</span></li><li class="ux-panel"><span class="ux-badge" aria-hidden="true">04</span><span>Review activity trends</span></li></ol></div>
+<div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#275287">
+<p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
+<p class="ux-addon-intro">The light and dark screens present the same workflow.</p>
+<ol class="ux-route" role="list"><li>Login</li><li>Dashboard Overview</li><li>Activity &amp; Alerts</li></ol></div>
+<!-- End added portfolio structure -->
+</section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Two themes.<br>One information hierarchy.</h2><p class="lead">The light and dark versions keep the same panel order and use blue for selection and primary actions, so the workspace stays familiar when the theme changes.</p>
 <div class="sequence"><div class="sequence-item"><b>01 · Set the hierarchy</b><small>Separate live feeds, events and trends</small></div><div class="sequence-item"><b>02 · Group information</b><small>Give each dashboard panel one job</small></div><div class="sequence-item"><b>03 · Explore themes</b><small>Keep panel positions consistent</small></div></div>
 <div class="susan-mini-ds" id="colour-theory" aria-label="Pactronics colour and typography design system">

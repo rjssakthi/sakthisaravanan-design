@@ -1,0 +1,30 @@
+/* Additive case-study sections: shared layout, inherited typography. */
+.ux-case-addon{--ux-ink:#211d1c;--ux-copy:#514a46;--ux-paper:#fffdfb;--ux-line:#e6dfd8;box-sizing:border-box;min-width:0;color:var(--ux-ink);margin-block:clamp(36px,6vw,70px);scroll-margin-top:104px}
+.ux-case-addon,.ux-case-addon *{box-sizing:border-box}
+.ux-case-addon:last-child{margin-bottom:0}
+.ux-case-addon.ux-case-standalone{width:min(calc(100% - 44px),1100px);margin-inline:auto}
+.ux-case-addon .ux-addon-label{color:var(--ux-accent,#712f38);font-size:.7rem;font-weight:750;line-height:1.35;letter-spacing:.15em;text-transform:uppercase;margin:0 0 8px}
+.ux-case-addon .ux-addon-title{color:var(--ux-ink);font-size:clamp(22px,3vw,36px);line-height:1.13;letter-spacing:-.045em;margin:0 0 13px;max-width:30ch}
+.ux-case-addon .ux-addon-intro{color:var(--ux-copy);max-width:76ch;font-size:.9rem;line-height:1.55;margin:0 0 18px}
+.ux-case-addon .ux-persona-grid,.ux-case-addon .ux-goal-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0}
+.ux-case-addon .ux-goal-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.ux-case-addon .ux-panel{min-width:0;padding:clamp(16px,2.7vw,28px);border:1px solid var(--ux-line);border-radius:20px;background:var(--ux-paper);margin:0}
+.ux-case-addon .ux-panel h4{color:var(--ux-ink);font-size:clamp(16px,1.8vw,21px);line-height:1.24;letter-spacing:-.023em;margin:0 0 8px}
+.ux-case-addon .ux-panel p{color:var(--ux-copy);font-size:.89rem;line-height:1.5;margin:0}
+.ux-case-addon .ux-role-panel{background:#f7f1ed;background:color-mix(in srgb,var(--ux-accent) 8%,#fffaf6)}
+.ux-case-addon .ux-focus-panel{background:#2b2323;background:color-mix(in srgb,var(--ux-accent) 22%,#241a1d);border-color:transparent}
+.ux-case-addon .ux-focus-panel h4,.ux-case-addon .ux-focus-panel p{color:white}
+.ux-case-addon .ux-monogram,.ux-case-addon .ux-badge{display:inline-grid;place-items:center;min-width:26px;min-height:26px;padding:2px 5px;border-radius:50%;background:#efebfa;background:color-mix(in srgb,var(--ux-accent) 12%,white);color:var(--ux-accent);font-size:.7rem;line-height:1;font-weight:750}
+.ux-case-addon .ux-monogram{width:44px;height:44px;font-size:.87rem;margin-bottom:13px;background:white;border:1px solid var(--ux-line)}
+.ux-case-addon .ux-needs,.ux-case-addon .ux-task-steps,.ux-case-addon .ux-route{list-style:none;margin:0;padding:0}
+.ux-case-addon .ux-needs{display:grid;gap:8px}
+.ux-case-addon .ux-needs li{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;align-items:start;color:var(--ux-copy);font-size:.89rem;line-height:1.45}
+.ux-case-addon .ux-goal-grid .ux-badge{margin-bottom:8px}
+.ux-case-addon .ux-task-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:10px}
+.ux-case-addon .ux-task-steps li{display:flex;flex-direction:column;gap:6px;align-items:start;color:var(--ux-ink);font-size:.84rem;line-height:1.35;padding:14px}
+.ux-case-addon .ux-route{display:grid;justify-items:center;background:#fdf7f2;background:color-mix(in srgb,var(--ux-accent) 5%,#fffcf8);border:1px solid var(--ux-line);border-radius:20px;padding:20px;gap:20px}
+.ux-case-addon .ux-route li{position:relative;text-align:center;color:var(--ux-ink);font-weight:700;font-size:.85rem;line-height:1.3;background:white;border:1px solid var(--ux-line);border-radius:999px;padding:8px 14px;width:min(100%,300px)}
+.ux-case-addon .ux-route li:first-child{background:var(--ux-accent);border-color:var(--ux-accent);color:white}
+.ux-case-addon .ux-route li:not(:last-child)::after{content:"";position:absolute;top:100%;left:50%;height:17px;border-left:1px solid var(--ux-accent)}
+.ux-case-addon .ux-route li:not(:last-child)::before{content:"";position:absolute;left:calc(50% - 3px);bottom:-17px;width:6px;height:6px;border-right:1px solid var(--ux-accent);border-bottom:1px solid var(--ux-accent);transform:rotate(45deg)}
+@media(max-width:620px){.ux-case-addon .ux-persona-grid,.ux-case-addon .ux-goal-grid,.ux-case-addon .ux-task-steps{grid-template-columns:minmax(0,1fr)}.ux-case-addon .ux-task-steps li{display:grid;grid-template-columns:26px minmax(0,1fr);align-items:center;gap:10px}.ux-case-addon.ux-case-standalone{width:calc(100% - 34px)}}
