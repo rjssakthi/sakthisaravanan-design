@@ -61,3 +61,10 @@
 .ux-case-addon .ux-map-detail a>span{display:inline-block;position:relative;width:.64rem;height:.64rem;margin-left:2px;font-size:0;vertical-align:-.01em}
 .ux-case-addon .ux-map-detail a>span::before{content:"";position:absolute;right:0;top:0;width:.36rem;height:.36rem;border:solid currentColor;border-width:1px 1px 0 0}
 .ux-case-addon .ux-map-detail a>span::after{content:"";position:absolute;bottom:1px;left:1px;width:.68rem;border-top:1px solid currentColor;transform:rotate(-45deg);transform-origin:left center}
+
+/* Give persona context and design friction the same detail as Replicator. */
+.ux-case-addon .ux-context-list{display:grid;gap:14px;margin:15px 0 0;padding:0}
+.ux-case-addon .ux-context-list>div{border-left:3px solid color-mix(in srgb,var(--ux-accent) 32%,white);padding:0 0 0 11px}
+.ux-case-addon .ux-context-list dt{color:var(--ux-ink);font-size:.86rem;font-weight:750;line-height:1.35;margin:0 0 4px}
+.ux-case-addon .ux-context-list dd{color:var(--ux-copy);font-size:.86rem;line-height:1.5;margin:0}
+.ux-case-addon .ux-focus-panel .ux-focus-headline{font-weight:750;font-size:clamp(16px,1.7vw,22px);line-height:1.27;letter-spacing:-.022em;margin:0 0 8px}
