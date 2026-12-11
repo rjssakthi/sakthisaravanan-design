@@ -630,7 +630,7 @@ button,input,textarea,select{font-family:inherit}
 <p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">FMCG pre-seller</h3>
 <p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
 <div class="ux-persona-grid">
-<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">PS</span><h4>FMCG pre-seller</h4></article>
+<article class="ux-panel ux-role-panel"><figure class="ux-persona-photo"><img src="assets/product-personas/hul-salesflow.webp" alt="AI-generated portrait representing this fictional role-based persona" loading="lazy" decoding="async"><figcaption>AI-generated persona portrait</figcaption></figure><h4>FMCG pre-seller</h4></article>
 <article class="ux-panel"><h4>Working context</h4><p>Visits 30–40 stores on an assigned route and records orders for a distributor.</p></article>
 <article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Find the next outlet quickly</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Keep taking orders offline</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Review before sending</span></li></ol></article>
 <article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Capture orders even without connectivity and stay in control of what gets submitted.</p></article>
@@ -650,7 +650,13 @@ button,input,textarea,select{font-family:inherit}
 <div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#2050a5">
 <p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
 <p class="ux-addon-intro">Offline capture is conditional. Sync starts only after the pre-seller confirms.</p>
-<ol class="ux-route" role="list"><li>Daily Route</li><li>Store Details</li><li>Product Catalog</li><li>Offline Capture</li><li>Review, Confirm &amp; Sync</li></ol></div>
+<ol class="ux-map" role="list">
+<li><div class="ux-map-node"><span aria-hidden="true">01</span><strong>Daily Route</strong></div><div class="ux-map-detail"><p>Open the assigned route and find the next outlet.</p><a href="assets/hul-salesflow/card-route-v2.webp" target="_blank" rel="noopener">View daily route <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">02</span><strong>Store Details</strong></div><div class="ux-map-detail"><p>Check store details before starting the order.</p><a href="assets/hul-salesflow/card-store-v2.webp" target="_blank" rel="noopener">View store details <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">03</span><strong>Product Catalog</strong></div><div class="ux-map-detail"><p>Select products and capture quantities for the outlet.</p><a href="assets/hul-salesflow/card-catalog-v2.webp" target="_blank" rel="noopener">View product catalog <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">04</span><strong>Offline Capture</strong></div><div class="ux-map-detail"><p>When there’s no signal, capture and save the order offline.</p><a href="assets/hul-salesflow/card-offline-v2.webp" target="_blank" rel="noopener">View offline capture <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">05</span><strong>Review, Confirm &amp; Sync</strong></div><div class="ux-map-detail"><p>Once connected, review the order and confirm before it syncs.</p><a href="assets/hul-salesflow/card-summary-v2.webp" target="_blank" rel="noopener">View order review <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+</ol></div>
 <!-- End added portfolio structure -->
 </section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Save offline. Confirm online.</h2><p class="lead">Reconnecting doesn’t send an order by itself. Once the pre-seller reviews the saved order and confirms it, SalesFlow uploads it to the database automatically.</p>

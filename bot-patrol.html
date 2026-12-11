@@ -620,7 +620,7 @@ button,input,textarea,select{font-family:inherit}
 <p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Camera monitoring operator</h3>
 <p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
 <div class="ux-persona-grid">
-<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">CM</span><h4>Camera monitoring operator</h4></article>
+<article class="ux-panel ux-role-panel"><figure class="ux-persona-photo"><img src="assets/product-personas/bot-patrol.webp" alt="AI-generated portrait representing this fictional role-based persona" loading="lazy" decoding="async"><figcaption>AI-generated persona portrait</figcaption></figure><h4>Camera monitoring operator</h4></article>
 <article class="ux-panel"><h4>Working context</h4><p>Scans the monitoring dashboard and compares vehicle activity in the Indonesia deployment design.</p></article>
 <article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>See activity at a glance</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Compare vehicle activity</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Review details in context</span></li></ol></article>
 <article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Move from a quick scan to a more detailed comparison without losing sight of the dashboard context.</p></article>
@@ -636,7 +636,11 @@ button,input,textarea,select{font-family:inherit}
 <div class="ux-case-addon ux-case-standalone" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#126f63">
 <p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
 <p class="ux-addon-intro">The scope is the monitoring dashboard and its vehicle comparison overlay.</p>
-<ol class="ux-route" role="list"><li>Monitoring Dashboard</li><li>Vehicle Comparison</li><li>Time &amp; Category Review</li></ol></div>
+<ol class="ux-map" role="list">
+<li><div class="ux-map-node"><span aria-hidden="true">01</span><strong>Monitoring Dashboard</strong></div><div class="ux-map-detail"><p>Scan camera activity, counts and alerts in the monitoring view.</p><a href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener">View monitoring dashboard <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">02</span><strong>Vehicle Comparison</strong></div><div class="ux-map-detail"><p>Open the comparison overlay without leaving the dashboard context.</p><a href="assets/bot-patrol-indonesia/comparison.webp" target="_blank" rel="noopener">View vehicle comparison <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">03</span><strong>Time &amp; Category Review</strong></div><div class="ux-map-detail"><p>Review the chart and summaries by time and vehicle type.</p></div></li>
+</ol></div>
 <!-- End added portfolio structure -->
 <section class="section" id="showcase"><p class="section-kicker">03 / Workflow &amp; Screens</p><h2>Scan the dashboard. Look closer at traffic.</h2><div class="bp-showcase">
 <figure class="bp-panel feature-screen-card" id="dashboard-design"><figcaption><span class="gallery-num">01 / MONITORING DASHBOARD</span><h3>See what’s happening across cameras.</h3><p>Camera status sits next to a crowd view and time comparison. Vehicle counts, plate-recognition snapshots, and an alert list let operators scan different signals from the same workspace.</p><a class="bp-expand" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener">Open full-size dashboard ↗</a></figcaption><a class="bp-image feature-screen-media" href="assets/bot-patrol-indonesia/dashboard.webp" target="_blank" rel="noopener" aria-label="Open full-size monitoring dashboard"><img src="assets/bot-patrol-indonesia/dashboard.webp" width="2048" height="1088" alt="Dashboard showing camera status, crowd comparison, vehicle counts, plate snapshots, and alerts" loading="lazy" decoding="async"></a></figure>

@@ -638,7 +638,7 @@ button,input,textarea,select{font-family:inherit}
 <p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Laundry pickup customer</h3>
 <p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
 <div class="ux-persona-grid">
-<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">LC</span><h4>Laundry pickup customer</h4></article>
+<article class="ux-panel ux-role-panel"><figure class="ux-persona-photo"><img src="assets/product-personas/washflinx.webp" alt="AI-generated portrait representing this fictional role-based persona" loading="lazy" decoding="async"><figcaption>AI-generated persona portrait</figcaption></figure><h4>Laundry pickup customer</h4></article>
 <article class="ux-panel"><h4>Working context</h4><p>Books pickups and flags clothing that needs special attention.</p></article>
 <article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Book around availability</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Flag stains without losing control</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Confirm the order with confidence</span></li></ol></article>
 <article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Make it clear what is being sent for washing, what needs care and what the order costs.</p></article>
@@ -662,7 +662,13 @@ button,input,textarea,select{font-family:inherit}
 <div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#2154bc">
 <p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
 <p class="ux-addon-intro">Photo-based stain detection is optional; customers can enter details by hand.</p>
-<ol class="ux-route" role="list"><li>Pickup Options</li><li>Bucket &amp; Photo Upload</li><li>AI Stain Review</li><li>Invoice &amp; Payment</li><li>Order Confirmation</li></ol></div>
+<ol class="ux-map" role="list">
+<li><div class="ux-map-node"><span aria-hidden="true">01</span><strong>Pickup Options</strong></div><div class="ux-map-detail"><p>Choose instant pickup or schedule a collection.</p><a href="assets/washflinx-product/home-mockup.png" target="_blank" rel="noopener">View pickup options <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">02</span><strong>Bucket &amp; Photo Upload</strong></div><div class="ux-map-detail"><p>Add clothing to the Bucket; use a photo when helpful.</p><a href="assets/washflinx-product/bucket-mockup.png" target="_blank" rel="noopener">View Bucket <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">03</span><strong>AI Stain Review</strong></div><div class="ux-map-detail"><p>Review the detected stains and correct the details if needed.</p><a href="assets/washflinx-product/ai-2-mockup.png" target="_blank" rel="noopener">View stain review <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">04</span><strong>Invoice &amp; Payment</strong></div><div class="ux-map-detail"><p>Check the order summary and price before payment.</p></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">05</span><strong>Order Confirmation</strong></div><div class="ux-map-detail"><p>Confirm the order and check its submission state.</p></div></li>
+</ol></div>
 <!-- End added portfolio structure -->
 </section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Let AI suggest.<br>Let the customer decide.</h2><p class="lead">Washflinx puts stain markers on the photo and repeats them in a text list. Customers can compare the two, change details or add care notes before saving the item.</p>

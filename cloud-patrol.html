@@ -620,7 +620,7 @@ button,input,textarea,select{font-family:inherit}
 <p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Cloud recovery operator</h3>
 <p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
 <div class="ux-persona-grid">
-<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">CR</span><h4>Cloud recovery operator</h4></article>
+<article class="ux-panel ux-role-panel"><figure class="ux-persona-photo"><img src="assets/product-personas/cloud-patrol.webp" alt="AI-generated portrait representing this fictional role-based persona" loading="lazy" decoding="async"><figcaption>AI-generated persona portrait</figcaption></figure><h4>Cloud recovery operator</h4></article>
 <article class="ux-panel"><h4>Working context</h4><p>Checks regional job health and coordinates instance recovery when needed.</p></article>
 <article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Spot a job that needs attention</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Choose a usable recovery point</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Verify the destination</span></li></ol></article>
 <article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Recover the right EC2 instance from the right snapshot without confusing the source and target.</p></article>
@@ -640,7 +640,13 @@ button,input,textarea,select{font-family:inherit}
 <div class="ux-case-addon" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#385cb0">
 <p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
 
-<ol class="ux-route" role="list"><li>Regional Health</li><li>Cloud Profile</li><li>EC2 Source</li><li>Snapshot &amp; Target</li><li>Restore Progress</li></ol></div>
+<ol class="ux-map" role="list">
+<li><div class="ux-map-node"><span aria-hidden="true">01</span><strong>Regional Health</strong></div><div class="ux-map-detail"><p>Check regional coverage and find jobs that need attention.</p><a href="assets/cloud-patrol-case/dashboard.webp" target="_blank" rel="noopener">View regional dashboard <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">02</span><strong>Cloud Profile</strong></div><div class="ux-map-detail"><p>Create or select the profile for the source environment.</p><a href="assets/cloud-patrol-case/profile.webp" target="_blank" rel="noopener">View cloud profiles <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">03</span><strong>EC2 Source</strong></div><div class="ux-map-detail"><p>Choose the service, region and EC2 instance to recover.</p><a href="assets/cloud-patrol-case/instance.webp" target="_blank" rel="noopener">View instance selection <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">04</span><strong>Snapshot &amp; Target</strong></div><div class="ux-map-detail"><p>Select or create a snapshot, then set and verify the target profile.</p><a href="assets/cloud-patrol-case/target.webp" target="_blank" rel="noopener">View target configuration <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">05</span><strong>Restore Progress</strong></div><div class="ux-map-detail"><p>Start the restore and track whether it’s in progress, completed or cancelled.</p><a href="assets/cloud-patrol-case/status.webp" target="_blank" rel="noopener">View recovery status <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+</ol></div>
 <!-- End added portfolio structure -->
 </section>
 <section class="section" id="process"><p class="section-kicker">06 / Design Process</p><h2>Show the next choice when it matters.</h2><p class="lead">The restore dialog changes as the operator chooses a snapshot path. One state offers snapshot creation; another exposes a list of recovery points. A separate target profile holds instance and network settings.</p><div class="susan-mini-ds" id="colour-theory" aria-label="Cloud Patrol visual language" style="--specimen-font:'SF Pro Display',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--specimen-accent:#565ED3"><div class="susan-mini-head"><span>Cloud Patrol / Visual language</span><p>Colour Theory · SF Pro Display Typography</p></div><div class="susan-mini-grid">

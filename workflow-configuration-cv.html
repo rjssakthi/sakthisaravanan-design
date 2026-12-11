@@ -606,7 +606,7 @@ button,input,textarea,select{font-family:inherit}
 <p class="ux-addon-label">User Persona</p><h3 class="ux-addon-title" id="user-persona-title">Continuity workflow planner</h3>
 <p class="ux-addon-intro">Role-based persona grounded in the tasks shown in this case study.</p>
 <div class="ux-persona-grid">
-<article class="ux-panel ux-role-panel"><span class="ux-monogram" aria-hidden="true">CW</span><h4>Continuity workflow planner</h4></article>
+<article class="ux-panel ux-role-panel"><figure class="ux-persona-photo"><img src="assets/product-personas/workflow-configuration-cv.webp" alt="AI-generated portrait representing this fictional role-based persona" loading="lazy" decoding="async"><figcaption>AI-generated persona portrait</figcaption></figure><h4>Continuity workflow planner</h4></article>
 <article class="ux-panel"><h4>Working context</h4><p>Builds recovery workflows and assigns action owners, timing and dependencies.</p></article>
 <article class="ux-panel"><h4>User goals</h4><ol class="ux-needs" role="list"><li><span class="ux-badge" aria-hidden="true">01</span><span>Understand the workflow structure</span></li><li><span class="ux-badge" aria-hidden="true">02</span><span>Configure each action correctly</span></li><li><span class="ux-badge" aria-hidden="true">03</span><span>Avoid unintended changes</span></li></ol></article>
 <article class="ux-panel ux-focus-panel"><h4>Design challenge</h4><p>Make branch logic readable and clarify what must happen before an action can run.</p></article>
@@ -622,7 +622,13 @@ button,input,textarea,select{font-family:inherit}
 <div class="ux-case-addon ux-case-standalone" id="workflow-diagram" aria-labelledby="workflow-diagram-title" style="--ux-accent:#79309d">
 <p class="ux-addon-label">Workflow Diagram</p><h3 class="ux-addon-title" id="workflow-diagram-title">One path through the product.</h3>
 
-<ol class="ux-route" role="list"><li>Workflow List</li><li>New Workflow</li><li>Branching Canvas</li><li>Action Configuration</li><li>Step Summary &amp; Safeguards</li></ol></div>
+<ol class="ux-map" role="list">
+<li><div class="ux-map-node"><span aria-hidden="true">01</span><strong>Workflow List</strong></div><div class="ux-map-detail"><p>Find an existing recovery workflow or start a new one.</p><a href="assets/workflow-configuration-cv/workflow-list.webp" target="_blank" rel="noopener">View workflow list <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">02</span><strong>New Workflow</strong></div><div class="ux-map-detail"><p>Enter workflow details and choose the linked incident.</p><a href="assets/workflow-configuration-cv/new-workflow.webp" target="_blank" rel="noopener">View new workflow <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">03</span><strong>Branching Canvas</strong></div><div class="ux-map-detail"><p>Lay out condition branches and check where each path leads.</p><a href="assets/workflow-configuration-cv/branching-canvas.webp" target="_blank" rel="noopener">View branching canvas <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">04</span><strong>Action Configuration</strong></div><div class="ux-map-detail"><p>Set action owners, timing, dependencies and the next step.</p><a href="assets/workflow-configuration-cv/action-editor.webp" target="_blank" rel="noopener">View action configuration <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+<li><div class="ux-map-node"><span aria-hidden="true">05</span><strong>Step Summary &amp; Safeguards</strong></div><div class="ux-map-detail"><p>Inspect the step summary; confirm a deletion only when needed.</p><a href="assets/workflow-configuration-cv/step-summary.webp" target="_blank" rel="noopener">View step summary <span aria-hidden="true">↗&#xfe0e;</span></a></div></li>
+</ol></div>
 <!-- End added portfolio structure -->
 <section class="section" id="before-after"><p class="section-kicker">03 / Before &amp; After</p><h2>From a vertical sequence to a branching canvas.</h2><p class="lead">The old editor arranged tasks down a single column. The redesign moves available actions into a named palette and gives decisions and downstream routes room to spread across the canvas.</p>
 <div class="wfc-grid">
