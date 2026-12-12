@@ -17,6 +17,11 @@ a:focus-visible{outline:3px solid #ff7622;outline-offset:4px}
 .nav{display:grid;gap:clamp(10px,2.6vh,27px)}
 .nav a{display:block;width:clamp(44px,4.49vw,92px);border-radius:clamp(7px,.66vw,14px);line-height:0}
 .nav a:hover{filter:brightness(1.06)}
+.nav a:not([aria-label="Home"]):not(:hover):not(:focus-visible){--nav-tile:#85847f;--nav-glyph:#413b37}
+.nav a[title] svg [fill="#EEECE3"]{fill:var(--nav-tile,#EEECE3)}
+.nav a[title] svg [stroke="#EEECE3"]{stroke:var(--nav-tile,#EEECE3)}
+.nav a[title] svg [fill="#8E827C"]{fill:var(--nav-glyph,#8E827C)}
+.nav a[title] svg [stroke="#8E827C"]{stroke:var(--nav-glyph,#8E827C)}
 .nav svg{display:block;width:100%;height:auto}
 main{min-width:0;padding:0 var(--inset) max(24px,5.5vh);display:grid;grid-template-rows:minmax(88px,14.8vh) minmax(340px,1fr)}
 header{min-width:0;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:clamp(20px,3.75vh,40px) 0 16px .25vw}
