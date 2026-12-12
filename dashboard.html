@@ -29,7 +29,7 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 .mode{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:clamp(40px,5.2vh,54px);min-width:clamp(105px,9.92vw,204px);padding:8px 12px;border-radius:8px;background:#000;color:#fff;font-weight:700;font-size:clamp(13px,.98vw,20px);white-space:nowrap}
 .mode:hover{background:#333}
 .panels{display:grid;grid-template-columns:minmax(0,39fr) minmax(0,61fr);gap:var(--gap)}
-.right{min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1.13fr) minmax(0,1fr);gap:var(--gap)}
+.right{min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(min-content,1.13fr) minmax(min-content,1fr);gap:var(--gap)}
 .panel-about{--card-fill:#fff}
 .panel-domain{--card-fill:radial-gradient(ellipse at 82% 12%,#f6f6dd 0%,transparent 55%),linear-gradient(145deg,#e5f0ea,#d8edda 58%,#e9f1e7)}
 .panel-status{--card-fill:radial-gradient(ellipse at 12% 77%,#ffe1a4 0%,transparent 58%),linear-gradient(135deg,#fff1dc,#ffdbc9 54%,#fff0ee)}
@@ -47,12 +47,22 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 .metric-panel h2{position:relative;padding-bottom:clamp(5px,.62vw,11px)}
 .metric-panel h2{min-height:calc(2.5em + clamp(12px,1.68vw,34px) + clamp(5px,.62vw,11px))}
 @media(max-width:720px){.panel-skills.metric-panel h2{min-height:0}}
-.metric-value{position:relative;margin:0;padding:0 clamp(12px,1.68vw,34px);font-size:clamp(31px,3.8vw,72px);font-weight:700;line-height:1.02;letter-spacing:-.065em;font-variant-numeric:tabular-nums}
+.metric-value{position:relative;margin:0;padding:0 clamp(12px,1.68vw,34px);font-size:clamp(31px,3.8vw,72px);font-weight:500;line-height:1.02;letter-spacing:-.055em;font-variant-numeric:tabular-nums}
 .metric-duration{display:flex;flex-wrap:wrap;gap:3px clamp(8px,.8vw,16px)}
 .metric-duration span span{font-size:clamp(12px,.92vw,18px);font-weight:400;letter-spacing:0}
 .metric-duration>span{white-space:nowrap}
 .metric-caption{position:relative;margin:0;padding:clamp(7px,.75vw,13px) clamp(12px,1.68vw,34px) clamp(11px,1.25vw,21px);font-size:clamp(10px,.83vw,15px);line-height:1.3;color:#494840}
-.metric-duration{padding-bottom:clamp(11px,1.25vw,21px)}
+.metric-panel > :not(.metric-art){flex-shrink:0}
+.metric-caption{padding-bottom:0}
+.metric-details{position:relative;list-style:none;margin:auto 0 0;padding:clamp(14px,2.1vw,40px) clamp(12px,1.68vw,34px) clamp(12px,1.68vw,34px);color:#34332e;font-size:clamp(11px,.95vw,17px);line-height:1.35}
+.metric-details li{display:flex;align-items:baseline;gap:clamp(5px,.5vw,10px);border-top:1px solid rgba(24,23,20,.15);padding:clamp(6px,.72vw,13px) 0;overflow-wrap:anywhere}
+.metric-details li:last-child{padding-bottom:0}
+.metric-details li::before{content:"";width:5px;height:5px;flex:0 0 5px;border-radius:100%;background:currentColor;opacity:.45;align-self:flex-start;margin-top:.49em}
+.metric-breakdown li::before{display:none}
+.metric-breakdown li span:first-child{flex:1;min-width:0}
+.metric-breakdown li span:last-child{flex:none;font-variant-numeric:tabular-nums;font-weight:500}
+@media(max-width:720px){.metric-details{padding-top:14px}}
+
 .metric-art{position:absolute;right:0;bottom:0;width:100%;height:clamp(32px,42%,175px);opacity:.20;z-index:-1;pointer-events:none}
 .panel-domain .metric-art{color:#397360}
 .panel-status .metric-art{color:#a3532c}
@@ -106,9 +116,9 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 <div class="panels">
   <div class="panel panel-tall panel-about"><h2>About</h2><div class="about-copy"><h3>R.Sakthi Saravanan</h3><p>I'm a Product Designer crafting intuitive digital experiences across enterprise SaaS, AI and emerging technologies.</p></div><img class="about-portrait" src="assets/dashboard/sakthi-portrait-cutout.webp" width="1440" height="1440" alt="Sakthi Saravanan" decoding="async"></div>
   <div class="right">
-    <div class="panel panel-domain metric-panel"><h2>Total years of Experience</h2><p class="metric-value metric-duration"><span>4 <span>Years</span></span> <span>7 <span>Months</span></span></p><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax meet" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M-12 88C32 103 53 81 81 61s47-29 73-18 45 7 93-29"/><path d="M-12 101C28 111 61 94 90 72s56-25 77-18 41 6 80-21"/><path d="M7 113c34 2 61-5 92-28s50-24 76-17 42-5 72-18"/><path d="M73 112c39-9 58-38 97-29s56-6 77-20"/></g></svg></div>
-    <div class="panel panel-status metric-panel"><h2>Total Projects Worked</h2><p class="metric-value">32</p><p class="metric-caption">Showcased in portfolio</p><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax meet" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M14 114C49 65 106 17 162 21c50 3 50 62 19 87"/><path d="M48 115C64 78 123 55 167 65c33 7 55 20 78 9"/><path d="M74 112C108 47 183 22 237 34"/><path d="M103 112C124 77 173 43 233 47"/></g><circle cx="162" cy="21" r="3" fill="currentColor"/><circle cx="227" cy="47" r="2.4" fill="currentColor"/></svg></div>
-    <div class="panel panel-skills metric-panel"><h2>Research and Publications</h2><p class="metric-value">3</p><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax meet" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M55 112c5-20 11-35 29-45 14-8 25-2 40-11 23-14 33-32 60-34 24-2 42 14 54 35"/><path d="M72 112c7-13 9-24 25-33s26-3 43-14 29-25 46-26c22-2 36 12 47 28"/><path d="M91 112c5-10 14-20 30-23 16-3 23-8 35-17 13-9 19-14 34-15 11-1 25 7 37 21"/><path d="M120 112c16-4 22-11 35-20 18-13 29-20 51-12 15 5 24 14 36 25"/></g></svg></div>
+    <div class="panel panel-domain metric-panel"><h2>Total years of Experience</h2><p class="metric-value metric-duration"><span>4 <span>Years</span></span> <span>7 <span>Months</span></span></p><p class="metric-caption">Across product and visual design</p><ul class="metric-details"><li><span>Enterprise product design</span></li><li><span>Mobile UX/UI</span></li><li><span>Branding &amp; visual design</span></li></ul><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax meet" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M-12 88C32 103 53 81 81 61s47-29 73-18 45 7 93-29"/><path d="M-12 101C28 111 61 94 90 72s56-25 77-18 41 6 80-21"/><path d="M7 113c34 2 61-5 92-28s50-24 76-17 42-5 72-18"/><path d="M73 112c39-9 58-38 97-29s56-6 77-20"/></g></svg></div>
+    <div class="panel panel-status metric-panel"><h2>Total Projects Worked</h2><p class="metric-value">32</p><p class="metric-caption">Showcased in the portfolio</p><ul class="metric-details metric-breakdown"><li><span>Product UX/UI</span><span>11</span></li><li><span>Brand identity</span><span>19</span></li><li><span>Packaging</span><span>2</span></li></ul><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax meet" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M14 114C49 65 106 17 162 21c50 3 50 62 19 87"/><path d="M48 115C64 78 123 55 167 65c33 7 55 20 78 9"/><path d="M74 112C108 47 183 22 237 34"/><path d="M103 112C124 77 173 43 233 47"/></g><circle cx="162" cy="21" r="3" fill="currentColor"/><circle cx="227" cy="47" r="2.4" fill="currentColor"/></svg></div>
+    <div class="panel panel-skills metric-panel"><h2>Research and Publications</h2><p class="metric-value">3</p><p class="metric-caption">Published design explorations</p><ul class="metric-details"><li><span>SafeExit</span></li><li><span>Laksa</span></li><li><span>Pixel to Code Research</span></li></ul><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax meet" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M55 112c5-20 11-35 29-45 14-8 25-2 40-11 23-14 33-32 60-34 24-2 42 14 54 35"/><path d="M72 112c7-13 9-24 25-33s26-3 43-14 29-25 46-26c22-2 36 12 47 28"/><path d="M91 112c5-10 14-20 30-23 16-3 23-8 35-17 13-9 19-14 34-15 11-1 25 7 37 21"/><path d="M120 112c16-4 22-11 35-20 18-13 29-20 51-12 15 5 24 14 36 25"/></g></svg></div>
     <div class="panel panel-experience"><h2>Experience</h2></div>
   </div>
 </div>
