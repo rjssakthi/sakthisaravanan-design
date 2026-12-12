@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dashboard View | Sakthi Saravanan</title>
+<style>
+:root{--ink:#181714;--cream:#faf8ee;--panel:#fdfdfd;--rail:clamp(92px,8.15vw,168px);--inset:clamp(15px,1.35vw,28px);--gap:clamp(13px,1.32vw,27px);--radius:clamp(15px,1.42vw,29px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #ff7622;outline-offset:4px}
+.layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);min-height:100svh}
+.sidebar{background:var(--ink);color:var(--cream);position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(22px,3.9vh,40px) var(--inset);gap:clamp(26px,18.8vh,194px)}
+.brand{font-size:clamp(15px,1.12vw,23px);line-height:1.14;font-weight:700;letter-spacing:-.025em}
+.nav{display:grid;gap:clamp(10px,2.6vh,27px)}
+.nav a{display:block;width:clamp(44px,4.49vw,92px);border-radius:clamp(7px,.66vw,14px);line-height:0}
+.nav a:hover{filter:brightness(1.06)}
+.nav svg{display:block;width:100%;height:auto}
+main{min-width:0;padding:0 var(--inset) max(24px,5.5vh);display:grid;grid-template-rows:minmax(88px,14.8vh) minmax(340px,1fr)}
+header{min-width:0;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:clamp(20px,3.75vh,40px) 0 16px .25vw}
+h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;padding-top:2px}
+.mode{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:clamp(40px,5.2vh,54px);min-width:clamp(105px,9.92vw,204px);padding:8px 12px;border-radius:8px;background:#000;color:#fff;font-weight:700;font-size:clamp(13px,.98vw,20px);white-space:nowrap}
+.mode:hover{background:#333}
+.panels{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);gap:var(--gap)}
+.right{min-width:0;display:grid;grid-template-rows:repeat(2,minmax(0,1fr));gap:var(--gap)}
+.row{min-width:0;display:grid;grid-template-columns:minmax(0,57.6fr) minmax(0,42.4fr);gap:var(--gap)}
+.row:last-child{grid-template-columns:minmax(0,42.4fr) minmax(0,57.6fr)}
+.panel{background:var(--panel);border-radius:var(--radius);min-width:0}
+@media(max-width:720px){
+ .layout{display:block;min-height:100svh}
+ .sidebar{position:static;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 14px;padding:12px 15px}
+ .nav{display:flex;gap:6px}
+ .nav a{width:44px}
+ main{display:block;padding-bottom:24px}
+ header{align-items:center;padding:20px 0;gap:12px}
+ .panels{grid-template-columns:1fr}
+ .panel-tall{min-height:clamp(155px,36vw,265px)}
+ .right{grid-template-rows:repeat(2,minmax(clamp(110px,24vw,195px),1fr))}
+}
+@media(max-width:370px){.brand br{display:none}.sidebar{justify-content:flex-start}.nav{width:100%}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<a class="brand" href="index.html#home">Sakthi<br>Saravanan</a>
+<nav class="nav" aria-label="Portfolio shortcuts">
+<a href="index.html#home" aria-label="Home" title="Home"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M46 42.3333V33.3559C46 32.6325 45.8528 31.9167 45.5675 31.252C45.2821 30.5872 44.8645 29.9875 44.34 29.4893L35.8373 21.4133C35.3417 20.9424 34.6843 20.6799 34.0007 20.6799C33.3171 20.6799 32.6596 20.9424 32.164 21.4133L23.66 29.4893C23.1355 29.9875 22.7179 30.5872 22.4325 31.252C22.1472 31.9167 22 32.6325 22 33.3559V42.3333C22 43.0405 22.281 43.7188 22.781 44.2189C23.2811 44.719 23.9594 44.9999 24.6667 44.9999H43.3333C44.0406 44.9999 44.7189 44.719 45.219 44.2189C45.719 43.7188 46 43.0405 46 42.3333Z" fill="#8E827C" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
+<path d="M30 37C30 36.2044 30.281 35.4413 30.781 34.8787C31.2811 34.3161 31.9594 34 32.6667 34H35.3333C36.0406 34 36.7189 34.3161 37.219 34.8787C37.719 35.4413 38 36.2044 38 37V46H30V37Z" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a>
+<a href="all-works.html" aria-label="Works" title="Works"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M34 19.6667C26.636 19.6667 20.6667 25.6361 20.6667 33.0001C20.6667 40.3641 26.636 46.3334 34 46.3334C41.364 46.3334 47.3334 40.3641 47.3334 33.0001C47.3334 25.6361 41.364 19.6667 34 19.6667Z" fill="#8E827C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
+<path d="M28 48V36.8696L34 26L40 36.8696V48" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M28.6666 35.6667C28.6666 35.6667 30.1693 37.0001 31.3333 37.0001C32.4973 37.0001 34 35.6667 34 35.6667C34 35.6667 35.5026 37.0001 36.6666 37.0001C37.8306 37.0001 39.3333 35.6667 39.3333 35.6667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a>
+<a href="index.html#creative" aria-label="Design disciplines" title="Design disciplines"><svg aria-hidden="true" focusable="false" viewBox="0 0 68 66" xmlns="http://www.w3.org/2000/svg"><rect width="68" height="66" rx="10" fill="#EEECE3"/><path fill="#8E827C" d="m34 17 4.3 5.6 7-1.4-.9 7.1 5.8 4.7-5.8 4.7.9 7.1-7-1.4L34 49l-4.3-5.6-7 1.4.9-7.1-5.8-4.7 5.8-4.7-.9-7.1 7 1.4L34 17Z"/><path d="M28.5 31a5.5 5.5 0 0 0 11 0" fill="none" stroke="#EEECE3" stroke-width="2.5" stroke-linecap="round"/></svg></a>
+<a href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M44.0617 43.0612H39.8246V36.4298C39.8246 34.8492 39.7972 32.8149 37.6229 32.8149C35.4172 32.8149 35.0806 34.5378 35.0806 36.3172V43.0612H30.848V29.4258H34.9097V31.2904H34.9686C35.5343 30.2178 36.9166 29.0875 38.9777 29.0875C43.2692 29.0875 44.0617 31.9104 44.0617 35.5829V43.0612ZM26.0703 27.5629C25.7474 27.5632 25.4277 27.4997 25.1293 27.3763C24.831 27.2529 24.5599 27.0719 24.3315 26.8437C24.1032 26.6154 23.922 26.3444 23.7985 26.0461C23.6749 25.7478 23.6114 25.4281 23.6114 25.1052C23.6114 24.4535 23.8703 23.8286 24.3311 23.3678C24.7919 22.9069 25.4169 22.6481 26.0686 22.6481C26.7203 22.6481 27.3452 22.9069 27.806 23.3678C28.2668 23.8286 28.5257 24.4535 28.5257 25.1052C28.5259 25.7567 28.2673 26.3816 27.8069 26.8424C27.3464 27.3033 26.7218 27.5625 26.0703 27.5629ZM23.948 43.0612H28.1897V29.4258H23.9486L23.948 43.0612ZM46.1714 18.7144H21.8217C20.6589 18.7144 19.7143 19.6366 19.7143 20.7749V45.2246C19.7143 46.3629 20.6589 47.2864 21.8217 47.2864H46.1714C47.3372 47.2864 48.2852 46.3629 48.2852 45.2246V20.7749C48.2857 19.6366 47.3366 18.7144 46.1714 18.7144Z" fill-rule="evenodd" clip-rule="evenodd" fill="#8E827C"/>
+</svg></a>
+<a href="assets/resume.pdf" aria-label="CV" title="CV" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M21.4286 17C19.5357 17 18 18.5357 18 20.4286V45.5714C18 47.4643 19.5357 49 21.4286 49H46.5714C48.4643 49 50 47.4643 50 45.5714V20.4286C50 18.5357 48.4643 17 46.5714 17H21.4286ZM28.4914 26.5167C29.894 26.5167 31.1401 27.0016 32.0578 27.7289C32.9064 28.4041 33.3038 29.0794 33.6505 29.6856L31.2274 30.8962C31.0541 30.4987 30.8455 30.0829 30.3099 29.6332C29.7207 29.1652 29.1329 29.0272 28.6296 29.0272C26.6563 29.0272 25.6174 30.8624 25.6174 32.9049C25.6174 35.5886 26.9861 36.9206 28.6296 36.9206C30.2224 36.9206 30.8637 35.8127 31.2781 35.1038L33.6857 36.3329C33.2346 37.0419 32.8019 37.7354 31.8321 38.4092C31.3134 38.7728 30.1195 39.4833 28.4224 39.4833C25.1847 39.4833 22.5714 37.1293 22.5714 32.9907C22.5714 29.3739 25.0296 26.5167 28.4914 26.5167ZM33.8831 26.8972H37.1377L39.665 35.5886L42.1739 26.8973H45.4286L41.1872 39.1196H38.0721L33.8831 26.8972Z" fill="#8E827C"/>
+</svg></a>
+</nav>
+</aside>
+<main>
+<header><h1>This is the Dashboard View of My Portfolio</h1><a class="mode" href="index.html#home">Normal View</a></header>
+<div class="panels" aria-hidden="true">
+  <div class="panel panel-tall"></div>
+  <div class="right">
+    <div class="row"><div class="panel"></div><div class="panel"></div></div>
+    <div class="row"><div class="panel"></div><div class="panel"></div></div>
+  </div>
+</div>
+</main>
+</div>
+</body>
+</html>
