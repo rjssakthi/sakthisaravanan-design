@@ -37,7 +37,10 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 .panel-experience{grid-column:1/-1;--card-fill:linear-gradient(145deg,#fffdfb,#faf2f2 62%,#fcf9f8)}
 .panel{background:var(--card-fill,var(--panel));border-radius:var(--radius);min-width:0;box-shadow:0 2px 9px rgba(24,23,20,.065)}
 .panel-about{display:flex;flex-direction:column}
-.about-portrait{display:block;width:min(100%,65svh);height:auto;margin:auto auto 0;mask-image:linear-gradient(to bottom,#000 68%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 68%,transparent 100%)}
+.about-copy{padding:0 clamp(12px,1.68vw,34px);color:var(--ink)}
+.about-copy h3{margin:0 0 7px;font-size:clamp(23px,2.25vw,38px);line-height:1.1;letter-spacing:-.03em;font-weight:700}
+.about-copy p{margin:0;max-width:38ch;font-size:clamp(16px,1.15vw,19px);line-height:1.45;color:#3e3a35}
+.about-portrait{display:block;width:min(100%,55svh);height:auto;margin:auto auto 0;mask-image:linear-gradient(to bottom,#000 68%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 68%,transparent 100%)}
 .panel h2{margin:0;padding:clamp(12px,1.68vw,34px);font-size:clamp(15px,1.32vw,27px);line-height:1.25;font-weight:400}
 @media(max-width:720px){
  .layout{display:block;min-height:100svh}
@@ -85,7 +88,7 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 <main>
 <header><h1>This is the Dashboard View of My Portfolio</h1><a class="mode" href="index.html#home">Normal View</a></header>
 <div class="panels">
-  <div class="panel panel-tall panel-about"><h2>About</h2><img class="about-portrait" src="assets/dashboard/sakthi-portrait-cutout.webp" width="1440" height="1440" alt="Sakthi Saravanan" decoding="async"></div>
+  <div class="panel panel-tall panel-about"><h2>About</h2><div class="about-copy"><h3>Sakthi Saravanan</h3><p>I'm a Product Designer crafting intuitive digital experiences across enterprise SaaS, AI and emerging technologies.</p></div><img class="about-portrait" src="assets/dashboard/sakthi-portrait-cutout.webp" width="1440" height="1440" alt="Sakthi Saravanan" decoding="async"></div>
   <div class="right">
     <div class="panel panel-domain"><h2>Experienced In</h2></div>
     <div class="panel panel-status"><h2>Project Status</h2></div>
