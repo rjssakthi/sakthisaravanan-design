@@ -33,6 +33,7 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 .row{min-width:0;display:grid;grid-template-columns:minmax(0,57.6fr) minmax(0,42.4fr);gap:var(--gap)}
 .row:last-child{grid-template-columns:minmax(0,42.4fr) minmax(0,57.6fr)}
 .panel{background:var(--panel);border-radius:var(--radius);min-width:0;box-shadow:0 2px 9px rgba(24,23,20,.065)}
+.panel h2{margin:0;padding:clamp(12px,1.68vw,34px);font-size:clamp(15px,1.32vw,27px);line-height:1.25;font-weight:400}
 @media(max-width:720px){
  .layout{display:block;min-height:100svh}
  .sidebar{position:static;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 14px;padding:12px 15px}
@@ -76,11 +77,11 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 </aside>
 <main>
 <header><h1>This is the Dashboard View of My Portfolio</h1><a class="mode" href="index.html#home">Normal View</a></header>
-<div class="panels" aria-hidden="true">
-  <div class="panel panel-tall"></div>
+<div class="panels">
+  <div class="panel panel-tall"><h2>About</h2></div>
   <div class="right">
-    <div class="row"><div class="panel"></div><div class="panel"></div></div>
-    <div class="row"><div class="panel"></div><div class="panel"></div></div>
+    <div class="row"><div class="panel"><h2>Experienced In</h2></div><div class="panel"><h2>Project Status</h2></div></div>
+    <div class="row"><div class="panel"><h2>Skills</h2></div><div class="panel"><h2>Experience</h2></div></div>
   </div>
 </div>
 </main>
