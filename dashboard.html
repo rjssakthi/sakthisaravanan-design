@@ -6,37 +6,31 @@
 <meta name="robots" content="noindex">
 <title>Dashboard View | Sakthi Saravanan</title>
 <style>
-:root{--ink:#181714;--cream:#faf8ee;--panel:#fdfdfd;--rail:clamp(92px,8.15vw,168px);--inset:clamp(15px,1.35vw,28px);--gap:clamp(13px,1.32vw,27px);--radius:clamp(15px,1.42vw,29px)}
+:root{--ink:#181714;--cream:#faf8ee;--panel:#fdfdfd;--rail:max(92px,calc(3vw + 69px));--inset:clamp(15px,1.35vw,28px);--gap:clamp(13px,1.32vw,27px);--radius:clamp(15px,1.42vw,29px)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
 a{color:inherit;text-decoration:none}
 a:focus-visible{outline:3px solid #ff7622;outline-offset:4px}
 .layout{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);min-height:100svh}
-.sidebar{background:var(--ink);color:var(--cream);position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:clamp(22px,3.9vh,40px) var(--inset);gap:clamp(26px,18.8vh,194px)}
+.sidebar{color:var(--ink);padding:clamp(22px,3.9vh,40px) var(--inset);min-width:0}
+.sidebar .brand{position:relative;z-index:10}
+body.panel-open .sidebar .brand{color:white}
+@media(min-width:701px) and (max-height:395px){.sidebar .brand{visibility:hidden}}
 .brand{font-size:clamp(15px,1.12vw,23px);line-height:1.14;font-weight:700;letter-spacing:-.025em}
-.nav{display:grid;gap:clamp(10px,2.6vh,27px)}
-.nav a{display:block;width:clamp(44px,4.49vw,92px);border-radius:clamp(7px,.66vw,14px);line-height:0}
-.nav a:hover{filter:brightness(1.06)}
-.nav a:not([aria-label="Home"]):not(:hover):not(:focus-visible){--nav-tile:#85847f;--nav-glyph:#413b37}
-.nav a[title] svg [fill="#EEECE3"]{fill:var(--nav-tile,#EEECE3)}
-.nav a[title] svg [stroke="#EEECE3"]{stroke:var(--nav-tile,#EEECE3)}
-.nav a[title] svg [fill="#8E827C"]{fill:var(--nav-glyph,#8E827C)}
-.nav a[title] svg [stroke="#8E827C"]{stroke:var(--nav-glyph,#8E827C)}
-.nav svg{display:block;width:100%;height:auto}
 main{min-width:0;padding:0 var(--inset) max(24px,5.5vh);display:grid;grid-template-rows:minmax(88px,14.8vh) minmax(340px,1fr)}
 header{min-width:0;display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:clamp(20px,3.75vh,40px) 0 16px .25vw}
 h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;padding-top:2px}
 .mode{display:inline-flex;align-items:center;justify-content:center;flex:none;min-height:clamp(40px,5.2vh,54px);min-width:clamp(105px,9.92vw,204px);padding:8px 12px;border-radius:8px;background:#000;color:#fff;font-weight:700;font-size:clamp(13px,.98vw,20px);white-space:nowrap}
 .mode:hover{background:#333}
 .panels{display:grid;grid-template-columns:minmax(0,39fr) minmax(0,61fr);gap:var(--gap)}
-.right{min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(min-content,1.13fr) minmax(min-content,1fr);gap:var(--gap)}
+.right{min-width:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(clamp(240px,39vh,405px),auto) auto;gap:var(--gap)}
 .panel-about{--card-fill:#fff}
 .panel-domain{--card-fill:radial-gradient(ellipse at 82% 12%,#f6f6dd 0%,transparent 55%),linear-gradient(145deg,#e5f0ea,#d8edda 58%,#e9f1e7)}
 .panel-status{--card-fill:radial-gradient(ellipse at 12% 77%,#ffe1a4 0%,transparent 58%),linear-gradient(135deg,#fff1dc,#ffdbc9 54%,#fff0ee)}
 .panel-skills{--card-fill:linear-gradient(145deg,#ebeff9,#f6f8fb 62%,#fafafa)}
 .panel-experience{grid-column:1/-1;--card-fill:linear-gradient(145deg,#fffdfb,#faf2f2 62%,#fcf9f8)}
 .panel{background:var(--card-fill,var(--panel));border-radius:var(--radius);min-width:0;box-shadow:0 2px 9px rgba(24,23,20,.065)}
-.panel-about{display:flex;flex-direction:column}
+.panel-about{display:flex;flex-direction:column;align-self:start}
 .about-copy{padding:0 clamp(12px,1.68vw,34px);color:var(--ink)}
 .about-copy h3{margin:0 0 7px;font-size:clamp(23px,2.25vw,38px);line-height:1.1;letter-spacing:-.03em;font-weight:700}
 .about-copy p{margin:0;max-width:38ch;font-size:clamp(16px,1.15vw,19px);line-height:1.45;color:#3e3a35}
@@ -70,9 +64,7 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
 
 @media(max-width:720px){
  .layout{display:block;min-height:100svh}
- .sidebar{position:static;flex-direction:row;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 14px;padding:12px 15px}
- .nav{display:flex;gap:6px}
- .nav a{width:44px}
+ .sidebar{padding:12px 15px 0}
  main{display:block;padding-bottom:24px}
  header{align-items:center;padding:20px 0;gap:12px}
  .panels{grid-template-columns:1fr}
@@ -81,36 +73,67 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
  .panel-skills{grid-column:1/-1}
  .panel-experience{min-height:150px}
 }
-@media(max-width:370px){.brand br{display:none}.sidebar{justify-content:flex-start}.nav{width:100%}}
+@media(max-width:370px){.brand br{display:none}}
+@media(min-width:701px) and (max-width:720px){.layout{display:grid}}
+@media(max-width:700px){main{padding-bottom:80px}}
+
+button{font:inherit;cursor:pointer;border:0}
+nav{position:fixed;left:3%;top:50%;transform:translateY(-50%);display:grid;gap:10px;z-index:9}nav a{width:56px;height:56px;background:#ebe9df;border-radius:12px;display:grid;place-items:center;color:#91867e;text-decoration:none;font-size:23px;font-weight:bold;transition:.2s}nav a:hover,nav a:focus-visible{background:#151513;color:white}nav a svg{width:100%;height:100%;display:block}nav a{background:transparent}nav a:hover,nav a:focus-visible{background:transparent;transform:scale(1.07);outline:2px solid #91867e;outline-offset:2px}@media(max-width:700px){nav{top:auto;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:5px;background:#f9f7ed;padding:6px;border-radius:14px}nav a{width:39px;height:39px;font-size:17px}}
+#nav-panel{position:fixed;inset:0 auto 0 0;width:51vw;background:#171614;color:#fff;z-index:8;transform:translateX(-101%);visibility:hidden;transition:transform .48s cubic-bezier(.22,1,.36,1),visibility .48s;padding:7vh 3vw 4vh max(125px,10.4vw);overflow:auto}body.panel-open #nav-panel{transform:none;visibility:visible}body.panel-open header .logo{color:white}body.panel-open nav a{background:#242321;border-radius:12px}body.panel-open nav a svg{filter:grayscale(1)}body.panel-open nav a[aria-expanded=true]{background:white}#nav-panel h2{font-size:14px;letter-spacing:0;text-transform:uppercase;color:#999;margin:0 0 12px}#nav-options{display:grid;gap:5px}#nav-options a,#nav-options button{display:block;text-align:left;background:none;color:#999;text-decoration:none;font-size:clamp(25px,3.65vw,65px);font-weight:900;letter-spacing:-.065em;line-height:1.08;padding:0;transition:color .2s}#nav-options a:hover,#nav-options button:hover,#nav-options a:focus-visible,#nav-options button:focus-visible{color:white}#nav-close{position:absolute;right:20px;top:25px;background:transparent;color:white;font-size:28px}#nav-outside{position:fixed;inset:0 0 0 51vw;z-index:7;background:transparent;display:none}body.panel-open #nav-outside{display:block}@media(max-width:700px){#nav-panel{width:100%;padding:100px 24px 110px}#nav-outside{display:none!important}}@media(prefers-reduced-motion:reduce){#nav-panel{transition:none}}
+#cv-dialog{border:0;border-radius:20px;padding:0;width:min(900px,94vw);max-height:94vh;background:#f9f7ed;color:#171614;box-shadow:0 20px 80px #0005}#cv-dialog::backdrop{background:#0009;backdrop-filter:blur(8px)}.cv-toolbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px;background:#f9f7ed;z-index:1}.cv-toolbar button,.cv-toolbar a{border:0;border-radius:12px;background:#171614;color:white;padding:12px 16px;font:inherit;font-size:14px;text-decoration:none;cursor:pointer}.cv-paper{display:block;width:100%;height:auto;padding:0 16px 16px;box-sizing:border-box}
+/* Normal View's Selected Works bento and covers. */
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:16px}.bento .wide{grid-column:span 2;aspect-ratio:2.1}.bento .small{aspect-ratio:1.47}.bento .tall{grid-column:2;grid-row:2/span 2}@media(max-width:700px){.bento{gap:8px}}.bento .project-card{text-decoration:none;position:relative;overflow:hidden;isolation:isolate;cursor:pointer;text-align:left;border:0;padding:0;min-width:0;color:#fff}.project-preview{position:absolute;inset:0;background:#d7d7d7;transition:transform .65s cubic-bezier(.22,1,.36,1)}.project-bar{position:absolute;top:8px;left:8px;right:8px;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px;background:rgba(21,21,19,.88);border-radius:6px;transform:translateY(-115%);opacity:0;transition:transform .4s cubic-bezier(.22,1,.36,1),opacity .3s}.project-name{font-weight:800;font-size:clamp(12px,1.4vw,20px);line-height:1.1}.project-category{display:block;font-size:10px;font-weight:400;color:#ccc;margin-top:4px}.project-cta{font-size:10px;font-weight:700;text-transform:uppercase;white-space:nowrap}.project-card:hover .project-bar,.project-card:focus-visible .project-bar,.project-card.is-active .project-bar{transform:translateY(0);opacity:1}.project-card:hover .project-preview,.project-card:focus-visible .project-preview,.project-card.is-active .project-preview{transform:scale(1.06)}.project-card:focus-visible{outline:2px solid #ff7622;outline-offset:3px}@media(max-width:700px){.project-bar{padding:8px;top:4px;left:4px;right:4px;gap:4px}.project-cta{font-size:8px}.project-category{font-size:8px}}@media(prefers-reduced-motion:reduce){.project-preview,.project-bar{transition:none!important}}
+ .project-preview img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;background:#10271a}.bento .project-card{transition:box-shadow .35s ease,transform .35s ease}.project-card:hover,.project-card:focus-visible,.project-card.is-active{box-shadow:0 14px 30px #25251c26;transform:translateY(-3px)}.bento .wide[data-project="Continuity Vault"]{aspect-ratio:974/467;height:auto;min-height:0}.project-card[data-project="Continuity Vault"] .project-preview{background:#10271a}@media(prefers-reduced-motion:reduce){.bento .project-card{transition:none!important;transform:none!important}}.logo-cover{background:#52392f}.logo-cover img{background:#52392f;object-fit:contain;object-position:center;width:100%;height:100%;display:block}.roost-cover{background:#062b59}.roost-cover img{display:block;width:100%;height:100%;object-fit:cover;object-position:center;background:#062b59}.logo-cover img{width:100%;height:100%;object-fit:contain;object-position:center}.logo-cover{background:#c6c7cc}
+.project-card[data-project="Packaging Design"] .project-preview img{object-fit:cover;object-position:center;width:100%;height:100%;display:block}
+
+.project-card[data-project="Logo"] .project-preview img{object-fit:cover;object-position:center;width:100%;height:100%;display:block}
+
+.project-card[data-project="Continuity Vault"] .project-preview img{object-fit:cover;object-position:center;width:100%;height:100%;display:block}
+
+
+.panel-experience{padding:0 clamp(12px,1.68vw,34px) clamp(12px,1.68vw,34px)}
+.panel-experience > h2{padding-left:0;padding-right:0;padding-bottom:8px}
+.selected-copy{margin:0 0 clamp(14px,1.5vw,24px);font-size:clamp(13px,1.03vw,17px);line-height:1.45;color:#494840}
+.panel-experience .project-card{border-radius:18px}
+@media(max-width:700px){.panel-experience .project-card{border-radius:10px}}
+@media(prefers-reduced-motion:reduce){nav a{transition:none}}
+
 </style>
 </head>
 <body>
 <div class="layout">
 <aside class="sidebar">
 <a class="brand" href="index.html#home">Sakthi<br>Saravanan</a>
-<nav class="nav" aria-label="Portfolio shortcuts">
-<a href="index.html#home" aria-label="Home" title="Home"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+</aside>
+<nav aria-label="Main navigation"><a href="index.html#home" aria-label="Home" title="Home"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M46 42.3333V33.3559C46 32.6325 45.8528 31.9167 45.5675 31.252C45.2821 30.5872 44.8645 29.9875 44.34 29.4893L35.8373 21.4133C35.3417 20.9424 34.6843 20.6799 34.0007 20.6799C33.3171 20.6799 32.6596 20.9424 32.164 21.4133L23.66 29.4893C23.1355 29.9875 22.7179 30.5872 22.4325 31.252C22.1472 31.9167 22 32.6325 22 33.3559V42.3333C22 43.0405 22.281 43.7188 22.781 44.2189C23.2811 44.719 23.9594 44.9999 24.6667 44.9999H43.3333C44.0406 44.9999 44.7189 44.719 45.219 44.2189C45.719 43.7188 46 43.0405 46 42.3333Z" fill="#8E827C" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
 <path d="M30 37C30 36.2044 30.281 35.4413 30.781 34.8787C31.2811 34.3161 31.9594 34 32.6667 34H35.3333C36.0406 34 36.7189 34.3161 37.219 34.8787C37.719 35.4413 38 36.2044 38 37V46H30V37Z" stroke-width="2.66667" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
-</svg></a>
-<a href="all-works.html" aria-label="Works" title="Works"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+</svg></a><a href="index.html#work" aria-label="Works" title="Works"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M34 19.6667C26.636 19.6667 20.6667 25.6361 20.6667 33.0001C20.6667 40.3641 26.636 46.3334 34 46.3334C41.364 46.3334 47.3334 40.3641 47.3334 33.0001C47.3334 25.6361 41.364 19.6667 34 19.6667Z" fill="#8E827C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#8E827C"/>
 <path d="M28 48V36.8696L34 26L40 36.8696V48" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
 <path d="M28.6666 35.6667C28.6666 35.6667 30.1693 37.0001 31.3333 37.0001C32.4973 37.0001 34 35.6667 34 35.6667C34 35.6667 35.5026 37.0001 36.6666 37.0001C37.8306 37.0001 39.3333 35.6667 39.3333 35.6667" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
-</svg></a>
-<a href="index.html#creative" aria-label="Design disciplines" title="Design disciplines"><svg aria-hidden="true" focusable="false" viewBox="0 0 68 66" xmlns="http://www.w3.org/2000/svg"><rect width="68" height="66" rx="10" fill="#EEECE3"/><path fill="#8E827C" d="m34 17 4.3 5.6 7-1.4-.9 7.1 5.8 4.7-5.8 4.7.9 7.1-7-1.4L34 49l-4.3-5.6-7 1.4.9-7.1-5.8-4.7 5.8-4.7-.9-7.1 7 1.4L34 17Z"/><path d="M28.5 31a5.5 5.5 0 0 0 11 0" fill="none" stroke="#EEECE3" stroke-width="2.5" stroke-linecap="round"/></svg></a>
-<a href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+</svg></a><a href="all-works.html?category=uxui" aria-label="Domains" title="Domains"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="68" height="66" rx="10" fill="#EEECE3"/>
+<path d="M27.1553 29.98C27.2367 30.76 27.7353 31.4073 28.4467 31.7347C29.9247 32.414 32.52 33.5 34 33.5C35.48 33.5 38.0753 32.4133 39.5533 31.7347C40.2647 31.408 40.7633 30.7593 40.8447 29.98C40.924 29.2153 41 28.072 41 26.5C41 24.928 40.924 23.7847 40.8447 23.02C40.7633 22.24 40.2647 21.5927 39.5527 21.2653C38.0753 20.586 35.4807 19.5 34 19.5C32.52 19.5 29.9247 20.5867 28.4467 21.2653C27.7353 21.592 27.2367 22.2407 27.1553 23.02C27.076 23.7847 27 24.928 27 26.5C27 28.072 27.076 29.2153 27.1553 29.98Z" fill="#8E827C"/>
+<path d="M27 22.3C27 22.3 32.5867 25.1 34 25.1C35.4133 25.1 41 22.3 41 22.3" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M34 25.1001V33.5001" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M20.1553 42.1467C20.2367 42.9267 20.7353 43.5741 21.4473 43.9014C22.9247 44.5807 25.52 45.6667 27 45.6667C28.48 45.6667 31.0753 44.5801 32.5533 43.9014C33.2647 43.5747 33.7633 42.9261 33.8447 42.1467C33.924 41.3821 34 40.2387 34 38.6667C34 37.0947 33.924 35.9514 33.8447 35.1867C33.7633 34.4067 33.2647 33.7594 32.5533 33.4321C31.0753 32.7527 28.48 31.6667 27 31.6667C25.52 31.6667 22.9247 32.7534 21.4467 33.4321C20.7353 33.7587 20.2367 34.4074 20.1553 35.1867C20.076 35.9514 20 37.0947 20 38.6667C20 40.2387 20.076 41.3821 20.1553 42.1467Z" fill="#8E827C"/>
+<path d="M20 34.4666C20 34.4666 25.5867 37.2666 27 37.2666C28.4133 37.2666 34 34.4666 34 34.4666" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M27 37.2666V45.6666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M34.1553 42.1467C34.2367 42.9267 34.7353 43.5741 35.4467 43.9014C36.9253 44.5807 39.52 45.6667 41 45.6667C42.48 45.6667 45.0753 44.5801 46.5533 43.9014C47.2647 43.5747 47.7633 42.9261 47.8447 42.1467C47.924 41.3821 48 40.2387 48 38.6667C48 37.0947 47.924 35.9514 47.8447 35.1867C47.7633 34.4067 47.2647 33.7594 46.5527 33.4321C45.0753 32.7527 42.4813 31.6667 41 31.6667C39.52 31.6667 36.9247 32.7534 35.4467 33.4321C34.7353 33.7587 34.2367 34.4074 34.1553 35.1867C34.076 35.9514 34 37.0947 34 38.6667C34 40.2387 34.076 41.3821 34.1553 42.1467Z" fill="#8E827C"/>
+<path d="M34 34.4666C34 34.4666 39.5867 37.2666 41 37.2666C42.4133 37.2666 48 34.4666 48 34.4666" stroke-width="2" stroke-linejoin="round" stroke="#EEECE3"/>
+<path d="M41 37.2666V45.6666" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke="#EEECE3"/>
+</svg></a><a href="https://www.linkedin.com/in/r-sakthi-saravanan-112881144/" aria-label="LinkedIn" title="LinkedIn"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M44.0617 43.0612H39.8246V36.4298C39.8246 34.8492 39.7972 32.8149 37.6229 32.8149C35.4172 32.8149 35.0806 34.5378 35.0806 36.3172V43.0612H30.848V29.4258H34.9097V31.2904H34.9686C35.5343 30.2178 36.9166 29.0875 38.9777 29.0875C43.2692 29.0875 44.0617 31.9104 44.0617 35.5829V43.0612ZM26.0703 27.5629C25.7474 27.5632 25.4277 27.4997 25.1293 27.3763C24.831 27.2529 24.5599 27.0719 24.3315 26.8437C24.1032 26.6154 23.922 26.3444 23.7985 26.0461C23.6749 25.7478 23.6114 25.4281 23.6114 25.1052C23.6114 24.4535 23.8703 23.8286 24.3311 23.3678C24.7919 22.9069 25.4169 22.6481 26.0686 22.6481C26.7203 22.6481 27.3452 22.9069 27.806 23.3678C28.2668 23.8286 28.5257 24.4535 28.5257 25.1052C28.5259 25.7567 28.2673 26.3816 27.8069 26.8424C27.3464 27.3033 26.7218 27.5625 26.0703 27.5629ZM23.948 43.0612H28.1897V29.4258H23.9486L23.948 43.0612ZM46.1714 18.7144H21.8217C20.6589 18.7144 19.7143 19.6366 19.7143 20.7749V45.2246C19.7143 46.3629 20.6589 47.2864 21.8217 47.2864H46.1714C47.3372 47.2864 48.2852 46.3629 48.2852 45.2246V20.7749C48.2857 19.6366 47.3366 18.7144 46.1714 18.7144Z" fill-rule="evenodd" clip-rule="evenodd" fill="#8E827C"/>
-</svg></a>
-<a href="assets/resume.pdf" aria-label="CV" title="CV" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+</svg></a><a href="assets/resume.pdf" aria-label="Resume" title="Resume"><svg width="68" height="66" viewBox="0 0 68 66" fill="none" xmlns="http://www.w3.org/2000/svg">
 <rect width="68" height="66" rx="10" fill="#EEECE3"/>
 <path d="M21.4286 17C19.5357 17 18 18.5357 18 20.4286V45.5714C18 47.4643 19.5357 49 21.4286 49H46.5714C48.4643 49 50 47.4643 50 45.5714V20.4286C50 18.5357 48.4643 17 46.5714 17H21.4286ZM28.4914 26.5167C29.894 26.5167 31.1401 27.0016 32.0578 27.7289C32.9064 28.4041 33.3038 29.0794 33.6505 29.6856L31.2274 30.8962C31.0541 30.4987 30.8455 30.0829 30.3099 29.6332C29.7207 29.1652 29.1329 29.0272 28.6296 29.0272C26.6563 29.0272 25.6174 30.8624 25.6174 32.9049C25.6174 35.5886 26.9861 36.9206 28.6296 36.9206C30.2224 36.9206 30.8637 35.8127 31.2781 35.1038L33.6857 36.3329C33.2346 37.0419 32.8019 37.7354 31.8321 38.4092C31.3134 38.7728 30.1195 39.4833 28.4224 39.4833C25.1847 39.4833 22.5714 37.1293 22.5714 32.9907C22.5714 29.3739 25.0296 26.5167 28.4914 26.5167ZM33.8831 26.8972H37.1377L39.665 35.5886L42.1739 26.8973H45.4286L41.1872 39.1196H38.0721L33.8831 26.8972Z" fill="#8E827C"/>
-</svg></a>
-</nav>
-</aside>
+</svg></a></nav>
+<aside id="nav-panel" aria-label="Navigation options" inert><button id="nav-close" aria-label="Close menu">×</button><h2 id="nav-heading"></h2><div id="nav-options"></div></aside><div id="nav-outside" aria-hidden="true"></div>
+
 <main>
 <header><h1>This is the Dashboard View of My Portfolio</h1><a class="mode" href="index.html#home">Normal View</a></header>
 <div class="panels">
@@ -119,10 +142,52 @@ h1{font-size:clamp(19px,1.56vw,33px);line-height:1.2;margin:0;font-weight:700;pa
     <div class="panel panel-domain metric-panel"><h2>Total years of Experience</h2><p class="metric-value metric-duration"><span>4 <span>Years</span></span> <span>7 <span>Months</span></span></p><p class="metric-caption">Across product and visual design</p><ul class="metric-details"><li><span>Enterprise product design</span></li><li><span>Mobile UX/UI</span></li><li><span>Branding &amp; visual design</span></li></ul><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax slice" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M-12 88C32 103 53 81 81 61s47-29 73-18 45 7 93-29"/><path d="M-12 101C28 111 61 94 90 72s56-25 77-18 41 6 80-21"/><path d="M7 113c34 2 61-5 92-28s50-24 76-17 42-5 72-18"/><path d="M73 112c39-9 58-38 97-29s56-6 77-20"/></g></svg></div>
     <div class="panel panel-status metric-panel"><h2>Total Projects Worked</h2><p class="metric-value">32</p><p class="metric-caption">Showcased in the portfolio</p><ul class="metric-details metric-breakdown"><li><span>Product UX/UI</span><span>11</span></li><li><span>Brand identity</span><span>19</span></li><li><span>Packaging</span><span>2</span></li></ul><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax slice" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M14 114C49 65 106 17 162 21c50 3 50 62 19 87"/><path d="M48 115C64 78 123 55 167 65c33 7 55 20 78 9"/><path d="M74 112C108 47 183 22 237 34"/><path d="M103 112C124 77 173 43 233 47"/></g><circle cx="162" cy="21" r="3" fill="currentColor"/><circle cx="227" cy="47" r="2.4" fill="currentColor"/></svg></div>
     <div class="panel panel-skills metric-panel"><h2>Research and Publications</h2><p class="metric-value">3</p><p class="metric-caption">Published design explorations</p><ul class="metric-details"><li><span>SafeExit</span></li><li><span>Laksa</span></li><li><span>Pixel to Code Research</span></li></ul><svg class="metric-art" aria-hidden="true" focusable="false" viewBox="0 0 240 110" preserveAspectRatio="xMaxYMax slice" fill="none"><g stroke="currentColor" stroke-width="1.15"><path d="M55 112c5-20 11-35 29-45 14-8 25-2 40-11 23-14 33-32 60-34 24-2 42 14 54 35"/><path d="M72 112c7-13 9-24 25-33s26-3 43-14 29-25 46-26c22-2 36 12 47 28"/><path d="M91 112c5-10 14-20 30-23 16-3 23-8 35-17 13-9 19-14 34-15 11-1 25 7 37 21"/><path d="M120 112c16-4 22-11 35-20 18-13 29-20 51-12 15 5 24 14 36 25"/></g></svg></div>
-    <div class="panel panel-experience"><h2>Selected Works</h2></div>
+    <section class="panel panel-experience" id="work" aria-labelledby="selected-heading"><h2 id="selected-heading">Selected Works</h2><p class="selected-copy">A collection of products shaped by curiosity, driven by purpose,  and designed to make complex experiences feel effortless.</p><div class="bento" aria-label="Selected projects"><a href="continuity-vault.html" class="placeholder project-card wide" aria-label="Discover case: Continuity Vault Redesign 2025" data-project="Continuity Vault"><span class="project-preview"><img src="assets/product-covers/continuity-vault-redesign-2025-960.webp" srcset="assets/product-covers/continuity-vault-redesign-2025-960.webp 960w, assets/product-covers/continuity-vault-redesign-2025.webp 2047w" sizes="(max-width: 680px) 90vw, 974px" width="960" height="554" style="object-fit:contain" alt="Continuity Vault Redesign 2025 product screens" decoding="async"></span><span class="project-bar"><span class="project-name">Continuity Vault Redesign 2025<span class="project-category">Business Continuity</span></span><span class="project-cta">Discover Case ↗</span></span></a><a href="branding-case-study.html?brand=tila" class="placeholder project-card small" aria-label="Discover case: Tila logo" data-project="Logo"><span class="project-preview logo-cover"><img src="assets/tila.webp" alt="திலா logo"></span><span class="project-bar"><span class="project-name">Logo<span class="project-category">Branding Design</span></span><span class="project-cta">Discover Case ↗</span></span></a><a href="roost.html" class="placeholder project-card tall" aria-label="Discover case: Roost" data-project="Roost"><span class="project-preview roost-cover"><img src="assets/roost.webp" alt="Roost mobile login design mockup"></span><span class="project-bar"><span class="project-name">Roost<span class="project-category">Mobile UI Design</span></span><span class="project-cta">Discover Case ↗</span></span></a><a href="nandan-packaging.html" class="placeholder project-card small" aria-label="Discover case: Nandan packaging" data-project="Packaging Design"><span class="project-preview"><img src="assets/nandan.webp" alt="Nandan incense packaging design mockup"></span><span class="project-bar"><span class="project-name">Packaging Design<span class="project-category">Graphic Design – Nandan</span></span><span class="project-cta">Discover Case ↗</span></span></a></div></section>
   </div>
 </div>
 </main>
 </div>
+<dialog id="cv-dialog" aria-label="Resume preview"><div class="cv-toolbar"><button id="cv-home">Back to Home</button><a href="assets/resume.pdf" download="R.Sakthi Saravanan - Resume.pdf">Download Resume</a></div><img class="cv-paper" data-src="assets/resume.png" alt="Product Designer resume"></dialog>
+<script>
+(() => {
+ const panel=document.querySelector('#nav-panel'), opts=document.querySelector('#nav-options'), heading=document.querySelector('#nav-heading'), nav=document.querySelector('nav[aria-label="Main navigation"]'), links=[...nav.querySelectorAll('a')], cv=document.querySelector('#cv-dialog');
+ const menus={Works:[['All Works','all-works.html'],['Professional','index.html#work'],['Freelance','index.html#more']],Domains:[['Enterprise SaaS','index.html#work'],['Business Continuity','index.html#work'],['Cyber Resilience','index.html#work'],['AI & Automation','index.html#work'],['Mobile Apps','index.html#more'],['B2C','index.html#more'],['Ecommerce','index.html#more']]};
+ let active=null;
+ function close(restore=false){
+   const previous=active;
+   document.body.classList.remove('panel-open');
+   panel.inert=true;
+   links.filter(a=>a.hasAttribute('aria-controls')).forEach(a=>a.setAttribute('aria-expanded','false'));
+   active=null;
+   if(restore&&previous)previous.focus();
+ }
+ function open(a){
+   if(active===a){close(true);return}
+   close();
+   active=a;
+   heading.textContent=a.title;
+   opts.replaceChildren();
+   for(const [label,url] of menus[a.title]){
+     const el=document.createElement('a'); el.textContent=label;el.href=url;el.addEventListener('click',()=>close());opts.append(el);
+   }
+   panel.inert=false;
+   document.body.classList.add('panel-open');
+   a.setAttribute('aria-expanded','true');
+   opts.querySelector('a').focus();
+ }
+ links.forEach(a=>{
+   if(Object.hasOwn(menus,a.title)){
+     a.setAttribute('aria-controls','nav-panel');a.setAttribute('aria-expanded','false');
+     a.addEventListener('click',e=>{e.preventDefault();open(a)});
+   } else if(a.title==='Resume'){
+     a.addEventListener('click',e=>{if(!cv.showModal)return;e.preventDefault();close();const img=cv.querySelector('img');if(!img.hasAttribute('src'))img.src=img.dataset.src;cv.showModal()});
+   } else a.addEventListener('click',()=>close());
+ });
+ document.querySelector('#nav-close').addEventListener('click',()=>close(true));
+ document.querySelector('#nav-outside').addEventListener('click',()=>close(true));
+ addEventListener('keydown',e=>{if(e.key==='Escape'&&active){e.preventDefault();close(true)}});
+ document.querySelector('#cv-home').addEventListener('click',()=>{cv.close();location.href='index.html#home'});
+})();
+</script>
 </body>
 </html>
