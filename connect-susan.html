@@ -620,21 +620,156 @@ button,input,textarea,select{font-family:inherit}
     <div class="susan-chat-copy"><p class="susan-tile-label">AI Chat / The starting point</p><h3>A central AI workspace.<br><span>One conversation, clearer answers.</span></h3><p>AI Chat brings the BCM Consultant and BCM Assistant together in a focused workspace. Users can ask questions, revisit conversation history and access document-oriented assistance without navigating complex enterprise workflows.</p></div>
     <div class="susan-chat-shot"><img src="assets/connect-susan/02.webp" alt="Connect SUSAN AI Chat interface showing BCM Consultant, BCM Assistant, chat composer and conversation history" width="2047" height="1151" loading="lazy"></div>
   </article>
-  <div class="susan-collage-intro"><p class="susan-tile-label">Inside Connect SUSAN</p><h3>Every workspace has a purpose.<br><span>Every action has a clear home.</span></h3></div>
-  <div class="susan-collage">
-    <article class="susan-collage-dashboard">
-      <div class="susan-card-copy"><p class="susan-tile-label">Dashboard · Call Tracking</p><h4>Operational visibility,<br>at a glance.</h4><p>The dashboard brings together call activity, current statuses, summaries and analytics in one view, helping users understand what is happening without switching between multiple screens.</p></div>
-      <div class="susan-card-screen susan-screen-dashboard"><img src="assets/connect-susan/sussan-dashboard-original-2x.png" alt="Original full-resolution Connect SUSAN Call Tracking dashboard" loading="lazy" decoding="async"></div>
-    </article>
-    <article class="susan-collage-small">
-      <div class="susan-card-copy"><p class="susan-tile-label">Conversational AI</p><h4>Build and configure<br>intelligent agents.</h4><p>Agent creation is organized around recognizable templates and clear choices, helping teams set up conversational workflows with less complexity.</p></div>
-      <div class="susan-card-screen"><img src="assets/connect-susan/ai-agents-original-2x.png" alt="Original full-resolution Connect SUSAN AI Agents workspace" loading="lazy" decoding="async"></div>
-    </article>
-    <article class="susan-collage-small">
-      <div class="susan-card-copy"><p class="susan-tile-label">Knowledge Base</p><h4>Make enterprise<br>knowledge usable.</h4><p>A dedicated knowledge workspace lets users add files, URLs and text, organizing information that AI assistants can draw upon for more relevant answers.</p></div>
-      <div class="susan-card-screen"><img src="assets/connect-susan/knowledge-base-original-2x.png" alt="Original full-resolution Connect SUSAN Knowledge Base workspace" loading="lazy" decoding="async"></div>
-    </article>
+  <div class="susan-collage-intro"><p class="susan-tile-label">Inside Connect SUSAN</p><h3 id="susan-workspace-heading">Every workspace has a purpose.<br><span>Every action has a clear home.</span></h3></div>
+  <div class="susan-workspace-stack" aria-labelledby="susan-workspace-heading">
+    <div class="susan-workspace-stage">
+      <article class="susan-workspace-card sw-dashboard">
+        <div class="susan-workspace-copy">
+          <p class="susan-workspace-badge">Dashboard · Call Tracking</p>
+          <h4>Operational visibility,<br><span>at a glance.</span></h4>
+          <ul class="susan-workspace-points" role="list">
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></span>See call activity and current statuses in one place.</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M7 15v-4m5 4V5m5 10V8"/></svg></span>Review summaries and analytics alongside the call list.</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16m-9 0v10"/></svg></span>Understand what’s happening without switching screens.</li>
+          </ul>
+        </div>
+        <figure class="susan-workspace-media"><a class="susan-workspace-zoom" href="assets/connect-susan/sussan-dashboard-original-2x.png" target="_blank" rel="noopener" aria-label="Original full-resolution Connect SUSAN Call Tracking dashboard (opens in a new tab)"><img src="assets/connect-susan/sussan-dashboard-original-2x.png" alt="Original full-resolution Connect SUSAN Call Tracking dashboard" width="2734" height="1538" loading="lazy" decoding="async"></a></figure>
+      </article>
+      <article class="susan-workspace-card sw-agents">
+        <div class="susan-workspace-copy">
+          <p class="susan-workspace-badge">Conversational AI</p>
+          <h4>Build and configure<br><span>intelligent agents.</span></h4>
+          <ul class="susan-workspace-points" role="list">
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16m-9 0v10"/></svg></span>Start from a recognizable agent template.</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16M4 16h16"/><circle cx="9" cy="8" r="2" fill="var(--sw-tint)"/><circle cx="15" cy="16" r="2" fill="var(--sw-tint)"/></svg></span>Set up an agent with clear configuration choices.</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></span>Put conversational workflows together in one workspace.</li>
+          </ul>
+        </div>
+        <figure class="susan-workspace-media"><a class="susan-workspace-zoom" href="assets/connect-susan/ai-agents-original-2x.png" target="_blank" rel="noopener" aria-label="Original full-resolution Connect SUSAN AI Agents workspace (opens in a new tab)"><img src="assets/connect-susan/ai-agents-original-2x.png" alt="Original full-resolution Connect SUSAN AI Agents workspace" width="2734" height="1538" loading="lazy" decoding="async"></a></figure>
+      </article>
+      <article class="susan-workspace-card sw-knowledge">
+        <div class="susan-workspace-copy">
+          <p class="susan-workspace-badge">Knowledge Base</p>
+          <h4>Make enterprise<br><span>knowledge usable.</span></h4>
+          <ul class="susan-workspace-points" role="list">
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zm0 0v5h5M8 12h8m-8 4h6"/></svg></span>Add files, URLs or text to the knowledge base.</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M4 10h16m-9 0v10"/></svg></span>Keep source material organized in a dedicated workspace.</li>
+            <li><span aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-6 4 12 3-6h4"/></svg></span>Give AI assistants relevant information to draw on.</li>
+          </ul>
+        </div>
+        <figure class="susan-workspace-media"><a class="susan-workspace-zoom" href="assets/connect-susan/knowledge-base-original-2x.png" target="_blank" rel="noopener" aria-label="Original full-resolution Connect SUSAN Knowledge Base workspace (opens in a new tab)"><img src="assets/connect-susan/knowledge-base-original-2x.png" alt="Original full-resolution Connect SUSAN Knowledge Base workspace" width="2734" height="1538" loading="lazy" decoding="async"></a></figure>
+      </article>
+    </div>
   </div>
+  <style>
+/* Inside Connect SUSAN only: reference card anatomy + homepage scroll stack. */
+#showcase .susan-workspace-zoom{display:block;width:100%;max-width:100%;overflow:hidden;border-radius:8px;background:#fff;box-shadow:0 10px 24px #28223923;cursor:zoom-in}
+#showcase .susan-workspace-zoom:focus-visible{outline:2px solid var(--sw-accent);outline-offset:4px}
+#showcase .susan-workspace-zoom img{box-shadow:none;border-radius:0;background:transparent}
+@media(max-width:760px){#showcase .susan-workspace-zoom{max-width:460px;margin-inline:auto}}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+  #showcase .susan-workspace-zoom{transition:box-shadow 460ms cubic-bezier(.22,1,.36,1)}
+  #showcase .susan-workspace-zoom img{transition:transform 460ms cubic-bezier(.22,1,.36,1),filter 460ms cubic-bezier(.22,1,.36,1);transform:translate3d(0,0,0) scale(1)}
+  #showcase .susan-workspace-zoom:hover{box-shadow:0 12px 28px rgba(20,18,25,.12)}
+  #showcase .susan-workspace-zoom:hover img{transform:translate3d(0,-5px,0) scale(1.035);filter:brightness(1.015)}
+}
+
+#susan-workspace-heading{scroll-margin-top:105px}
+#showcase .susan-workspace-stack{--sw-top:92px;position:relative;isolation:isolate}
+#showcase .susan-workspace-stack + style + script + .susan-detail-intro{margin-top:clamp(40px,5vw,68px)}
+#showcase .susan-workspace-stage{display:grid;gap:20px;min-width:0}
+#showcase .susan-workspace-card{--sw-accent:#4b3abe;--sw-tint:#eee9fc;--sw-wash:#c8baf6;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:0;background:#fff;border:1px solid #eee9ee;border-radius:24px;padding:9px;color:#231831;min-width:0;transform-origin:center bottom;overflow:hidden}
+#showcase .sw-agents{--sw-accent:#236449;--sw-tint:#e8f2e9;--sw-wash:#b7d9c2}
+#showcase .sw-knowledge{--sw-accent:#175588;--sw-tint:#e8f2fa;--sw-wash:#a9d2ef}
+#showcase .susan-workspace-copy{display:flex;flex-direction:column;align-items:flex-start;min-width:0;padding:clamp(19px,3vw,43px)}
+#showcase .susan-workspace-badge{margin:0 0 18px;border-radius:999px;padding:5px 11px;color:#fff;background:var(--sw-accent);box-shadow:7px 0 0 color-mix(in srgb,var(--sw-accent) 35%,#fff),14px 0 0 color-mix(in srgb,var(--sw-accent) 23%,#fff),21px 0 0 var(--sw-tint);font-size:10px;line-height:1.35;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+#showcase .susan-workspace-copy h4{font-size:clamp(26px,3.1vw,48px);font-weight:500;line-height:1.12;letter-spacing:-.06em;margin:0 0 20px;color:#231831}
+#showcase .susan-workspace-copy h4 span{color:var(--sw-accent)}
+#showcase .susan-workspace-points{list-style:none;margin:auto 0 0;padding:0;width:100%;font-size:clamp(12px,1vw,15px);line-height:1.5;color:#413749}
+#showcase .susan-workspace-points li{display:grid;grid-template-columns:34px minmax(0,1fr);align-items:center;gap:11px;padding:9px 0}
+#showcase .susan-workspace-points li+li{border-top:1px solid #eee9ee}
+#showcase .susan-workspace-points li>span{display:grid;width:34px;height:34px;place-items:center;background:var(--sw-tint);color:var(--sw-accent);border-radius:9px}
+#showcase .susan-workspace-points svg{width:19px;height:19px;display:block}
+#showcase .susan-workspace-media{display:grid;align-items:center;margin:0;min-width:0;padding:clamp(12px,1.9vw,29px);border-radius:17px;background:linear-gradient(155deg,var(--sw-tint),var(--sw-wash))}
+#showcase .susan-workspace-media img{display:block;width:100%;height:auto;max-width:100%;border-radius:8px;background:#fff;box-shadow:0 10px 24px #28223923}
+#showcase .susan-workspace-stack.is-stacked{height:calc(var(--sw-card-h) + (2.25 * var(--sw-step)) + 26px)}
+#showcase .is-stacked .susan-workspace-stage{position:sticky;top:var(--sw-top);height:calc(var(--sw-card-h) + 26px);display:block;perspective:1200px}
+#showcase .is-stacked .susan-workspace-card{position:absolute;inset:0 0 auto;min-height:var(--sw-card-h);transform:translate3d(0,var(--sw-y,0px),0) rotateX(var(--sw-angle,0deg)) scale(var(--sw-scale,1));opacity:var(--sw-opacity,1);will-change:transform,opacity}
+@media(max-width:760px){
+  #showcase .susan-workspace-card{grid-template-columns:minmax(0,1fr);border-radius:20px}
+  #showcase .susan-workspace-copy{padding:18px 14px 13px}
+  #showcase .susan-workspace-badge{margin-bottom:13px}
+  #showcase .susan-workspace-copy h4{margin-bottom:10px}
+  #showcase .susan-workspace-points li{padding:6px 0;grid-template-columns:27px minmax(0,1fr);gap:9px}
+  #showcase .susan-workspace-points li>span{width:27px;height:27px}
+  #showcase .susan-workspace-points svg{width:16px;height:16px}
+  #showcase .susan-workspace-media img{max-width:460px;margin:auto}
+  #showcase .susan-workspace-stack{--sw-top:72px}
+}
+@media(prefers-reduced-motion:reduce){
+  #showcase .susan-workspace-stack.is-stacked{height:auto}
+  #showcase .is-stacked .susan-workspace-stage{display:grid;position:static;height:auto}
+  #showcase .is-stacked .susan-workspace-card{position:static;min-height:0;transform:none;opacity:1;visibility:visible!important}
+}
+</style>
+  <script>
+(() => {
+  const track = document.querySelector('#showcase .susan-workspace-stack');
+  if (!track) return;
+  const stage = track.querySelector('.susan-workspace-stage');
+  const cards = [...stage.children];
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  let step=0, offset=0, frame=0;
+  function draw(){
+    frame=0;
+    if (!track.classList.contains('is-stacked')) return;
+    const progress=Math.max(0,Math.min(cards.length-1,(offset-track.getBoundingClientRect().top)/step));
+    cards.forEach((card,i)=>{
+      const d=i-progress;
+      let y,scale,angle,opacity=1;
+      // Keep the layered transition, but let the outgoing card fade in view.
+      if(d<0){const t=Math.min(1,-d);y=-20*t;scale=1-.022*t;angle=-3*t;opacity=1-t*t*(3-2*t);}
+      else{y=Math.min(d,4)*13;scale=1-Math.min(d,4)*.045;angle=0;}
+      card.style.zIndex=String(10-i);
+      card.style.setProperty('--sw-y',y+'px');
+      card.style.setProperty('--sw-scale',scale);
+      card.style.setProperty('--sw-angle',angle+'deg');
+      card.style.setProperty('--sw-opacity',opacity);
+      card.style.visibility=d<=-1?'hidden':'visible';
+    });
+  }
+  function measure(){
+    track.classList.remove('is-stacked');
+    cards.forEach(card=>{card.style.visibility='';});
+    if(reduced.matches)return;
+    const height=Math.ceil(Math.max(...cards.map(card=>card.offsetHeight)));
+    const headerBottom=Math.max(0, document.querySelector('.topbar')?.getBoundingClientRect().bottom || 0);
+    const bottomGutter=innerWidth<=760?82:34;
+    const free=innerHeight-headerBottom-bottomGutter-height;
+    if(free<66)return;
+    offset=Math.round(headerBottom+Math.max(34,free*.47));
+    step=Math.round(Math.min(500,Math.max(290,innerHeight*.52)));
+    track.style.setProperty('--sw-top',offset+'px');
+    track.style.setProperty('--sw-card-h',height+'px');
+    track.style.setProperty('--sw-step',step+'px');
+    track.classList.add('is-stacked');
+    draw();
+    if(getComputedStyle(stage).position!=='sticky')track.classList.remove('is-stacked');
+  }
+  addEventListener('scroll',()=>{if(!frame&&track.classList.contains('is-stacked'))frame=requestAnimationFrame(draw);},{passive:true});
+  track.addEventListener('focusin',event=>{
+    if(!track.classList.contains('is-stacked') || !event.target.matches('.susan-workspace-zoom:focus-visible'))return;
+    const i=cards.indexOf(event.target.closest('.susan-workspace-card'));
+    const top=track.getBoundingClientRect().top;
+    if(i===0&&top>=offset&&event.target.getBoundingClientRect().bottom<=innerHeight)return;
+    if(i>=0){scrollTo({top:scrollY+top-offset+i*step,behavior:'instant'});draw();}
+  });
+  addEventListener('resize',measure,{passive:true});
+  reduced.addEventListener('change',measure);
+  document.fonts.ready.then(measure);
+  measure();
+})();
+</script>
   <div class="susan-detail-intro"><p class="susan-tile-label">Interface details / Product craft</p><h3>The small details that<br>make complex workflows simple.</h3><p>A closer look at the input patterns, controls, feedback and UI components that bring Connect SUSAN together.</p></div>
 <div class="susan-component-grid" aria-label="Connect SUSAN interaction and component details">
   <article class="susan-component-card susan-component-prompt"><div class="susan-component-copy"><span>CONVERSATIONAL INPUT</span><h4>Ask naturally.<br>Find answers faster.</h4><p>A focused entry point supports everyday questions and guided AI assistance.</p></div><div class="susan-component-visual"><img src="assets/connect-susan/conversational-input-transparent-original.webp" alt="Original Connect SUSAN voice microphone with circular rainbow wave visual" loading="lazy"></div></article>
